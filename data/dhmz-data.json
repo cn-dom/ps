@@ -1,6 +1,6 @@
 {
   "source": "DHMZ",
-  "updated_at": "2026-11-28T23:42:44.763011+00:00",
+  "updated_at": "2026-11-29T07:34:23.073753+00:00",
   "warnings": [
     {
       "day": "today",
@@ -365,6 +365,16 @@
     {
       "day": "day_after_tomorrow",
       "event": "Žuto upozorenje za vjetar",
+      "description": "Pojačana, mjestimice jaka bura. Najjači udari vjetra 35-45 čvorova  (65-85 km/h)",
+      "severity": "Moderate",
+      "urgency": "Future",
+      "areas": [
+        "Zapadna obala Istre"
+      ]
+    },
+    {
+      "day": "day_after_tomorrow",
+      "event": "Žuto upozorenje za vjetar",
       "description": "Jaka, mjestimce vrlo jaka bura. Najjači udari vjetra 35-60 čvorova  (65-110 km/h)",
       "severity": "Moderate",
       "urgency": "Future",
@@ -410,6 +420,16 @@
       "urgency": "Future",
       "areas": [
         "Južna Dalmacija"
+      ]
+    },
+    {
+      "day": "day_after_tomorrow",
+      "event": "Yellow wind warning",
+      "description": "Fresh, locally strong NE wind. Maximum wind gusts 35-45 knot (65-85 km/h)",
+      "severity": "Moderate",
+      "urgency": "Future",
+      "areas": [
+        "West Istrian coast"
       ]
     },
     {
@@ -465,21 +485,21 @@
   ],
   "rainfall_text": [],
   "adriatic_text": [
-    "Izvješće Službe Pomorskog meteorološkog centra Split DHMZ-a dana 28.11.2026. u 19 sati",
-    "Mjestimice udari bure, na srednjem te južnom Jadranu i sjevernog vjetra, 35-60, a podno Velebita udari bure mjestimice i do 90 čvorova. More ponegdje moguće 5. Na južnom Jadranu ponegdje mogući neverini.",
+    "Izvješće Službe Pomorskog meteorološkog centra Split DHMZ-a dana 29.11.2026. u 06 sati",
+    "Mjestimice udari NE, na srednjem te južnom Jadranu i N vjetra, 35-65, podno Velebita do 85 čvorova. More ponegdje moguće 5. Još u početku na južnom Jadranu su mogući neverini.",
     "Sa sjevera prema Jadranu jača anticiklonalni greben, dok se južnije premješta ciklona s frontalnim poremećajem.",
     "Vremenska prognoza za Jadran za prvih 12 sati",
-    "Bura, na srednjem te južnom Jadranu i sjeverni vjetar 16-32, a podno Velebita bura mjestimice i do 45 čvorova. More 3-4, ponegdje moguće 5. Vidljivost 20 km. Promjenjivo oblačno, na južnom te dijelu srednjeg Jadrana, moguća je kiša, a na južnom i pljusak s grmljavinom, uglavnom na otvorenom moru.",
-    "Pojačana do jaka, mjestimice i vrlo jaka, a podno Velebita i olujna bura. More umjereno valovito i valovito, ponegdje i jače valovito. Na sjevernom Jadranu pretežno vedro, a južnije promjenjivo oblačno uz malu mogućnost za kišu i pljuskove s grmljavinom, uglavnom na otvorenom moru južnog Jadrana."
+    "Bura i sjeverni vjetar 16-32, na krajnjem jugu Jadrana do 36, a podno Velebita 25-45 čvorova, poslijepodne će na srednjem i dijelu južnog Jadrana slabjeti na 12-24 čvora. More 3-4, ponegdje moguće i 5. Vidljivost 20 km. Promjenjivo oblačno, još je u početku uglavnom na otvorenom moru srednjeg Jadrana moguća kiša, a na južnom i pljusak s grmljavinom.",
+    "Umjerena do jaka, na sjevernom Jadranu te na krajnjem jugu mjestimice vrlo jaka, a podno Velebita olujna i jaka olujna bura i sjeverni vjetar. More umjereno valovito i valovito, na sjevernom Jadranu, a danas i drugdje moguće i jače valovito. Promjenjivo oblačno."
   ],
   "sailors_text": [
-    "VREMENSKO IZVJEŠĆE, dan 28.11.2026 u 18:00 sati",
-    "Mjestimice udari NE, na srednjem te južnom Jadranu i N vjetra, 35-60, a podno Velebita udari NE vjetra mjestimice i do 90 čvorova. More ponegdje moguće 5. Na južnom Jadranu ponegdje mogući neverini.",
+    "VREMENSKO IZVJEŠĆE, dan 29.11.2026 u 06:00 sati",
+    "Mjestimice udari NE, na srednjem te južnom Jadranu i N vjetra, 35-65, podno Velebita do 85 čvorova. More ponegdje moguće 5. Još u početku na južnom Jadranu su mogući neverini.",
     "Sa sjevera prema Jadranu jača anticiklonalni greben, dok se južnije premješta ciklona s frontalnim poremećajem.",
-    "Vremenska prognoza za sljedeća 24 sata, vrijedi do: 29.11.2026 u 18 sati",
-    "Vjetar NE 16-32, a podno Velebita mjestimice i do 45 čvorova. More 3-4, ponegdje moguće i 5. Vidljivost 20 km. Pretežno vedro, mjestimice s povećanom naoblakom.",
-    "Vjetar NE i N 12-24, a mjestimice i do 30 čvorova, sutra poslijepodne u slabljenju na 10-20, mjestimice do 26 čvorova. More 3-4, ponegdje moguće i 5. Vidljivost 20 km. Promjenjivo oblačno, ponegdje mala mogućnost za kišu, uglavnom na otvorenom moru te jugu područja.",
-    "Vjetar NE i N 12-26, a mjestimice i do 32 čvora. More 3-4, ponegdje moguće i 5. Vidljivost 20 km. Promjenjivo oblačno, ponegdje moguća kiša i pljusak s grmljavinom."
+    "Vremenska prognoza za sljedeća 24 sata, vrijedi do: 30.11.2026 u 06 sati",
+    "Vjetar NE 16-32, podno Velebita 25-45 čvorova. More 3-4, ponegdje moguće i 5. Vidljivost 20 km. Promjenjivo oblačno.",
+    "Vjetar NE i N 16-32, poslijepodne u slabljenju na 12-24, sutra 10-20 čvorova. More 3-4, danas ponegdje moguće i 5. Vidljivost 20 km. Promjenjivo oblačno, još je u početku uglavnom na otvorenom moru moguća kiša.",
+    "Vjetar NE i N 16-32, poslijepodne u slabljenju na 12-24, sutra 10-20 čvorova. Na jugu područja vjetar NE 16-32, prijepodne do 36 čvorova. More 3-4, danas ponegdje moguće i 5. Vidljivost 20 km. Promjenjivo oblačno, još je u početku uglavnom na otvorenom moru moguća kiša ili pljusak s grmljavinom."
   ],
   "croatia_forecast_text": []
 }
