@@ -1,7 +1,7 @@
 {
   "source": "Hrvatska povijesna referenca",
   "source_url": "https://www.index.hr/kalendar",
-  "updated_at": "2026-11-30T14:01:35.490Z",
+  "updated_at": "2026-12-01T21:37:02.419Z",
   "dates": {
     "01-01": {
       "date": "01-01",
@@ -2136,9 +2136,70 @@
     },
     "02-11": {
       "date": "02-11",
-      "source": "PatriaSoul",
-      "source_url": "https://patriasoul.github.io/Patriasoul-portal-v2/",
-      "events": []
+      "source": "Hrvatska Wikipedija",
+      "source_url": "https://hr.wikipedia.org/",
+      "events": [
+        {
+          "year": 1531,
+          "text": "Henrik VIII. na čelu Anglikanske crkve."
+        },
+        {
+          "year": 1852,
+          "text": "Bokelj Ivan Visin isplovio iz Antwerpena na brodu Splendido. Kad je 7 godina kasnije doplovio u Trst, postao je prvi Hrvat koji je oplovio svijet. Učino je to za vlastiti račun i o vlastitu trošku."
+        },
+        {
+          "year": 1855,
+          "text": "Krunidba etiopskog kralja Tevodrosa II."
+        },
+        {
+          "year": 1858,
+          "text": "Gospa se ukazala u Lurdu, djevojčici Bernardici Suobirous."
+        },
+        {
+          "year": 1873,
+          "text": "Španjolski kralj Amadeo I. je abdicirao, proglasio na Cortes Generales da je španjolski narod \"neukrotiv,\" i zatim napustio zemlju."
+        },
+        {
+          "year": 1906,
+          "text": "Papa Pio X. objavio encikliku Vehementer Nos."
+        },
+        {
+          "year": 1919,
+          "text": "Friedrich Ebert izabran za predsjednika republike u Njemačkoj."
+        },
+        {
+          "year": 1929,
+          "text": "Potpisan je prvi Lateranski sporazum kojim je Vatikan uspostavljen kao nezavisna suverena enklava unutar Italije"
+        },
+        {
+          "year": 1963,
+          "text": "Beatlesi su započeli snimanje svojeg prvog albuma pod nazivom Please Please Me"
+        },
+        {
+          "year": 1979,
+          "text": "Ajatolah Homeini preuzeo je vlast u Iranu, te je na posljetku postao vrhovni vođa Islamske republike."
+        },
+        {
+          "year": 1990,
+          "text": "Anti-apartheid aktivist Nelson Mandela, 27-godišnji politički zatvorenik, pušten je iz zatvora izvan Cape Towna, Južna Afrika."
+        },
+        {
+          "year": 1994,
+          "text": "Papa Ivan Pavao II. osnovao Papinsku akademiju za život"
+        },
+        {
+          "year": 2011,
+          "text": "Nakon masovnih prosvjeda, egipatski predsjednik Hosni Mubarak je podnio ostavku"
+        },
+        {
+          "year": 2013,
+          "text": "Vatikan objavljuje da se papa Benedikt XVI. odriče službe, zbog svoje poodmakle dobi"
+        },
+        {
+          "year": 2020,
+          "text": "Svjetska zdravstvena organizacija proglasila je pandemiju koronavirusa"
+        }
+      ]
     },
     "02-12": {
       "date": "02-12",
@@ -2349,45 +2410,15 @@
     },
     "02-17": {
       "date": "02-17",
-      "source": "Hrvatska Wikipedija",
-      "source_url": "https://hr.wikipedia.org/",
-      "events": [
-        {
-          "year": 1854,
-          "text": "Britanija je priznala nezavisnost Slobodne Države Oranje u današnjoj Provinciji Slobodna Država, Južna Afrika"
-        },
-        {
-          "year": 1895,
-          "text": "Balet Labuđe jezero prvi je put izveden u cijelosti s glazbom Čajkovskog u Sankt Peterburgu, Rusija"
-        },
-        {
-          "year": 1960,
-          "text": "The Everly Brothers potpisuju milijun dolara vrijedan ugovor s izdavačkom kućom Warner Brothers Recordsom (izvorno samo filmskom kompanijom, dok nije postala veliki multimedijalni konglomerat)."
-        },
-        {
-          "year": 2008,
-          "text": "Kosovo proglasilo neovisnost od Srbije."
-        },
-        {
-          "year": 2024,
-          "text": "Hrvatska vaterpolska reprezentacija osvojila Svjetsko prvenstvo u Dohi 2024. pobjedom nad Italijom rezultatom 15:13."
-        }
-      ]
+      "source": "PatriaSoul",
+      "source_url": "https://patriasoul.github.io/Patriasoul-portal-v2/",
+      "events": []
     },
     "02-18": {
       "date": "02-18",
-      "source": "Hrvatska Wikipedija",
-      "source_url": "https://hr.wikipedia.org/",
-      "events": [
-        {
-          "year": 1358,
-          "text": "U Zadru sklopljen glasoviti Zadarski mir između Mletačke Republike i ugarsko-hrvatskog kralja Ludovika I. Anžuvinca kojim su se Mlečani odrekli Dalmacije."
-        },
-        {
-          "year": 2008,
-          "text": "Afganistan postao prva država koja je priznala nezavisnost Kosova."
-        }
-      ]
+      "source": "PatriaSoul",
+      "source_url": "https://patriasoul.github.io/Patriasoul-portal-v2/",
+      "events": []
     },
     "02-19": {
       "date": "02-19",
@@ -13169,14 +13200,6 @@
         {
           "year": 1990,
           "text": "Prokopan tunel La Manche DANA 1. prosinca 1990. radnici s britanske i francuske strane probili su posljednji sloj stijene koji ih je dijelio vi&#x161;e od stolje&#x107;a planiranja."
-        },
-        {
-          "year": 1981,
-          "text": "Pop princeza u čijem se životu pokazalo koliko okrutan showbiz može biti"
-        },
-        {
-          "year": 1981,
-          "text": "Britney Spears"
         },
         {
           "year": 1934,
