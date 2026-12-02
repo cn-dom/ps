@@ -1,6 +1,6 @@
 {
   "source": "DHMZ",
-  "updated_at": "2026-12-01T05:49:41.947522+00:00",
+  "updated_at": "2026-12-02T02:44:39.867319+00:00",
   "warnings": [
     {
       "day": "today",
@@ -144,16 +144,6 @@
     },
     {
       "day": "today",
-      "event": "Žuto upozorenje za vjetar",
-      "description": "Jaka bura s olujnim udarima.",
-      "severity": "Moderate",
-      "urgency": "Future",
-      "areas": [
-        "Primorsko-goranska"
-      ]
-    },
-    {
-      "day": "today",
       "event": "Žuto upozorenje za hladnoću",
       "description": "Hladni val.",
       "severity": "Moderate",
@@ -174,32 +164,12 @@
     },
     {
       "day": "today",
-      "event": "Žuto upozorenje za vjetar",
-      "description": "Duž obale i na otocima jaka bura s olujnim udarima.",
-      "severity": "Moderate",
-      "urgency": "Future",
-      "areas": [
-        "Ličko-senjska"
-      ]
-    },
-    {
-      "day": "today",
       "event": "Žuto upozorenje za hladnoću",
       "description": "Hladni val.",
       "severity": "Moderate",
       "urgency": "Future",
       "areas": [
         "Ličko-senjska"
-      ]
-    },
-    {
-      "day": "today",
-      "event": "Žuto upozorenje za vjetar",
-      "description": "Jaka bura s olujnim udarima.",
-      "severity": "Moderate",
-      "urgency": "Future",
-      "areas": [
-        "Zadarska"
       ]
     },
     {
@@ -344,16 +314,6 @@
     },
     {
       "day": "today",
-      "event": "Yellow wind warning",
-      "description": "Strong bura (NE wind) with gale force gusts.",
-      "severity": "Moderate",
-      "urgency": "Future",
-      "areas": [
-        "Primorsko-goranska"
-      ]
-    },
-    {
-      "day": "today",
       "event": "Yellow low temperature warning",
       "description": "Cold wave.",
       "severity": "Moderate",
@@ -374,16 +334,6 @@
     },
     {
       "day": "today",
-      "event": "Yellow wind warning",
-      "description": "Strong bura (NE wind) with gale force gusts.",
-      "severity": "Moderate",
-      "urgency": "Future",
-      "areas": [
-        "Ličko-senjska"
-      ]
-    },
-    {
-      "day": "today",
       "event": "Yellow low temperature warning",
       "description": "Cold wave.",
       "severity": "Moderate",
@@ -394,12 +344,42 @@
     },
     {
       "day": "today",
-      "event": "Yellow wind warning",
-      "description": "Strong bura (NE wind) with gale force gusts.",
+      "event": "Žuto upozorenje za vjetar",
+      "description": "Mjestimice pojačana bura. Najjači udari vjetra 35-40 čvorova  (65-75 km/h)",
       "severity": "Moderate",
       "urgency": "Future",
       "areas": [
-        "Zadarska"
+        "Kvarner i Kvarnerić"
+      ]
+    },
+    {
+      "day": "today",
+      "event": "Žuto upozorenje za vjetar",
+      "description": "Mjestimice jaka bura, uglavnom samo na senjskom području. Najjači udari vjetra 35-45 čvorova  (65-85 km/h)",
+      "severity": "Moderate",
+      "urgency": "Future",
+      "areas": [
+        "Velebitski kanal"
+      ]
+    },
+    {
+      "day": "today",
+      "event": "Yellow wind warning",
+      "description": "Locally fresh NE wind. Maximum wind gusts 35-40 knots (65-75 km/h)",
+      "severity": "Moderate",
+      "urgency": "Future",
+      "areas": [
+        "Kvarner i Kvarneric"
+      ]
+    },
+    {
+      "day": "today",
+      "event": "Yellow wind warning",
+      "description": "Locally strong NE wind, mostly only in Senj area. Maximum wind gusts 35-45 knots (65-85 km/h)",
+      "severity": "Moderate",
+      "urgency": "Future",
+      "areas": [
+        "Velebit channel"
       ]
     },
     {
@@ -740,26 +720,86 @@
       "urgency": "Future",
       "areas": [
         "Ličko-senjska"
+      ]
+    },
+    {
+      "day": "day_after_tomorrow",
+      "event": "Žuto upozorenje za vjetar",
+      "description": "Mjestimice jaka bura. Najjači udari vjetra 35-45 čvorova  (65-85 km/h)",
+      "severity": "Moderate",
+      "urgency": "Future",
+      "areas": [
+        "Kvarner i Kvarnerić"
+      ]
+    },
+    {
+      "day": "day_after_tomorrow",
+      "event": "Žuto upozorenje za vjetar",
+      "description": "jaka, mjestimice vrlo jaka bura. Najjači udari vjetra 35-55 čvorova  (65-100 km/h)",
+      "severity": "Moderate",
+      "urgency": "Future",
+      "areas": [
+        "Velebitski kanal"
+      ]
+    },
+    {
+      "day": "day_after_tomorrow",
+      "event": "Žuto upozorenje za vjetar",
+      "description": "Mjestimice pojačana bura. Najjači udari vjetra 35-40 čvorova  (65-75 km/h)",
+      "severity": "Moderate",
+      "urgency": "Future",
+      "areas": [
+        "Sjeverna Dalmacija"
+      ]
+    },
+    {
+      "day": "day_after_tomorrow",
+      "event": "Yellow wind warning",
+      "description": "Locally strong NE wind. Maximum wind gusts 35-45 knot (65-85 km/h)",
+      "severity": "Moderate",
+      "urgency": "Future",
+      "areas": [
+        "Kvarner i Kvarneric"
+      ]
+    },
+    {
+      "day": "day_after_tomorrow",
+      "event": "Yellow wind warning",
+      "description": "Strong, locally near gale NE wind. Maximum wind gusts 35-55 knot (65-100 km/h)",
+      "severity": "Moderate",
+      "urgency": "Future",
+      "areas": [
+        "Velebit channel"
+      ]
+    },
+    {
+      "day": "day_after_tomorrow",
+      "event": "Yellow wind warning",
+      "description": "Locally fresh NE wind. Maximum wind gusts 35-40 knot (65-75 km/h)",
+      "severity": "Moderate",
+      "urgency": "Future",
+      "areas": [
+        "North Dalmatia region"
       ]
     }
   ],
   "rainfall_text": [],
   "adriatic_text": [
-    "Izvješće Službe Pomorskog meteorološkog centra Split DHMZ-a dana 01.12.2026. u 06 sati",
-    "Mjestimice udari bure 35-50, podno Velebita do 80 čvorova, slabit će na 35-40, podno Velebita do 55 čvorova. Na otvorenom moru vrlo mala mogućnost za neverin.",
+    "Izvješće Službe Pomorskog meteorološkog centra Split DHMZ-a dana 01.12.2026. u 19 sati",
+    "Mjestimice udari bure 35-40, na sjevernom Jadranu i na krajnjem jugu do 50, a podno Velebita do 65 čvorova.",
     "Nad Jadranom sa sjeveroistoka jača anticiklonalni greben.",
     "Vremenska prognoza za Jadran za prvih 12 sati",
-    "Bura 10-20, na krajnjem jugu i na sjevernom Jadranu do 30, podno Velebita do 40 čvorova, slabit će na 5-15, na sjevernom Jadranu do 20, na krajnjem jugu do 26, podno Velebita do 30 čvorova. More 2-3, na otvorenom i u Velebitskom kanalu 3-4. Vidljivost 20 km. Pretežno vedro, a na otvorenom moru promjenjivo oblačno uz malu mogućnost za pljusak s grmljavinom.",
-    "Umjerena do jaka, podno Velebita mjestimice vrlo jaka bura će slabiti na slabu do umjerenu, na krajnjem jugu i u Velebitskom kanalu mjestimice jaku. More malo do umjereno valovito, na otvorenom je moguće valovito. Pretežno vedro, a na otvorenom moru promjenjivo oblačno uz vrlo malu mogućnost za pljusak s grmljavinom."
+    "Bura 6-16, na srednjem Jadranu u početku do 20, na sjevernom i na krajnjem jugu do 26, a podno Velebita do 34 čvora, na sjevernom Jadranu će slabjeti na 6-16, podno Velebita do 28 čvorova. Na otvorenom moru sjeverozapadni vjetar 6-16, na srednjem i južnom Jadranu do 20 čvorova. More 2-3, na otvorenom i u Velebitskom kanalu je moguće 4. Vidljivost 20 km. Pretežno vedro, a na otvorenom moru promjenjivo oblačno, na srednjem i južnom Jadranu uz malu mogućnost za kišu ili pljusak.",
+    "Slaba do umjerena, pod Velebitom i na krajnjem jugu Jadrana pojačana od jaka bura. Na otvorenom moru, a poslijepodne i uz obalu srednjeg Jadrana slab do umjeren, na srednjem i južnom Jadranu mjestimice pojačan sjeverozapadni vjetar. More malo do umjereno valovito, na otvorenom srednjeg i južnog Jadrana i valovito. Pretežno vedro, a na otvorenom moru promjenjivo oblačno."
   ],
   "sailors_text": [
-    "VREMENSKO IZVJEŠĆE, dan 01.12.2026 u 06:00 sati",
-    "Mjestimice udari NE vjetra 35-50, podno Velebita do 80 čvorova, slabit će na 35-40, podno Velebita do 55 čvorova. Na otvorenom moru vrlo mala mogućnost za neverin.",
-    "Nad Jadranom sa sjeveroistoka jača anticiklonalni greben.",
-    "Vremenska prognoza za sljedeća 24 sata, vrijedi do: 02.12.2026 u 06 sati",
-    "NE vjetar 12-26, južno i istočno od Istre do 32, podno Velebita do 40 čvorova, slabit će na 4-14, podno Velebita do 24 čvora. More 3-4. Vidljivost 20 km. Pretežno vedro, a na otvorenom moru promjenjivo oblačno uz vrlo malu mogućnost za pljusak s grmljavinom, uglavnom na jugu područja.",
-    "NE, na otvorenom moru samo ponegdje NW vjetar 10-20 čvorova. NE vjetar će sredinom dana uz obalu oslabiti na 5-15 čvorova, te potkraj dana samo ponegdje kratkotrajno pojačati na 10-20 čvorova. More 2-3, na otvorenom je moguće 4. Vidljivost 20 km. Pretežno vedro, a na otvorenom moru promjenjivo oblačno uz malu mogućnost za pljusak s grmljavinom.",
-    "Na krajnjem jugu NE vjetar 12-26, još u početku do 30 čvorova. Drugdje N i NE vjetar 10-20 čvorova, sredinom dana će oslabiti na 5-15 čvorova. More 2-3, na otvorenom 3-4. Vidljivost 20 km. Pretežno vedro, a na otvorenom moru promjenjivo oblačno uz malu mogućnost za pljusak s grmljavinom."
+    "VREMENSKO IZVJEŠĆE, dan 01.12.2026 u 18:00 sati",
+    "Mjestimice udari NE vjetra 35-40, na sjevernom Jadranu i na krajnjem jugu do 50, a podno Velebita do 65 čvorova.",
+    "Nad Jadranom se sa sjeveroistoka pruža anticiklonalni greben.",
+    "Vremenska prognoza za sljedeća 24 sata, vrijedi do: 02.12.2026 u 18 sati",
+    "Pod Velebitom vjetar NE 16-34, postupno u slabljenju na 12-24 čvora. Drugdje vjetar NE i NW 6-16, danas NE do 22 čvora. More 2-3, u početku ponegdje 4. Vidljivost 20 km. Pretežno vedro, na otvorenom moru promjenjivo oblačno.",
+    "Vjetar NE 6-16, u početku na sjeveru područja do 20 čvorova. Na otvorenom moru, a poslijepodne i uz obalu vjetar NW 4-14, na otvorenom moru do 18 čvorova. More 2-3, na otvorenom je moguće 4. Vidljivost 20 km. Pretežno vedro, a na otvorenom moru promjenjivo oblačno, još u početku uz malu mogućnost za kišu ili pljusak.",
+    "Na krajnjem jugu vjetar NE 12-24 čvora, a drugdje NE 6-16, poslijepodne 4-12 čvorova. Na otvorenom moru i vjetar NW 8-18 čvorova. More 2-3, na otvorenom 3-4. Vidljivost 20 km. Pretežno vedro, a na otvorenom moru promjenjivo oblačno, još u početku uz malu mogućnost za kišu ili pljusak."
   ],
   "croatia_forecast_text": []
 }
