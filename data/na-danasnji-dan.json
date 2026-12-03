@@ -1,7 +1,7 @@
 {
   "source": "Hrvatska povijesna referenca",
   "source_url": "https://www.index.hr/kalendar",
-  "updated_at": "2026-12-01T21:37:02.419Z",
+  "updated_at": "2026-12-03T02:43:02.679Z",
   "dates": {
     "01-01": {
       "date": "01-01",
@@ -2410,15 +2410,45 @@
     },
     "02-17": {
       "date": "02-17",
-      "source": "PatriaSoul",
-      "source_url": "https://patriasoul.github.io/Patriasoul-portal-v2/",
-      "events": []
+      "source": "Hrvatska Wikipedija",
+      "source_url": "https://hr.wikipedia.org/",
+      "events": [
+        {
+          "year": 1854,
+          "text": "Britanija je priznala nezavisnost Slobodne Države Oranje u današnjoj Provinciji Slobodna Država, Južna Afrika"
+        },
+        {
+          "year": 1895,
+          "text": "Balet Labuđe jezero prvi je put izveden u cijelosti s glazbom Čajkovskog u Sankt Peterburgu, Rusija"
+        },
+        {
+          "year": 1960,
+          "text": "The Everly Brothers potpisuju milijun dolara vrijedan ugovor s izdavačkom kućom Warner Brothers Recordsom (izvorno samo filmskom kompanijom, dok nije postala veliki multimedijalni konglomerat)."
+        },
+        {
+          "year": 2008,
+          "text": "Kosovo proglasilo neovisnost od Srbije."
+        },
+        {
+          "year": 2024,
+          "text": "Hrvatska vaterpolska reprezentacija osvojila Svjetsko prvenstvo u Dohi 2024. pobjedom nad Italijom rezultatom 15:13."
+        }
+      ]
     },
     "02-18": {
       "date": "02-18",
-      "source": "PatriaSoul",
-      "source_url": "https://patriasoul.github.io/Patriasoul-portal-v2/",
-      "events": []
+      "source": "Hrvatska Wikipedija",
+      "source_url": "https://hr.wikipedia.org/",
+      "events": [
+        {
+          "year": 1358,
+          "text": "U Zadru sklopljen glasoviti Zadarski mir između Mletačke Republike i ugarsko-hrvatskog kralja Ludovika I. Anžuvinca kojim su se Mlečani odrekli Dalmacije."
+        },
+        {
+          "year": 2008,
+          "text": "Afganistan postao prva država koja je priznala nezavisnost Kosova."
+        }
+      ]
     },
     "02-19": {
       "date": "02-19",
@@ -12597,12 +12627,12 @@
           "text": "2008."
         },
         {
-          "year": 1896,
-          "text": "1980."
-        },
-        {
           "year": 1874,
           "text": "1920."
+        },
+        {
+          "year": 1896,
+          "text": "1980."
         },
         {
           "year": 1924,
@@ -13151,36 +13181,16 @@
     },
     "11-30": {
       "date": "11-30",
-      "source": "Index Kalendar",
-      "source_url": "https://www.index.hr/kalendar?datum=3011",
+      "source": "Hrvatska Wikipedija",
+      "source_url": "https://hr.wikipedia.org/",
       "events": [
         {
-          "year": 1872,
-          "text": "Prva međunarodna nogometna utakmica"
+          "year": 1919,
+          "text": "Osnovana Zagrebačka filharmonija"
         },
         {
-          "year": 1990,
-          "text": "Premijerno prikazan horor-triler Misery MISERY, psiholo&#x161;ki horor-triler nastao prema istoimenom romanu Stephena Kinga, premijeru je imao 30. studenoga 1990., a danas se smatra jednim od najboljih filmova svog &#x17E;anra."
-        },
-        {
-          "year": 1885,
-          "text": "Hitlerov čovjek u zatvoru je bio kratko. Njegova palica prodana je za 730.000 dolara"
-        },
-        {
-          "year": 1885,
-          "text": "1960."
-        },
-        {
-          "year": 1957,
-          "text": "1957."
-        },
-        {
-          "year": 2013,
-          "text": "2013."
-        },
-        {
-          "year": 1900,
-          "text": "1900."
+          "year": 2005,
+          "text": "Završila je primarna misija letjelice Mars Express"
         }
       ]
     },
@@ -13213,16 +13223,20 @@
       "source_url": "https://www.index.hr/kalendar?datum=0212",
       "events": [
         {
-          "year": 1823,
-          "text": "Predstavljena Monroeova doktrina"
+          "year": 2002,
+          "text": "Osnovan Index"
+        },
+        {
+          "year": 1988,
+          "text": "Benazir Bhutto postala premijerka Pakistana BENAZIR Bhutto bila je jedna od najsna&#x17E;nijih i najkontroverznijih politi&#x10D;kih figura modernog Pakistana."
         },
         {
           "year": 1805,
           "text": "Bitka kod Austerlitza BITKA kod Austerlitza jedna je od najve&#x107;ih bitaka u vrijeme Napoleona."
         },
         {
-          "year": 2002,
-          "text": "Osnovan Index NA DANA&#x160;NJI dan 2002. godine, dok su svijetom hodali dinosauri, dok je predsjednik bio Stipe Mesi&#x107;, dok smo vjerovali da HDZ vi&#x161;e nikad ne&#x107;e do&#x107;i na vlast i da slijede bolja vremena, osnovan je Index."
+          "year": 1823,
+          "text": "Predstavljena Monroeova doktrina MONROEOVA doktrina bila je okosnica ameri&#x10D;ke vanjske politike gotovo cijelog 19. stolje&#x107;a."
         },
         {
           "year": 1956,
@@ -13233,20 +13247,8 @@
           "text": "Premijerno prikazan Goli pištolj GOLI pi&#x161;tolj (The Naked Gun: From the Files of Police Squad!), premijerno prikazan 2. prosinca 1988. godine, postao je jedna od najprepoznatljivijih i najutjecajnijih filmskih parodija svih vremena."
         },
         {
-          "year": 1948,
-          "text": "Na beogradskoj Marakani izveo je najhladnokrvniji potez u povijesti nogometa"
-        },
-        {
-          "year": 1948,
-          "text": "Antonin Panenka"
-        },
-        {
-          "year": 1973,
-          "text": "Monika Sele&#x161;"
-        },
-        {
-          "year": 1946,
-          "text": "1997."
+          "year": 1971,
+          "text": "Osnovani Ujedinjeni Arapski Emirati KADA se govori o Ujedinjenim Arapskim Emiratima, ve&#x107;ina ljudi prvo pomisli na Dubai, goleme nebodere, luksuzne automobile i naftno bogatstvo."
         }
       ]
     },
@@ -13256,20 +13258,20 @@
       "source_url": "https://www.index.hr/kalendar?datum=0312",
       "events": [
         {
-          "year": 1984,
-          "text": "Katastrofa u Bhopalu"
-        },
-        {
           "year": 1994,
-          "text": "Počela prodaja PlayStationa \"SVI su nam govorili da &#x107;emo propasti\", pri&#x10D;a Kutaragi za AFP u rijetkom intervjuu."
+          "text": "Počela prodaja PlayStationa"
         },
         {
-          "year": 311,
-          "text": "Umro Dioklecijan U RIMSKU je povijest u&#x161;ao kao vladar koji je nakon desetlje&#x107;a kaosa uspio stabilizirati golemo Carstvo, ali i kao car pod &#x10D;ijom su vlasti kr&#x161;&#x107;ani do&#x17E;ivjeli najte&#x17E;i progon."
+          "year": 1984,
+          "text": "Katastrofa u Bhopalu NA DANA&#x160;NJI dan 1984. godine dogodila se nesre&#x107;a u indijskom gradu Bhopalu."
         },
         {
           "year": 2018,
           "text": "Modrićeva Zlatna lopta NA DANA&#x160;NJI DAN Luka Modri&#x107; primio je najve&#x107;u individualnu nagradu u svijetu nogometa - Zlatnu loptu."
+        },
+        {
+          "year": 311,
+          "text": "Umro Dioklecijan U RIMSKU je povijest u&#x161;ao kao vladar koji je nakon desetlje&#x107;a kaosa uspio stabilizirati golemo Carstvo, ali i kao car pod &#x10D;ijom su vlasti kr&#x161;&#x107;ani do&#x17E;ivjeli najte&#x17E;i progon."
         },
         {
           "year": 1979,
@@ -13288,12 +13290,12 @@
           "text": "1849."
         },
         {
-          "year": 1995,
-          "text": "1995."
-        },
-        {
           "year": 1980,
           "text": "1980."
+        },
+        {
+          "year": 1995,
+          "text": "1995."
         }
       ]
     },
