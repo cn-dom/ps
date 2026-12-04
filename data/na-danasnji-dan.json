@@ -1,7 +1,7 @@
 {
   "source": "Hrvatska povijesna referenca",
   "source_url": "https://www.index.hr/kalendar",
-  "updated_at": "2026-12-03T02:43:02.679Z",
+  "updated_at": "2026-12-04T04:35:43.739Z",
   "dates": {
     "01-01": {
       "date": "01-01",
@@ -2437,18 +2437,9 @@
     },
     "02-18": {
       "date": "02-18",
-      "source": "Hrvatska Wikipedija",
-      "source_url": "https://hr.wikipedia.org/",
-      "events": [
-        {
-          "year": 1358,
-          "text": "U Zadru sklopljen glasoviti Zadarski mir između Mletačke Republike i ugarsko-hrvatskog kralja Ludovika I. Anžuvinca kojim su se Mlečani odrekli Dalmacije."
-        },
-        {
-          "year": 2008,
-          "text": "Afganistan postao prva država koja je priznala nezavisnost Kosova."
-        }
-      ]
+      "source": "PatriaSoul",
+      "source_url": "https://patriasoul.github.io/Patriasoul-portal-v2/",
+      "events": []
     },
     "02-19": {
       "date": "02-19",
@@ -13181,16 +13172,36 @@
     },
     "11-30": {
       "date": "11-30",
-      "source": "Hrvatska Wikipedija",
-      "source_url": "https://hr.wikipedia.org/",
+      "source": "Index Kalendar",
+      "source_url": "https://www.index.hr/kalendar?datum=3011",
       "events": [
         {
-          "year": 1919,
-          "text": "Osnovana Zagrebačka filharmonija"
+          "year": 1872,
+          "text": "Prva međunarodna nogometna utakmica"
         },
         {
-          "year": 2005,
-          "text": "Završila je primarna misija letjelice Mars Express"
+          "year": 1990,
+          "text": "Premijerno prikazan horor-triler Misery MISERY, psiholo&#x161;ki horor-triler nastao prema istoimenom romanu Stephena Kinga, premijeru je imao 30. studenoga 1990., a danas se smatra jednim od najboljih filmova svog &#x17E;anra."
+        },
+        {
+          "year": 1885,
+          "text": "Hitlerov čovjek u zatvoru je bio kratko. Njegova palica prodana je za 730.000 dolara"
+        },
+        {
+          "year": 1885,
+          "text": "1960."
+        },
+        {
+          "year": 1957,
+          "text": "1957."
+        },
+        {
+          "year": 2013,
+          "text": "2013."
+        },
+        {
+          "year": 1900,
+          "text": "1900."
         }
       ]
     },
@@ -13313,16 +13324,16 @@
           "text": "Pronađen brod Mary Celeste MARY Celeste jedan je od najpoznatijih pomorskih misterija"
         },
         {
-          "year": 1963,
-          "text": "Sjajni Ukrajinac desetljećima je držao nedodirljiv svjetski rekord"
-        },
-        {
-          "year": 1963,
-          "text": "Sergej Bubka"
+          "year": 1893,
+          "text": "Pisao je u raznim novinama, išao ratovati u Španjolsku, ali život je završio tragično"
         },
         {
           "year": 1893,
           "text": "1941."
+        },
+        {
+          "year": 1963,
+          "text": "Sergej Bubka"
         },
         {
           "year": 1892,
