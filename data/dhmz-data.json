@@ -1,6 +1,6 @@
 {
   "source": "DHMZ",
-  "updated_at": "2026-12-04T14:56:00.323444+00:00",
+  "updated_at": "2026-12-04T22:32:12.391288+00:00",
   "warnings": [
     {
       "day": "today",
@@ -1225,21 +1225,21 @@
   ],
   "rainfall_text": [],
   "adriatic_text": [
-    "Izvješće Službe Pomorskog meteorološkog centra Split DHMZ-a dana 04.12.2026. u 12 sati",
-    "Mjestimice udari bure 35-45, podno Velebita i do 70 čvorova. Na otvorenom moru srednjeg i južnog Jadrana mjestimice udari sjeverozapadnog vjetra oko 35 čvorova.",
+    "Izvješće Službe Pomorskog meteorološkog centra Split DHMZ-a dana 04.12.2026. u 19 sati",
+    "Mjestimice udari bure 35-45, podno Velebita i do 75 čvorova.",
     "Sa sjevera se prema Jadranu proteže anticiklonalni greben.",
     "Vremenska prognoza za Jadran za prvih 12 sati",
-    "Sjeverozapadni vjetar 6-16, na sjevernom do 20, a na otvorenom moru srednjeg i južnog Jadrana do 22 čvora. Uz obalu sjevernog, a još u početku i srednjeg te na krajnjem jugu Jadrana bura 10-20, podno Velebita 14-28, mjestimice i do 36 čvorova. More 2-3, na otvorenom srednjeg i južnog Jadrana te pod Velebitom 3-4. Vidljivost 20 km. Pretežno vedro.",
-    "Umjerena do pojačana, mjestimice jaka, podno Velebita i vrlo jaka i olujna bura. Na otvorenom moru umjeren do pojačan, na srednjem i južnom Jadranu i jak sjeverozapadni vjetar. More malo do umjereno valovito, na otvorenom i pod Velebitom i valovito. Pretežno vedro."
+    "Bura 6-16, mjestimice do 20, podno Velebita 14-28, mjestimice do 34 čvora. Na otvorenom moru i sjeverozapadni vjetar 10-20 čvorova. More 2-3, na otvorenom srednjeg i južnog Jadrana te pod Velebitom ponegdje 3-4. Vidljivost 20 km. Pretežno vedro, samo ponegdje umjerena naoblaka.",
+    "Umjerena do pojačana, mjestimice jaka, podno Velebita i vrlo jaka i olujna bura. Na otvorenom moru i umjeren do pojačan sjeverozapadni vjetar. More malo do umjereno valovito, na otvorenom i pod Velebitom ponegdje i valovito. Pretežno vedro, samo ponegdje umjerena naoblaka."
   ],
   "sailors_text": [
-    "VREMENSKO IZVJEŠĆE, dan 04.12.2026 u 12:00 sati",
-    "Mjestimice udari NE vjetra 35-45, podno Velebita i do 70 čvorova. Na otvorenom moru srednjeg i južnog Jadrana mjestimice udari NW vjetra oko 35 čvorova.",
+    "VREMENSKO IZVJEŠĆE, dan 04.12.2026 u 18:00 sati",
+    "Mjestimice udari NE vjetra 35-45, podno Velebita i do 75 čvorova.",
     "Sa sjevera se prema Jadranu proteže anticiklonalni greben.",
-    "Vremenska prognoza za sljedeća 24 sata, vrijedi do: 05.12.2026 u 12 sati",
-    "Vjetar NE, na otvorenom moru i NW 8-18, podno Velebita NE 14-28, ponegdje i do 36 čvorova. More 2-3, pod Velebitom, sutra od jutra i na otvorenom moguće 4. Vidljivost 20 km. Pretežno vedro.",
-    "Vjetar NW 6-16, na otvorenom moru do 22 čvora. Još u početku pa ponovno u noći uz obalu vjetar NE 8-18, sutra do 24 čvora. More 2-3, na otvorenom 3-4. Vidljivost 20 km. Pretežno vedro.",
-    "Vjetar NW 6-16, na otvorenom moru do 22 čvora. Još u početku na krajnjem jugu Jadrana, u noći i drugdje uz obalu vjetar NE 8-18, sutra na jugu područja do 24 čvora. More 2-3, na otvorenom 3-4. Vidljivost 20 km. Pretežno vedro."
+    "Vremenska prognoza za sljedeća 24 sata, vrijedi do: 05.12.2026 u 18 sati",
+    "Vjetar NE, na otvorenom i NW 10-20, pod Velebitom NE 14-28, mjestimice do 34, sutra prema kraju dana i do 38 čvorova. More 2-3, pod Velebitom, sutra od jutra i na otvorenom ponegdje moguće 4. Vidljivost 20 km. Pretežno vedro, samo ponegdje umjerena naoblaka.",
+    "Vjetar u okretanju na NE 6-16, mjestimice do 20, sutra od jutra do 24 čvora. Na otvorenom moru i NW vjetar 10-20 čvorova. More 2-3, na otvorenom ponegdje 3-4. Vidljivost 20 km. Pretežno vedro, samo ponegdje umjerena naoblaka.",
+    "Vjetar u okretanju na NE 6-16, mjestimice do 20, sutra od jutra na jugu područja do 24 čvora. Na otvorenom moru i NW vjetar 10-20 čvorova. More 2-3, na otvorenom ponegdje 3-4. Vidljivost 20 km. Pretežno vedro, samo ponegdje umjerena naoblaka."
   ],
   "croatia_forecast_text": []
 }
