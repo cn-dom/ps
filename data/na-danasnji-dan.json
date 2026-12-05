@@ -1,7 +1,7 @@
 {
   "source": "Hrvatska povijesna referenca",
   "source_url": "https://www.index.hr/kalendar",
-  "updated_at": "2026-12-04T04:35:43.739Z",
+  "updated_at": "2026-12-05T12:17:54.910Z",
   "dates": {
     "01-01": {
       "date": "01-01",
@@ -2410,30 +2410,9 @@
     },
     "02-17": {
       "date": "02-17",
-      "source": "Hrvatska Wikipedija",
-      "source_url": "https://hr.wikipedia.org/",
-      "events": [
-        {
-          "year": 1854,
-          "text": "Britanija je priznala nezavisnost Slobodne Države Oranje u današnjoj Provinciji Slobodna Država, Južna Afrika"
-        },
-        {
-          "year": 1895,
-          "text": "Balet Labuđe jezero prvi je put izveden u cijelosti s glazbom Čajkovskog u Sankt Peterburgu, Rusija"
-        },
-        {
-          "year": 1960,
-          "text": "The Everly Brothers potpisuju milijun dolara vrijedan ugovor s izdavačkom kućom Warner Brothers Recordsom (izvorno samo filmskom kompanijom, dok nije postala veliki multimedijalni konglomerat)."
-        },
-        {
-          "year": 2008,
-          "text": "Kosovo proglasilo neovisnost od Srbije."
-        },
-        {
-          "year": 2024,
-          "text": "Hrvatska vaterpolska reprezentacija osvojila Svjetsko prvenstvo u Dohi 2024. pobjedom nad Italijom rezultatom 15:13."
-        }
-      ]
+      "source": "PatriaSoul",
+      "source_url": "https://patriasoul.github.io/Patriasoul-portal-v2/",
+      "events": []
     },
     "02-18": {
       "date": "02-18",
@@ -3636,79 +3615,95 @@
     },
     "04-24": {
       "date": "04-24",
-      "source": "Index Kalendar",
-      "source_url": "https://www.index.hr/kalendar?datum=2404",
+      "source": "Hrvatska Wikipedija",
+      "source_url": "https://hr.wikipedia.org/",
       "events": [
         {
-          "year": 1918,
-          "text": "Prva tenkovska bitka u povijesti"
+          "year": 1184,
+          "text": "Okončanje opsade Troje grčkom obmanom trojanskim konjem."
         },
         {
-          "year": 1990,
-          "text": "Lansiran teleskop Hubble KAD JE SVEMIRSKI shuttle Discovery 24. travnja 1990. poletio iz Kennedyjeva svemirskog centra, u njegovu teretnom prostoru nalazio se jedan od najambicioznijih znanstvenih instrumenata ikad izgra&#x111;enih"
+          "year": 1846,
+          "text": "Američko-meksički rat"
+        },
+        {
+          "year": 1877,
+          "text": "Započeo Rusko-turski rat."
+        },
+        {
+          "year": 1913,
+          "text": "Svečanost otvorenja Woolworth Buildinga održana je u New Yorku."
+        },
+        {
+          "year": 1916,
+          "text": "Uskrsni ustanak: Irsko republikansko bratstvo započelo je pobunu u Irskoj."
+        },
+        {
+          "year": 1955,
+          "text": "Završni akt Konferencije u Bandungu, u Indoneziji."
         },
         {
           "year": 1967,
-          "text": "Hrvatski košarkaški velikan bio je avangarda i jedan od najskupljih igrača svog doba"
+          "text": "Svemirska letjelica Sojuz 1 pala je u Sibiru, ubivši kozmonauta Vladimira Komarova."
         },
         {
-          "year": 1967,
-          "text": "Dino Ra&#x111;a"
+          "year": 1972,
+          "text": "Potres na Tajvanu pogodio područje općine Ruisui, ubivši petero ljudi. J. B. Hickman, D. V. Wiltschko, J.-H. Hung, P. Fang, Y. Bock, Structure and evolution of the active fold-and thrust belt of southwestern Taiwan from Global Positioning System analysis. Geology and geophysics of an arc-continent collision, Tajvan, T. B. Byrne, C.- S. Liu, 2002."
         },
         {
-          "year": 1942,
-          "text": "Barbra Streisand"
-        },
-        {
-          "year": 1856,
-          "text": "1951."
-        },
-        {
-          "year": 1986,
-          "text": "1986."
+          "year": 1980,
+          "text": "Osmorica američkih vojnika poginula u Operaciji Orlova kandža, neuspjelom pokušaju spašavanja taoci u iranskoj talačkoj krizi."
         }
       ]
     },
     "04-25": {
       "date": "04-25",
-      "source": "Index Kalendar",
-      "source_url": "https://www.index.hr/kalendar?datum=2504",
+      "source": "Hrvatska Wikipedija",
+      "source_url": "https://hr.wikipedia.org/",
       "events": [
         {
-          "year": 1987,
-          "text": "Reagan održao govor u kojem žestoko kritizira carine"
+          "year": 1719,
+          "text": "Prvi je put objavljen Robinson Crusoe, roman Daniela Defoea."
         },
         {
-          "year": 1915,
-          "text": "Početak Bitke kod Galipolja BITKA kod Galipolja, poznata i kao Dardanelaska kampanja, bila je jedna od najzna&#x10D;ajnijih operacija Prvog svjetskog rata. Odvijala se od 25. travnja 1915. do 9. sije&#x10D;nja 1916. na poluotoku Galipolju u Osmanskom Carstvu (dana&#x161;nja Turska)."
+          "year": 1776,
+          "text": "Veliki požar u Varaždinu."
         },
         {
-          "year": 1945,
-          "text": "Američki i sovjetski vojnici susreli se na rijeci Elbi SASTANAK sovjetskih i ameri&#x10D;kih trupa na rijeci Elbi 25. travnja 1945. godine, poznat kao \"Dan Elbe\" (Elbe Day), predstavlja jedan od klju&#x10D;nih trenutaka zavr&#x161;nice Drugog svjetskog rata u Europi."
+          "year": 1792,
+          "text": "Giljotina je prvi put korištena u izvršenju smrtne kazne u Francuskoj."
         },
         {
-          "year": 1997,
-          "text": "U kina je stigao film Romy and Michele's High School Reunion FILM je ostvario skroman uspjeh u kinima, ali s godinama je postao kultni klasik."
+          "year": 1848,
+          "text": "Josip Jelačić, hrvatski ban, proglasom ukida kmetstvo u Hrvatskoj."
         },
         {
           "year": 1898,
-          "text": "Počeo rat Španjolske i SAD-a &#x160;PANJOLSKO-AMERI&#x10C;KI rat iz 1898. bio je kratak, ali presudan sukob koji je ozna&#x10D;io kraj jedne epohe i po&#x10D;etak nove globalne sile."
+          "text": "Španjolsko-američki rat: američki Kongres retroaktivno je objavio rat Španjolskoj."
         },
         {
-          "year": 1947,
-          "text": "Bio je najgenijalniji nogometni um ikada. Smatrali su ga Božjim darom"
+          "year": 1915,
+          "text": "Dan ANZAC-a: australski i novozelandski vojni korpusi iskrcali su se kod Anzac Covea tijekom amfibijske invazije Galipolja u Turskoj u I svjetskom ratu."
         },
         {
-          "year": 1947,
-          "text": "2016."
+          "year": 1953,
+          "text": "Molekularna struktura nukleinskih kiselina: James Watson i Francis Crick su u znanstvenom časopisu Nature objavili Strukturu deoksiribonukleinske kiseline."
         },
         {
-          "year": 1940,
-          "text": "Al Pacino"
+          "year": 1974,
+          "text": "Pjesma Grândola Vila Morena Zece Afonsa emitirana je na radiju, označivši početak Revolucije karanfila, beskrvnog puča protiv režima Estado Novo u Portugalu."
         },
         {
-          "year": 1599,
-          "text": "1658."
+          "year": 1983,
+          "text": "Hladni rat: sovjetski vođa Jurij Andropov pozvao je američku učenicu Samanthu Smith u posjet Moskvi, Lenjingradu i kampu mladih pionira Artek."
+        },
+        {
+          "year": 1985,
+          "text": "Dire Straits započeli svjetsku turneju koncertom u Splitu"
+        },
+        {
+          "year": 2015,
+          "text": "U razornome potresu u Nepalu koji je najteže pogodio glavni grad Kathmandu poginulo je više od ljudi, a preko je ranjeno. [http://www.24sata.hr/svijet/vise-od-4400-mrtvih-milijun-djece-u-nepalu-treba-pomoc-416742 www.24sata.hr], \"Više od 4400 mrtvih: Milijun djece u Nepalu treba pomoć\", objavljeno i pristupljeno 28. travnja 2015."
         }
       ]
     },
@@ -6287,16 +6282,16 @@
           "text": "Završio najduži meč u povijesti profesionalnog tenisa TENIS je kroz svoju povijest vidio brojne epske dvoboje, no nijedan nije ni pribli&#x17E;no nalikovao onome &#x161;to se dogodilo na Wimbledonu u lipnju 2010. godine."
         },
         {
-          "year": 1802,
-          "text": "Francuski plemić borio se za prava crnaca i siromašnih, ali pamtimo ga po d'Artagnanu"
-        },
-        {
-          "year": 1802,
-          "text": "1870."
+          "year": 2011,
+          "text": "Splitski genije stvorio je nepobjedivi Hajduk. Osvajao je titule u šest država"
         },
         {
           "year": 1911,
           "text": "1995."
+        },
+        {
+          "year": 1802,
+          "text": "1870."
         },
         {
           "year": 2011,
@@ -7311,16 +7306,16 @@
           "text": "U kina stigao Vitez tame 18. SRPNJA 2008. godine u kina je stigao Vitez tame (The Dark Knight), drugi dio trilogije o Batmanu u re&#x17E;iji Christophera Nolana."
         },
         {
-          "year": 1918,
-          "text": "Proveo je 27 godina u zatvoru kako bi promijenio svoje društvo, u tome je uspio"
-        },
-        {
-          "year": 1918,
-          "text": "2013."
+          "year": 1903,
+          "text": "Bio je jedan od najpoznatijih političara svoga vremena. U Zagrebu ima svoj kvart"
         },
         {
           "year": 1967,
           "text": "Vin Diesel"
+        },
+        {
+          "year": 1918,
+          "text": "2013."
         },
         {
           "year": 1903,
@@ -10026,95 +10021,99 @@
     },
     "09-17": {
       "date": "09-17",
-      "source": "Index Kalendar",
-      "source_url": "https://www.index.hr/kalendar?datum=1709",
+      "source": "Hrvatska Wikipedija",
+      "source_url": "https://hr.wikipedia.org/",
       "events": [
         {
-          "year": 1959,
-          "text": "Nikita Hruščov u posjeti SAD-u"
+          "year": 1630,
+          "text": "Boston, Massachusetts osnovan"
         },
         {
-          "year": 1908,
-          "text": "Prva smrt u nekoj avionskoj nesreći THOMAS Selfridge poginuo je prilikom zrakoplovne nesre&#x107;e 1908. godine."
+          "year": 1787,
+          "text": "U Philadelphiji je potpisan ustav SAD-a, najstariji savezni ustav koji je još u uporabi."
         },
         {
-          "year": 1862,
-          "text": "Bitka kod Antietama BITKA kod Antietama, koja se odvila rano ujutro 17. rujna 1862., bila je najkrvaviji jednodnevni sukob u ameri&#x10D;koj vojnoj povijesti."
+          "year": 1809,
+          "text": "Mir između Švedske i Rusije u finskom ratu."
+        },
+        {
+          "year": 1859,
+          "text": "Joshua A. Norton proglašava samoga sebe carem Nortonom I. Sjedinjenih Američkih Država."
+        },
+        {
+          "year": 1934,
+          "text": "Sovjetski Savez se pridružio Ligi naroda (protivili su se Nizozemska, Švicarska i Protugal). [http://www.historyorb.com/countries/soviet-union USSR], The History Orb"
+        },
+        {
+          "year": 1939,
+          "text": "Sovjetski Savez napada Poljsku."
+        },
+        {
+          "year": 1965,
+          "text": "Napad na zračnu luku Aden."
+        },
+        {
+          "year": 1978,
+          "text": "U Camp Davidu su egipatski predsjednik Anwar al-Sadat i izraelski premijer Menahem Begin potpisali, uz posredovanje SAD, \"Sporazum iz Camp Davida\", kojim prestaje ratno stanje između dviju država."
+        },
+        {
+          "year": 1978,
+          "text": "Proslava Trinaest stoljeća kršćanstva u Hrvata u Biskupiji kod Knina s 40.000 vjernika."
         },
         {
           "year": 1991,
-          "text": "Bitka za Šibenik U JESEN 1991. godine &#x160;ibenik se na&#x161;ao na prvoj crti obrane Hrvatske."
+          "text": "Osnovana 99. brigada HV, Zagreb."
         },
         {
-          "year": 1945,
-          "text": "Phil Jackson OBILJE&#x17D;IO je povijest NBA ko&#x161;arke."
+          "year": 1991,
+          "text": "Velikosrpska JRM sprovela pomorsku blokadu Hrvatske."
         },
         {
-          "year": 1947,
-          "text": "Tko je ubio Blaža Kraljevića?"
-        },
-        {
-          "year": 1947,
-          "text": "1992."
-        },
-        {
-          "year": 1948,
-          "text": "2015."
-        },
-        {
-          "year": 1854,
-          "text": "1929."
+          "year": 1991,
+          "text": "Velikosrpski kulturocid u Hrvatskoj: granatirali su vinkovačku Narodnu knjižnicu i čitaonicu u noći sa 16. na 17. rujna. U cijelosti je izgorjela."
         }
       ]
     },
     "09-18": {
       "date": "09-18",
-      "source": "Index Kalendar",
-      "source_url": "https://www.index.hr/kalendar?datum=1809",
+      "source": "Hrvatska Wikipedija",
+      "source_url": "https://hr.wikipedia.org/",
       "events": [
         {
-          "year": 1946,
-          "text": "Uhićen Alojzije Stepinac"
-        },
-        {
-          "year": 1947,
-          "text": "Osnutak CIA-e OSNOVANA 18. rujna 1947., CIA je odigrala klju&#x10D;nu ulogu u nizu tajnih operacija i politi&#x10D;kih intervencija diljem svijeta."
-        },
-        {
           "year": 887,
-          "text": "Bitka kod Makarske U BITCI kod Makarske poginuo je venecijanski du&#x17E;d."
+          "text": "mletački dužd Petar Kandijan poginuo kod Makarske u pokušaju da pokori Neretvane."
         },
         {
-          "year": 1995,
-          "text": "Operacija Una '95. U RUJNU 1995., samo nekoliko tjedana nakon Oluje, Hrvatska vojska pokrenula je vojnu operaciju poznatu kao Una 95."
+          "year": 1739,
+          "text": "Potpisan mir u Beogradu, čime je prekinut Rusko-turski rat"
         },
         {
-          "year": 1986,
-          "text": "Članovi Crvene Jabuke imali tešku nesreću, poginuo Aljoša Buha NA DANA&#x160;NJI dan, 18. rujna 1986. godine, &#x10D;lanovi Crvene jabuke do&#x17E;ivjeli su te&#x161;ku prometnu nesre&#x107;u u Jablanici. Putovali su na koncert u Mostar."
+          "year": 1809,
+          "text": "U Londonu otvorena Kraljevska operna kuća (Royal Opera House)"
         },
         {
-          "year": 1971,
-          "text": "Prerezali su mu glavu napola da ga spase. Umjesto inspiracije, postao je prevarant"
-        },
-        {
-          "year": 1971,
-          "text": "Lance Armstrong"
-        },
-        {
-          "year": 1976,
-          "text": "Ronaldo"
-        },
-        {
-          "year": 1968,
-          "text": "Toni Kuko&#x10D;"
-        },
-        {
-          "year": 1911,
-          "text": "1911."
+          "year": 1851,
+          "text": "Osnovan The New York Times"
         },
         {
           "year": 1931,
-          "text": "1931."
+          "text": "Incident u Mukdenu daje Japanu izgovor napasti i zauzeti Mandžuriju."
+        },
+        {
+          "year": 1934,
+          "text": "Sovjetski Savez primljen u Ligu naroda. [http://www.historyorb.com/countries/soviet-union USSR], The History Orb"
+        },
+        {
+          "year": 1946,
+          "text": "Na Mosoru ubijeni škripari Marijofil Mandić, Zlatko Ćavar, Jure Zovke, Božo Hrkać, Jakiša Alpeza, Vidak Prskalo, Veselko Rezić, Ivan Jurčić, Ivan Kolobarić i Ivan Katura, za čije ubojstvo nitko nikada nije procesuiran. (): [http://www.radiosirokibrijeg.com/index.php?option=com_content&view=article&id=1498&catid=9&Itemid=119 Na Mosoru obilježena 72. obljetnica smrti „Škripara“ ] Radio Široki Brijeg. 17. rujna 2018. Pristupljeno 11. lipnja 2020."
+        },
+        {
+          "year": 1991,
+          "text": "Mještani Sukošana i Debeljaka, hrvatski bojovnici i redarstvenici spriječili prodor velikosrpskog agresora iz pravca aerobaze Zemunik na Jadransku magistralu."
+        },
+        {
+          "year": 1991,
+          "text": "u Samoboru postrojena 151. brigada HV"
         }
       ]
     },
@@ -11734,12 +11733,12 @@
           "text": "Premijera filma \"Romeo i Julija\" SHAKESPEAREOVA pri&#x10D;a dobila je sasvim novo lice, ali zadr&#x17E;ala svoj tragi&#x10D;ni zavr&#x161;etak."
         },
         {
-          "year": 939,
-          "text": "Umro kralj Athelstan &#xC6;THELSTAN, sin Edwarda Starijeg i unuk slavnog Alfreda Velikog, smatra se prvim vladarom koji je ujedinio Englesku pod jednom krunom."
-        },
-        {
           "year": 2006,
           "text": "Počelo prikazivanje horora \"Slagalica strave III\" U BRITANSKIM kinima &#x10D;ak je pet gledatelja izgubilo svijest tijekom projekcija."
+        },
+        {
+          "year": 939,
+          "text": "Umro kralj Athelstan &#xC6;THELSTAN, sin Edwarda Starijeg i unuk slavnog Alfreda Velikog, smatra se prvim vladarom koji je ujedinio Englesku pod jednom krunom."
         },
         {
           "year": 1995,
@@ -13324,6 +13323,10 @@
           "text": "Pronađen brod Mary Celeste MARY Celeste jedan je od najpoznatijih pomorskih misterija"
         },
         {
+          "year": 1534,
+          "text": "Sulejman Veličanstveni osvojio Bagdad KRAJEM 1534. godine osmanski sultan Sulejman Veli&#x10D;anstveni osvojio je Bagdad, nekada&#x161;nju prijestolnicu Abasidskog Kalifata i jedno od najva&#x17E;nijih sredi&#x161;ta islamskog svijeta."
+        },
+        {
           "year": 1893,
           "text": "Pisao je u raznim novinama, išao ratovati u Španjolsku, ali život je završio tragično"
         },
@@ -13351,36 +13354,36 @@
       "source_url": "https://www.index.hr/kalendar?datum=0512",
       "events": [
         {
-          "year": 1941,
-          "text": "Sovjetska protuofenziva kod Moskve"
+          "year": 1918,
+          "text": "Prosinačke žrtve"
         },
         {
-          "year": 1918,
-          "text": "Prosinačke žrtve NA DANA&#x160;NJI dan 1918. godine smrtno je stradalo petnaest osoba na Trgu bana Josipa Jela&#x10D;i&#x107;a."
+          "year": 1941,
+          "text": "Sovjetska protuofenziva kod Moskve OPERACIJA Tajfun, poznata i kao Bitka za Moskvu, bila je velika njema&#x10D;ka ofenziva tijekom Drugog svjetskog rata, pokrenuta u jesen 1941. godine s ciljem brzog osvajanja sovjetske prijestolnice."
         },
         {
           "year": 1952,
           "text": "Velika londonska magla ubila 12.000 ljudi IZME&#x110;U 5. i 9. prosinca grad je prekrila gusta, &#x17E;u&#x107;kasto-crna magla, poznata kao Velika londonska magla, koja je nastala kombinacijom hladnog vremena, zaga&#x111;enja iz industrije i intenzivnog izgaranja ugljena u ku&#x107;anstvima."
         },
         {
-          "year": 1791,
-          "text": "Misterij Mozartove smrti"
+          "year": 2013,
+          "text": "Proveo je 27 godina u zatvoru kako bi promijenio svoje društvo, u tome je uspio"
         },
         {
           "year": 1901,
           "text": "1966."
         },
         {
-          "year": 1791,
-          "text": "Wolfgang Amadeus Mozart"
-        },
-        {
-          "year": 1865,
-          "text": "1865."
+          "year": 2013,
+          "text": "2013."
         },
         {
           "year": 1870,
           "text": "1870."
+        },
+        {
+          "year": 1926,
+          "text": "1926."
         }
       ]
     },
@@ -13757,8 +13760,8 @@
           "text": "Adolf Eichmann osuđen na smrt ADOLF Eichmann (19. o&#x17E;ujka 1906. &#x2013; 31. svibnja 1962.) bio je visoki nacisti&#x10D;ki du&#x17E;nosnik i jedan od glavnih organizatora Holokausta."
         },
         {
-          "year": 1966,
-          "text": "Je li tijelo Walta Disneya zaista zamrznuto nakon smrti?"
+          "year": 1832,
+          "text": "Projektirao je željezničke stanice diljem svijeta, poznajemo ga po tornju u Parizu"
         },
         {
           "year": 1832,
@@ -13769,12 +13772,12 @@
           "text": "1976."
         },
         {
-          "year": 1966,
-          "text": "1966."
-        },
-        {
           "year": 1991,
           "text": "1991."
+        },
+        {
+          "year": 1966,
+          "text": "1966."
         }
       ]
     },
@@ -13808,8 +13811,8 @@
           "text": "Njemački napad mornaricom na britanske obalne gradove DANA 16. prosinca 1914. njema&#x10D;ka ratna mornarica izvela je jedan od najpoznatijih pomorskih napada na britansko tlo u Prvom svjetskom ratu."
         },
         {
-          "year": 1790,
-          "text": "Stvorio je Belgiju, bio je jako moćan. Zvali su ga \"ujak Europe\", evo i zašto"
+          "year": 2022,
+          "text": "Rasist, pljuvač i prgavi ljubitelj ratnih zločinaca, ali i genij s božanskom ljevicom"
         },
         {
           "year": 1790,
