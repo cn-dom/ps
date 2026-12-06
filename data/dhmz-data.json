@@ -1,11 +1,11 @@
 {
   "source": "DHMZ",
-  "updated_at": "2026-12-06T07:40:27.547214+00:00",
+  "updated_at": "2026-12-06T17:56:09.018637+00:00",
   "warnings": [
     {
       "day": "today",
       "event": "Žuto upozorenje za snijeg/poledicu",
-      "description": "Mjestimice poledica zbog rosulje koja se smrzava u dodiru s kolnicima i pločnicima.",
+      "description": "Mjestimice poledica.",
       "severity": "Moderate",
       "urgency": "Future",
       "areas": [
@@ -15,7 +15,7 @@
     {
       "day": "today",
       "event": "Žuto upozorenje za snijeg/poledicu",
-      "description": "Mjestimice poledica zbog rosulje koja se smrzava u dodiru s kolnicima i pločnicima.",
+      "description": "Mjestimice poledica.",
       "severity": "Moderate",
       "urgency": "Future",
       "areas": [
@@ -25,7 +25,7 @@
     {
       "day": "today",
       "event": "Žuto upozorenje za snijeg/poledicu",
-      "description": "Mjestimice poledica zbog rosulje koja se smrzava u dodiru s kolnicima i pločnicima.",
+      "description": "Mjestimice poledica.",
       "severity": "Moderate",
       "urgency": "Future",
       "areas": [
@@ -35,7 +35,7 @@
     {
       "day": "today",
       "event": "Žuto upozorenje za snijeg/poledicu",
-      "description": "Mjestimice poledica zbog rosulje koja se smrzava u dodiru s kolnicima i pločnicima.",
+      "description": "Mjestimice poledica.",
       "severity": "Moderate",
       "urgency": "Future",
       "areas": [
@@ -45,7 +45,7 @@
     {
       "day": "today",
       "event": "Žuto upozorenje za snijeg/poledicu",
-      "description": "Mjestimice poledica zbog rosulje koja se smrzava u dodiru s kolnicima i pločnicima.",
+      "description": "Mjestimice poledica.",
       "severity": "Moderate",
       "urgency": "Future",
       "areas": [
@@ -55,7 +55,7 @@
     {
       "day": "today",
       "event": "Žuto upozorenje za snijeg/poledicu",
-      "description": "Mjestimice poledica zbog rosulje koja se smrzava u dodiru s kolnicima i pločnicima.",
+      "description": "Mjestimice poledica.",
       "severity": "Moderate",
       "urgency": "Future",
       "areas": [
@@ -65,7 +65,7 @@
     {
       "day": "today",
       "event": "Žuto upozorenje za snijeg/poledicu",
-      "description": "Mjestimice poledica zbog rosulje koja se smrzava u dodiru s kolnicima i pločnicima.",
+      "description": "Mjestimice poledica.",
       "severity": "Moderate",
       "urgency": "Future",
       "areas": [
@@ -75,7 +75,7 @@
     {
       "day": "today",
       "event": "Žuto upozorenje za snijeg/poledicu",
-      "description": "Mjestimice poledica zbog rosulje koja se smrzava u dodiru s kolnicima i pločnicima.",
+      "description": "Mjestimice poledica.",
       "severity": "Moderate",
       "urgency": "Future",
       "areas": [
@@ -85,7 +85,7 @@
     {
       "day": "today",
       "event": "Žuto upozorenje za snijeg/poledicu",
-      "description": "Mjestimice poledica zbog rosulje koja se smrzava u dodiru s kolnicima i pločnicima.",
+      "description": "Mjestimice poledica.",
       "severity": "Moderate",
       "urgency": "Future",
       "areas": [
@@ -95,7 +95,7 @@
     {
       "day": "today",
       "event": "Žuto upozorenje za snijeg/poledicu",
-      "description": "Mjestimice poledica zbog rosulje koja se smrzava u dodiru s kolnicima i pločnicima.",
+      "description": "Mjestimice poledica.",
       "severity": "Moderate",
       "urgency": "Future",
       "areas": [
@@ -105,7 +105,7 @@
     {
       "day": "today",
       "event": "Žuto upozorenje za snijeg/poledicu",
-      "description": "Mjestimice poledica zbog rosulje koja se smrzava u dodiru s kolnicima i pločnicima.",
+      "description": "Mjestimice poledica.",
       "severity": "Moderate",
       "urgency": "Future",
       "areas": [
@@ -115,7 +115,7 @@
     {
       "day": "today",
       "event": "Žuto upozorenje za snijeg/poledicu",
-      "description": "Mjestimice poledica zbog rosulje koja se smrzava u dodiru s kolnicima i pločnicima.",
+      "description": "Mjestimice poledica.",
       "severity": "Moderate",
       "urgency": "Future",
       "areas": [
@@ -125,7 +125,7 @@
     {
       "day": "today",
       "event": "Žuto upozorenje za snijeg/poledicu",
-      "description": "Mjestimice poledica zbog rosulje koja se smrzava u dodiru s kolnicima i pločnicima.",
+      "description": "Mjestimice poledica.",
       "severity": "Moderate",
       "urgency": "Future",
       "areas": [
@@ -135,7 +135,7 @@
     {
       "day": "today",
       "event": "Žuto upozorenje za snijeg/poledicu",
-      "description": "Mjestimice poledica zbog rosulje koja se smrzava u dodiru s kolnicima i pločnicima.",
+      "description": "Mjestimice poledica.",
       "severity": "Moderate",
       "urgency": "Future",
       "areas": [
@@ -225,7 +225,7 @@
     {
       "day": "today",
       "event": "Yellow snow ice warning",
-      "description": "Freezing drizzle locally, bad road conditions!",
+      "description": "Black ice locally.",
       "severity": "Moderate",
       "urgency": "Future",
       "areas": [
@@ -235,7 +235,7 @@
     {
       "day": "today",
       "event": "Yellow snow ice warning",
-      "description": "Freezing drizzle locally, bad road conditions!",
+      "description": "Black ice locally.",
       "severity": "Moderate",
       "urgency": "Future",
       "areas": [
@@ -245,7 +245,7 @@
     {
       "day": "today",
       "event": "Yellow snow ice warning",
-      "description": "Freezing drizzle locally, bad road conditions!",
+      "description": "Black ice locally.",
       "severity": "Moderate",
       "urgency": "Future",
       "areas": [
@@ -255,7 +255,7 @@
     {
       "day": "today",
       "event": "Yellow snow ice warning",
-      "description": "Freezing drizzle locally, bad road conditions!",
+      "description": "Black ice locally.",
       "severity": "Moderate",
       "urgency": "Future",
       "areas": [
@@ -265,7 +265,7 @@
     {
       "day": "today",
       "event": "Yellow snow ice warning",
-      "description": "Freezing drizzle locally, bad road conditions!",
+      "description": "Black ice locally.",
       "severity": "Moderate",
       "urgency": "Future",
       "areas": [
@@ -275,7 +275,7 @@
     {
       "day": "today",
       "event": "Yellow snow ice warning",
-      "description": "Freezing drizzle locally, bad road conditions!",
+      "description": "Black ice locally.",
       "severity": "Moderate",
       "urgency": "Future",
       "areas": [
@@ -285,7 +285,7 @@
     {
       "day": "today",
       "event": "Yellow snow ice warning",
-      "description": "Freezing drizzle locally, bad road conditions!",
+      "description": "Black ice locally.",
       "severity": "Moderate",
       "urgency": "Future",
       "areas": [
@@ -295,7 +295,7 @@
     {
       "day": "today",
       "event": "Yellow snow ice warning",
-      "description": "Freezing drizzle locally, bad road conditions!",
+      "description": "Black ice locally.",
       "severity": "Moderate",
       "urgency": "Future",
       "areas": [
@@ -305,7 +305,7 @@
     {
       "day": "today",
       "event": "Yellow snow ice warning",
-      "description": "Freezing drizzle locally, bad road conditions!",
+      "description": "Black ice locally.",
       "severity": "Moderate",
       "urgency": "Future",
       "areas": [
@@ -315,7 +315,7 @@
     {
       "day": "today",
       "event": "Yellow snow ice warning",
-      "description": "Freezing drizzle locally, bad road conditions!",
+      "description": "Black ice locally.",
       "severity": "Moderate",
       "urgency": "Future",
       "areas": [
@@ -325,7 +325,7 @@
     {
       "day": "today",
       "event": "Yellow snow ice warning",
-      "description": "Freezing drizzle locally, bad road conditions!",
+      "description": "Black ice locally.",
       "severity": "Moderate",
       "urgency": "Future",
       "areas": [
@@ -335,7 +335,7 @@
     {
       "day": "today",
       "event": "Yellow snow ice warning",
-      "description": "Freezing drizzle locally, bad road conditions!",
+      "description": "Black ice locally.",
       "severity": "Moderate",
       "urgency": "Future",
       "areas": [
@@ -345,7 +345,7 @@
     {
       "day": "today",
       "event": "Yellow snow ice warning",
-      "description": "Freezing drizzle locally, bad road conditions!",
+      "description": "Black ice locally.",
       "severity": "Moderate",
       "urgency": "Future",
       "areas": [
@@ -355,7 +355,7 @@
     {
       "day": "today",
       "event": "Yellow snow ice warning",
-      "description": "Freezing drizzle locally, bad road conditions!",
+      "description": "Black ice locally.",
       "severity": "Moderate",
       "urgency": "Future",
       "areas": [
@@ -395,7 +395,7 @@
     {
       "day": "today",
       "event": "Yellow snow ice warning",
-      "description": "Bad road conditions locally.",
+      "description": "Black ice locally in highlands.",
       "severity": "Moderate",
       "urgency": "Future",
       "areas": [
@@ -464,9 +464,9 @@
     },
     {
       "day": "today",
-      "event": "Narančasto upozorenje za vjetar",
-      "description": "Vrlo jaka, tijekom noći i jutra mjestimice i olujna bura, od sredine dana  postupno u slabljenju na jaku. Najjači udari vjetra 40-75 čvorova  (75-140 km/h)",
-      "severity": "Severe",
+      "event": "Žuto upozorenje za vjetar",
+      "description": "Jaka, mjestimice i vrlo jaka bura. Najjači udari vjetra 40-60 čvorova  (75-110 km/h)",
+      "severity": "Moderate",
       "urgency": "Future",
       "areas": [
         "Velebitski kanal"
@@ -495,7 +495,7 @@
     {
       "day": "today",
       "event": "Žuto upozorenje za vjetar",
-      "description": "Pojačana, mjestimice jaka bura. Najjači udari vjetra 35-50 čvorova  (65-95 km/h)",
+      "description": "Pojačana, mjestimice jaka bura. Najjači udari vjetra 35-45 čvorova  (65-85 km/h)",
       "severity": "Moderate",
       "urgency": "Future",
       "areas": [
@@ -524,9 +524,9 @@
     },
     {
       "day": "today",
-      "event": "Orange wind warning",
-      "description": "Near gale NE wind, locally gale during the night and morning, and from the middle of the day gradually easing to strong. Maximum wind gusts 40-75 knots (75-140 km/h)",
-      "severity": "Severe",
+      "event": "Yellow wind warning",
+      "description": "Strong, locally near gale NE wind. Maximum wind gusts 40-60 knots (75-110 km/h)",
+      "severity": "Moderate",
       "urgency": "Future",
       "areas": [
         "Velebit channel"
@@ -555,7 +555,7 @@
     {
       "day": "today",
       "event": "Yellow wind warning",
-      "description": "Fresh, locally strong NE wind. Maximum wind gusts 35-50 knots (65-95 km/h)",
+      "description": "Fresh, locally strong NE wind. Maximum wind gusts 35-45 knots (65-85 km/h)",
       "severity": "Moderate",
       "urgency": "Future",
       "areas": [
@@ -790,21 +790,21 @@
   ],
   "rainfall_text": [],
   "adriatic_text": [
-    "Izvješće Službe Pomorskog meteorološkog centra Split DHMZ-a dana 06.12.2026. u 06 sati",
-    "Mjestimice udari bure 35-60, podno Velebita i do 75 čvorova. Još u početku na sjevernom Jadranu i otvorenom južnog Jadrana ponegdje moguće more 5.",
+    "Izvješće Službe Pomorskog meteorološkog centra Split DHMZ-a dana 06.12.2026. u 19 sati",
+    "Mjestimice udari bure 35-50, a na dijelu Južnog Jadrana te podno Velebita i do 60 čvorova. Još u početku na otvorenom južnog Jadrana ponegdje moguće more 5.",
     "Sa sjevera se prema Jadranu proteže anticiklonalni greben.",
     "Vremenska prognoza za Jadran za prvih 12 sati",
-    "Bura 12-24, podno Velebita i na južnom Jadranu 14-28, mjestimice do 32, a podno Velebita još u početku i do 38 čvorova. Poslijepodne će na srednjem i dijelu južnog Jadrana oslabjeti na 10-20 čvorova. More 3-4, još u početku na sjevernom Jadranu i otvorenom južnog ponegdje 5, a na krajnjem sjeveru Jadrana 2-3. Vidljivost 20 km. Pretežno vedro, samo ponegdje umjerena naoblaka. Poslijepodne na otvorenom moru južnog Jadrana uz promjenjivu naoblaku mala mogućnost za kišu.",
-    "Umjerena do pojačana, na sjevernom Jadranu mjestimice i jaka bura. Podno Velebita i na južnom Jadranu pojačana do jaka, mjestimice i vrlo jaka bura. More malo do umjereno valovito, na sjevernom i južnom Jadranu i valovito. Pretežno vedro, samo ponegdje umjerena naoblaka, a na otvorenom moru južnog Jadrana uz promjenjivu naoblaku mala mogućnost za kišu."
+    "Bura 12-26, a na južnom Jadranu te podno Velebita mjestimice i do 30 čvorova. More 2-3, na otvorenom ponegdje 4, a još u početku na južnom Jadranu moguće i 5. Vidljivost 20 km. Pretežno vedro, mjestimice s umjerenom naoblakom, a na otvorenom moru srednjeg i južnog Jadrana vrlo mala mogućnost za kišu.",
+    "Slaba do pojačana, mjestimice jaka, na južnom Jadranu te podno Velebita i vrlo jaka bura. More malo do umjereno valovito, na otvorenom ponegdje i valovito. Pretežno vedro, mjestimice s umjerenom naoblakom."
   ],
   "sailors_text": [
-    "VREMENSKO IZVJEŠĆE, dan 06.12.2026 u 06:00 sati",
-    "Mjestimice udari NE vjetra 35-60, podno Velebita i do 75 čvorova. Još u početku na sjevernom Jadranu i otvorenom južnog Jadrana ponegdje moguće more 5.",
+    "VREMENSKO IZVJEŠĆE, dan 06.12.2026 u 18:00 sati",
+    "Mjestimice udari NE vjetra 35-50, a na dijelu Južnog Jadrana te podno Velebita i do 60 čvorova. Još u početku na otvorenom južnog Jadrana ponegdje moguće more 5.",
     "Sa sjevera se prema Jadranu proteže anticiklonalni greben.",
-    "Vremenska prognoza za sljedeća 24 sata, vrijedi do: 07.12.2026 u 06 sati",
-    "Vjetar NE 10-20, mjestimice do 24, podno Velebita 14-28, mjestimice do 32, još u početku i do 38 čvorova. More 2-3, na otvorenom i u Velebitskom kanalu 3-4, još u početku ponegdje moguće i 5. Vidljivost 20 km. Pretežno vedro, samo ponegdje umjerena naoblaka.",
-    "Vjetar NE 12-24, poslijepodne će oslabjeti na 10-20 čvorova. More 3-4, poslijepodne uz obalu u smirivanju na 2-3. Vidljivost 20 km. Pretežno vedro, samo ponegdje umjerena naoblaka.",
-    "Vjetar NE 14-28, na jugu područja do 32. Poslijepodne će na sjeveru područja prolazno oslabjeti na 10-20 čvorova. More 3-4, još u početku na otvorenom moguće i 5. Vidljivost 20 km. Pretežno vedro, poslijepodne i u noći na otvorenom moru uz promjenjivu naoblaku mala mogućnost za kišu."
+    "Vremenska prognoza za sljedeća 24 sata, vrijedi do: 07.12.2026 u 18 sati",
+    "Vjetar NE 12-22 čvora, južno od Istre mjestimice do 26, a podno Velebita i do 30 čvorova. More 2-3, ponegdje moguće 4. Vidljivost 20 km. Pretežno vedro, mjestimice s umjerenom naoblakom.",
+    "Vjetar NE 12-22 čvora, sutra prijepodne u slabljenju na 4-14, mjestimice do 18 čvorova. Poslijepodne na otvorenom moru vjetar N i NW 8-18 čvorova. More 2-3, na otvorenom ponegdje moguće 4. Vidljivost 20 km. Pretežno vedro, mjestimice s umjerenom naoblakom na otvorenom moru vrlo mala mogućnost za kišu.",
+    "Vjetar NE 12-24, na jugu područja mjestimice do 30 čvorova, sutra poslijepodne u slabljenju na 8-18, na jugu područja mjestimice do 22 čvora. More 3-4, još u početku na otvorenom moguće i 5. Vidljivost 20 km. Pretežno vedro, mjestimice s umjerenom naoblakom na otvorenom moru vrlo mala mogućnost za kišu."
   ],
   "croatia_forecast_text": []
 }
