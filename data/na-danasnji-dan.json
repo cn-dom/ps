@@ -1,7 +1,7 @@
 {
   "source": "Hrvatska povijesna referenca",
   "source_url": "https://www.index.hr/kalendar",
-  "updated_at": "2026-12-05T12:17:54.910Z",
+  "updated_at": "2026-12-06T12:15:18.516Z",
   "dates": {
     "01-01": {
       "date": "01-01",
@@ -2410,9 +2410,30 @@
     },
     "02-17": {
       "date": "02-17",
-      "source": "PatriaSoul",
-      "source_url": "https://patriasoul.github.io/Patriasoul-portal-v2/",
-      "events": []
+      "source": "Hrvatska Wikipedija",
+      "source_url": "https://hr.wikipedia.org/",
+      "events": [
+        {
+          "year": 1854,
+          "text": "Britanija je priznala nezavisnost Slobodne Države Oranje u današnjoj Provinciji Slobodna Država, Južna Afrika"
+        },
+        {
+          "year": 1895,
+          "text": "Balet Labuđe jezero prvi je put izveden u cijelosti s glazbom Čajkovskog u Sankt Peterburgu, Rusija"
+        },
+        {
+          "year": 1960,
+          "text": "The Everly Brothers potpisuju milijun dolara vrijedan ugovor s izdavačkom kućom Warner Brothers Recordsom (izvorno samo filmskom kompanijom, dok nije postala veliki multimedijalni konglomerat)."
+        },
+        {
+          "year": 2008,
+          "text": "Kosovo proglasilo neovisnost od Srbije."
+        },
+        {
+          "year": 2024,
+          "text": "Hrvatska vaterpolska reprezentacija osvojila Svjetsko prvenstvo u Dohi 2024. pobjedom nad Italijom rezultatom 15:13."
+        }
+      ]
     },
     "02-18": {
       "date": "02-18",
@@ -3615,95 +3636,79 @@
     },
     "04-24": {
       "date": "04-24",
-      "source": "Hrvatska Wikipedija",
-      "source_url": "https://hr.wikipedia.org/",
+      "source": "Index Kalendar",
+      "source_url": "https://www.index.hr/kalendar?datum=2404",
       "events": [
         {
-          "year": 1184,
-          "text": "Okončanje opsade Troje grčkom obmanom trojanskim konjem."
+          "year": 1918,
+          "text": "Prva tenkovska bitka u povijesti"
         },
         {
-          "year": 1846,
-          "text": "Američko-meksički rat"
-        },
-        {
-          "year": 1877,
-          "text": "Započeo Rusko-turski rat."
-        },
-        {
-          "year": 1913,
-          "text": "Svečanost otvorenja Woolworth Buildinga održana je u New Yorku."
-        },
-        {
-          "year": 1916,
-          "text": "Uskrsni ustanak: Irsko republikansko bratstvo započelo je pobunu u Irskoj."
-        },
-        {
-          "year": 1955,
-          "text": "Završni akt Konferencije u Bandungu, u Indoneziji."
+          "year": 1990,
+          "text": "Lansiran teleskop Hubble KAD JE SVEMIRSKI shuttle Discovery 24. travnja 1990. poletio iz Kennedyjeva svemirskog centra, u njegovu teretnom prostoru nalazio se jedan od najambicioznijih znanstvenih instrumenata ikad izgra&#x111;enih"
         },
         {
           "year": 1967,
-          "text": "Svemirska letjelica Sojuz 1 pala je u Sibiru, ubivši kozmonauta Vladimira Komarova."
+          "text": "Hrvatski košarkaški velikan bio je avangarda i jedan od najskupljih igrača svog doba"
         },
         {
-          "year": 1972,
-          "text": "Potres na Tajvanu pogodio područje općine Ruisui, ubivši petero ljudi. J. B. Hickman, D. V. Wiltschko, J.-H. Hung, P. Fang, Y. Bock, Structure and evolution of the active fold-and thrust belt of southwestern Taiwan from Global Positioning System analysis. Geology and geophysics of an arc-continent collision, Tajvan, T. B. Byrne, C.- S. Liu, 2002."
+          "year": 1967,
+          "text": "Dino Ra&#x111;a"
         },
         {
-          "year": 1980,
-          "text": "Osmorica američkih vojnika poginula u Operaciji Orlova kandža, neuspjelom pokušaju spašavanja taoci u iranskoj talačkoj krizi."
+          "year": 1942,
+          "text": "Barbra Streisand"
+        },
+        {
+          "year": 1856,
+          "text": "1951."
+        },
+        {
+          "year": 1986,
+          "text": "1986."
         }
       ]
     },
     "04-25": {
       "date": "04-25",
-      "source": "Hrvatska Wikipedija",
-      "source_url": "https://hr.wikipedia.org/",
+      "source": "Index Kalendar",
+      "source_url": "https://www.index.hr/kalendar?datum=2504",
       "events": [
         {
-          "year": 1719,
-          "text": "Prvi je put objavljen Robinson Crusoe, roman Daniela Defoea."
-        },
-        {
-          "year": 1776,
-          "text": "Veliki požar u Varaždinu."
-        },
-        {
-          "year": 1792,
-          "text": "Giljotina je prvi put korištena u izvršenju smrtne kazne u Francuskoj."
-        },
-        {
-          "year": 1848,
-          "text": "Josip Jelačić, hrvatski ban, proglasom ukida kmetstvo u Hrvatskoj."
-        },
-        {
-          "year": 1898,
-          "text": "Španjolsko-američki rat: američki Kongres retroaktivno je objavio rat Španjolskoj."
+          "year": 1987,
+          "text": "Reagan održao govor u kojem žestoko kritizira carine"
         },
         {
           "year": 1915,
-          "text": "Dan ANZAC-a: australski i novozelandski vojni korpusi iskrcali su se kod Anzac Covea tijekom amfibijske invazije Galipolja u Turskoj u I svjetskom ratu."
+          "text": "Početak Bitke kod Galipolja BITKA kod Galipolja, poznata i kao Dardanelaska kampanja, bila je jedna od najzna&#x10D;ajnijih operacija Prvog svjetskog rata. Odvijala se od 25. travnja 1915. do 9. sije&#x10D;nja 1916. na poluotoku Galipolju u Osmanskom Carstvu (dana&#x161;nja Turska)."
         },
         {
-          "year": 1953,
-          "text": "Molekularna struktura nukleinskih kiselina: James Watson i Francis Crick su u znanstvenom časopisu Nature objavili Strukturu deoksiribonukleinske kiseline."
+          "year": 1945,
+          "text": "Američki i sovjetski vojnici susreli se na rijeci Elbi SASTANAK sovjetskih i ameri&#x10D;kih trupa na rijeci Elbi 25. travnja 1945. godine, poznat kao \"Dan Elbe\" (Elbe Day), predstavlja jedan od klju&#x10D;nih trenutaka zavr&#x161;nice Drugog svjetskog rata u Europi."
         },
         {
-          "year": 1974,
-          "text": "Pjesma Grândola Vila Morena Zece Afonsa emitirana je na radiju, označivši početak Revolucije karanfila, beskrvnog puča protiv režima Estado Novo u Portugalu."
+          "year": 1997,
+          "text": "U kina je stigao film Romy and Michele's High School Reunion FILM je ostvario skroman uspjeh u kinima, ali s godinama je postao kultni klasik."
         },
         {
-          "year": 1983,
-          "text": "Hladni rat: sovjetski vođa Jurij Andropov pozvao je američku učenicu Samanthu Smith u posjet Moskvi, Lenjingradu i kampu mladih pionira Artek."
+          "year": 1898,
+          "text": "Počeo rat Španjolske i SAD-a &#x160;PANJOLSKO-AMERI&#x10C;KI rat iz 1898. bio je kratak, ali presudan sukob koji je ozna&#x10D;io kraj jedne epohe i po&#x10D;etak nove globalne sile."
         },
         {
-          "year": 1985,
-          "text": "Dire Straits započeli svjetsku turneju koncertom u Splitu"
+          "year": 1947,
+          "text": "Bio je najgenijalniji nogometni um ikada. Smatrali su ga Božjim darom"
         },
         {
-          "year": 2015,
-          "text": "U razornome potresu u Nepalu koji je najteže pogodio glavni grad Kathmandu poginulo je više od ljudi, a preko je ranjeno. [http://www.24sata.hr/svijet/vise-od-4400-mrtvih-milijun-djece-u-nepalu-treba-pomoc-416742 www.24sata.hr], \"Više od 4400 mrtvih: Milijun djece u Nepalu treba pomoć\", objavljeno i pristupljeno 28. travnja 2015."
+          "year": 1947,
+          "text": "2016."
+        },
+        {
+          "year": 1940,
+          "text": "Al Pacino"
+        },
+        {
+          "year": 1599,
+          "text": "1658."
         }
       ]
     },
@@ -4280,67 +4285,79 @@
     },
     "05-09": {
       "date": "05-09",
-      "source": "Index Kalendar",
-      "source_url": "https://www.index.hr/kalendar?datum=0905",
+      "source": "Hrvatska Wikipedija",
+      "source_url": "https://hr.wikipedia.org/",
       "events": [
         {
-          "year": 1941,
-          "text": "Zarobljavanje podmornice U-110 s netaknutim sustavom Enigma"
+          "year": 1859,
+          "text": "Od eksplozije nakon požara u brodskoj barutani potonuo jedrenjak habsburške mornarice vrste brik Triton ispred lokrumske obale, pri čemu je poginulo 95 mornara."
         },
         {
-          "year": 1980,
-          "text": "U kina je stigao Petak 13. KULTNI horor zapo&#x10D;eo je fran&#x161;izu vrijednu vi&#x161;e od 400 milijuna dolara."
+          "year": 1945,
+          "text": "Dan pobjede Njemačka je potpisala bezuvjetnu kapitulaciju sa SSSR-om u Drugom svjetskom ratu."
         },
         {
-          "year": 1672,
-          "text": "Najvažniji Rus nije ni Nikola ni Lenjin, već gromada od čovjeka zvana Petar Veliki"
-        },
-        {
-          "year": 1672,
-          "text": "1725."
-        },
-        {
-          "year": 1949,
-          "text": "Billy Joel"
+          "year": 1950,
+          "text": "Robert Schuman objavio Deklaraciju. Od 1985. taj dan se slavi kao Dan Europe"
         }
       ]
     },
     "05-10": {
       "date": "05-10",
-      "source": "Index Kalendar",
-      "source_url": "https://www.index.hr/kalendar?datum=1005",
+      "source": "Hrvatska Wikipedija",
+      "source_url": "https://hr.wikipedia.org/",
       "events": [
         {
-          "year": 1940,
-          "text": "Njemačka napala Nizozemsku, Belgiju i Luksemburg"
+          "year": 1497,
+          "text": "Talijanski moreplovac Amerigo Vespucci krenuo je na prvo putovanje u Novi svijet, koji će dobiti njegovo ime"
+        },
+        {
+          "year": 1534,
+          "text": "Kristofor Kolumbo skrenuo s kursa i došao na Kajmanske otoke"
+        },
+        {
+          "year": 1801,
+          "text": "Tripolitski paša objavio rat SAD-u čime je započeo Prvi berberski rat"
+        },
+        {
+          "year": 1857,
+          "text": "Izbio je Indijski ustanak 1857. protiv britanske vlasti, koji je nakon godinu dana ratovanja ugušen u krvi"
+        },
+        {
+          "year": 1865,
+          "text": "Uhićen Jefferson Davis"
+        },
+        {
+          "year": 1869,
+          "text": "Dovršena je transkontinentalna pruga koja je povezala istočnu i zapadnu obalu SAD-a"
+        },
+        {
+          "year": 1924,
+          "text": "Za direktora FBI-a postavljen je J. Edgar Hoover"
+        },
+        {
+          "year": 1933,
+          "text": "Nacisti na berlinskom trgu Beberplatz spalili preko 25.000 knjiga"
         },
         {
           "year": 1940,
-          "text": "Churchll postao premijer Ujedinjenog Kraljevstva WINSTON Churchill postao je premijer Ujedinjenog Kraljevstva 10. svibnja 1940., u trenutku kada je Drugi svjetski rat ulazio u kriti&#x10D;nu fazu."
+          "text": "Winston Churchill postavljen za engleskog premijera"
         },
         {
-          "year": 1941,
-          "text": "Rudolf Hess sletio u Škotsku SLIJETANJE Rudolfa Hessa, zamjenika Adolfa Hitlera, u &#x160;kotsku 10. svibnja 1941. jedan je od najneobi&#x10D;nijih i najkontroverznijih doga&#x111;aja Drugog svjetskog rata."
+          "year": 1968,
+          "text": "Vijetnamski rat: U Parizu su počeli mirovni pregovori između SAD-a i Sjevernog Vijetnama"
         },
         {
-          "year": 1940,
-          "text": "Britanci okupirali Island U RANO jutro 10. svibnja 1940. britanski ratni brodovi pojavili su se pred Reykjav&#xED;kom."
+          "year": 1994,
+          "text": "Nelson Mandela inauguriran kao prvi predsjednik JAR-e"
         },
         {
-          "year": 1774,
-          "text": "Bio je poznat po ljubavnicama i apsolutizmu. Nakon njega počeli su neredi"
+          "year": 2007,
+          "text": "Otvoreno je Veleposlanstvo Republike Crne Gore u Zagrebu"
         },
         {
-          "year": 1899,
-          "text": "1956."
-        },
-        {
-          "year": 1939,
-          "text": "2011."
-        },
-        {
-          "year": 1774,
-          "text": "1774."
+          "year": 2020,
+          "text": "Broj ukupnih slučajeva COVID-19 preskočio brojku od 4 000 000"
         }
       ]
     },
@@ -10021,99 +10038,95 @@
     },
     "09-17": {
       "date": "09-17",
-      "source": "Hrvatska Wikipedija",
-      "source_url": "https://hr.wikipedia.org/",
+      "source": "Index Kalendar",
+      "source_url": "https://www.index.hr/kalendar?datum=1709",
       "events": [
         {
-          "year": 1630,
-          "text": "Boston, Massachusetts osnovan"
+          "year": 1959,
+          "text": "Nikita Hruščov u posjeti SAD-u"
         },
         {
-          "year": 1787,
-          "text": "U Philadelphiji je potpisan ustav SAD-a, najstariji savezni ustav koji je još u uporabi."
+          "year": 1908,
+          "text": "Prva smrt u nekoj avionskoj nesreći THOMAS Selfridge poginuo je prilikom zrakoplovne nesre&#x107;e 1908. godine."
         },
         {
-          "year": 1809,
-          "text": "Mir između Švedske i Rusije u finskom ratu."
-        },
-        {
-          "year": 1859,
-          "text": "Joshua A. Norton proglašava samoga sebe carem Nortonom I. Sjedinjenih Američkih Država."
-        },
-        {
-          "year": 1934,
-          "text": "Sovjetski Savez se pridružio Ligi naroda (protivili su se Nizozemska, Švicarska i Protugal). [http://www.historyorb.com/countries/soviet-union USSR], The History Orb"
-        },
-        {
-          "year": 1939,
-          "text": "Sovjetski Savez napada Poljsku."
-        },
-        {
-          "year": 1965,
-          "text": "Napad na zračnu luku Aden."
-        },
-        {
-          "year": 1978,
-          "text": "U Camp Davidu su egipatski predsjednik Anwar al-Sadat i izraelski premijer Menahem Begin potpisali, uz posredovanje SAD, \"Sporazum iz Camp Davida\", kojim prestaje ratno stanje između dviju država."
-        },
-        {
-          "year": 1978,
-          "text": "Proslava Trinaest stoljeća kršćanstva u Hrvata u Biskupiji kod Knina s 40.000 vjernika."
+          "year": 1862,
+          "text": "Bitka kod Antietama BITKA kod Antietama, koja se odvila rano ujutro 17. rujna 1862., bila je najkrvaviji jednodnevni sukob u ameri&#x10D;koj vojnoj povijesti."
         },
         {
           "year": 1991,
-          "text": "Osnovana 99. brigada HV, Zagreb."
+          "text": "Bitka za Šibenik U JESEN 1991. godine &#x160;ibenik se na&#x161;ao na prvoj crti obrane Hrvatske."
         },
         {
-          "year": 1991,
-          "text": "Velikosrpska JRM sprovela pomorsku blokadu Hrvatske."
+          "year": 1945,
+          "text": "Phil Jackson OBILJE&#x17D;IO je povijest NBA ko&#x161;arke."
         },
         {
-          "year": 1991,
-          "text": "Velikosrpski kulturocid u Hrvatskoj: granatirali su vinkovačku Narodnu knjižnicu i čitaonicu u noći sa 16. na 17. rujna. U cijelosti je izgorjela."
+          "year": 1947,
+          "text": "Tko je ubio Blaža Kraljevića?"
+        },
+        {
+          "year": 1947,
+          "text": "1992."
+        },
+        {
+          "year": 1948,
+          "text": "2015."
+        },
+        {
+          "year": 1854,
+          "text": "1929."
         }
       ]
     },
     "09-18": {
       "date": "09-18",
-      "source": "Hrvatska Wikipedija",
-      "source_url": "https://hr.wikipedia.org/",
+      "source": "Index Kalendar",
+      "source_url": "https://www.index.hr/kalendar?datum=1809",
       "events": [
         {
+          "year": 1946,
+          "text": "Uhićen Alojzije Stepinac"
+        },
+        {
+          "year": 1947,
+          "text": "Osnutak CIA-e OSNOVANA 18. rujna 1947., CIA je odigrala klju&#x10D;nu ulogu u nizu tajnih operacija i politi&#x10D;kih intervencija diljem svijeta."
+        },
+        {
           "year": 887,
-          "text": "mletački dužd Petar Kandijan poginuo kod Makarske u pokušaju da pokori Neretvane."
+          "text": "Bitka kod Makarske U BITCI kod Makarske poginuo je venecijanski du&#x17E;d."
         },
         {
-          "year": 1739,
-          "text": "Potpisan mir u Beogradu, čime je prekinut Rusko-turski rat"
+          "year": 1995,
+          "text": "Operacija Una '95. U RUJNU 1995., samo nekoliko tjedana nakon Oluje, Hrvatska vojska pokrenula je vojnu operaciju poznatu kao Una 95."
         },
         {
-          "year": 1809,
-          "text": "U Londonu otvorena Kraljevska operna kuća (Royal Opera House)"
+          "year": 1986,
+          "text": "Članovi Crvene Jabuke imali tešku nesreću, poginuo Aljoša Buha NA DANA&#x160;NJI dan, 18. rujna 1986. godine, &#x10D;lanovi Crvene jabuke do&#x17E;ivjeli su te&#x161;ku prometnu nesre&#x107;u u Jablanici. Putovali su na koncert u Mostar."
         },
         {
-          "year": 1851,
-          "text": "Osnovan The New York Times"
+          "year": 1971,
+          "text": "Prerezali su mu glavu napola da ga spase. Umjesto inspiracije, postao je prevarant"
+        },
+        {
+          "year": 1971,
+          "text": "Lance Armstrong"
+        },
+        {
+          "year": 1976,
+          "text": "Ronaldo"
+        },
+        {
+          "year": 1968,
+          "text": "Toni Kuko&#x10D;"
+        },
+        {
+          "year": 1911,
+          "text": "1911."
         },
         {
           "year": 1931,
-          "text": "Incident u Mukdenu daje Japanu izgovor napasti i zauzeti Mandžuriju."
-        },
-        {
-          "year": 1934,
-          "text": "Sovjetski Savez primljen u Ligu naroda. [http://www.historyorb.com/countries/soviet-union USSR], The History Orb"
-        },
-        {
-          "year": 1946,
-          "text": "Na Mosoru ubijeni škripari Marijofil Mandić, Zlatko Ćavar, Jure Zovke, Božo Hrkać, Jakiša Alpeza, Vidak Prskalo, Veselko Rezić, Ivan Jurčić, Ivan Kolobarić i Ivan Katura, za čije ubojstvo nitko nikada nije procesuiran. (): [http://www.radiosirokibrijeg.com/index.php?option=com_content&view=article&id=1498&catid=9&Itemid=119 Na Mosoru obilježena 72. obljetnica smrti „Škripara“ ] Radio Široki Brijeg. 17. rujna 2018. Pristupljeno 11. lipnja 2020."
-        },
-        {
-          "year": 1991,
-          "text": "Mještani Sukošana i Debeljaka, hrvatski bojovnici i redarstvenici spriječili prodor velikosrpskog agresora iz pravca aerobaze Zemunik na Jadransku magistralu."
-        },
-        {
-          "year": 1991,
-          "text": "u Samoboru postrojena 151. brigada HV"
+          "text": "1931."
         }
       ]
     },
@@ -11592,52 +11605,32 @@
     },
     "10-24": {
       "date": "10-24",
-      "source": "Index Kalendar",
-      "source_url": "https://www.index.hr/kalendar?datum=2410",
+      "source": "Hrvatska Wikipedija",
+      "source_url": "https://hr.wikipedia.org/",
       "events": [
         {
           "year": 1929,
-          "text": "Crni četvrtak"
+          "text": "\"Crni Četvrtak\" propast tržišta vrijednosnim papirima u New York-u."
         },
         {
-          "year": 2014,
-          "text": "Premijerno prikazan John Wick 24. LISTOPADA 2014. godine premijerno je prikazan John Wick, akcijski film o osveti biv&#x161;eg pla&#x107;enika koji je neo&#x10D;ekivano postao jedan od najutjecajnijih akcijskih naslova 21. stolje&#x107;a."
+          "year": 1935,
+          "text": "Italija okupirala Etiopiju."
         },
         {
-          "year": 2025,
-          "text": "Premijerno prikazan film Gattaca 24. LISTOPADA 1997. godine premijeru je imao film Gattaca, redatelja i scenarista Andrewa Niccola, koji je donio hladnu, minimalisti&#x10D;ku i uznemiruju&#x107;e uvjerljivu viziju budu&#x107;nosti u kojoj genetika odre&#x111;uje sudbinu, a slobodna volja postaje luksuz."
+          "year": 1945,
+          "text": "Osnovani Ujedinjeni narodi."
         },
         {
-          "year": 1947,
-          "text": "Walt Disney svjedočio protiv komunista GODINE 1947. Sjedinjene Ameri&#x10D;ke Dr&#x17E;ave bile su u jeku Crvene panike - razdoblja straha od komunisti&#x10D;kog utjecaja koji je zahvatio politiku, dru&#x161;tvo i kulturu."
+          "year": 1964,
+          "text": "Sjeverna Rodezija stekla neovisnost od Ujedinjenog kraljevstva i postaje Republika Zambija (Južna Rodezija ostaje kolonija)."
         },
         {
-          "year": 1917,
-          "text": "Počela Bitka kod Kobarida BITKA kod Kobarida, poznata i kao Dvanaesta bitka na So&#x10D;i ili Caporettska ofenziva, trajala je od 24. listopada do 9. studenoga 1917. i predstavljala jednu od najupe&#x10D;atljivijih pobjeda Sredi&#x161;njih sila u Prvom svjetskom ratu."
+          "year": 2003,
+          "text": "Concorde izvršio posljednji komercijalni let."
         },
         {
-          "year": 1946,
-          "text": "Zemlja prvi put fotografirana iz Svemira PRVA fotografija Zemlje snimljena iz svemira nastala je 24. listopada 1946. godine, samo godinu i pol nakon zavr&#x161;etka Drugog svjetskog rata."
-        },
-        {
-          "year": 1989,
-          "text": "Egon Krenz postao čelnik DDR-a. Posljednji čelnik Istočne Njemačke EGON Krenz, posljednji generalni sekretar Socijalisti&#x10D;ke partije jedinstva Njema&#x10D;ke (SED) i predsjednik Dr&#x17E;avnog vije&#x107;a Njema&#x10D;ke Demokratske Republike (DDR), ostao je kontroverzna li&#x10D;nost njema&#x10D;ke povijesti."
-        },
-        {
-          "year": 1937,
-          "text": "2018."
-        },
-        {
-          "year": 1873,
-          "text": "1873."
-        },
-        {
-          "year": 1944,
-          "text": "1944."
-        },
-        {
-          "year": 1972,
-          "text": "1972."
+          "year": 2007,
+          "text": "Počela gradnja pelješkoga mosta."
         }
       ]
     },
@@ -13393,12 +13386,12 @@
       "source_url": "https://www.index.hr/kalendar?datum=0612",
       "events": [
         {
-          "year": 1991,
-          "text": "Napad JNA na Dubrovnik"
+          "year": 1922,
+          "text": "Irska postaje samostalna"
         },
         {
-          "year": 1922,
-          "text": "Irska postaje samostalna NA DANA&#x160;NJI dan u Dublinu je potpisan dokument kojim je Irska stekla neovisnost."
+          "year": 1991,
+          "text": "Napad JNA na Dubrovnik NA CRNI petak dubrova&#x10D;ki, u rano jutro 6. prosinca 1991. godine, srpsko-crnogorski agresor pokrenuo je sveop&#x107;i napad na grad."
         },
         {
           "year": 1917,
