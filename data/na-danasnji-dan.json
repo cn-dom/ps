@@ -1,7 +1,7 @@
 {
   "source": "Hrvatska povijesna referenca",
   "source_url": "https://www.index.hr/kalendar",
-  "updated_at": "2026-12-06T12:15:18.516Z",
+  "updated_at": "2026-12-07T13:52:45.810Z",
   "dates": {
     "01-01": {
       "date": "01-01",
@@ -1129,30 +1129,9 @@
     },
     "01-21": {
       "date": "01-21",
-      "source": "Hrvatska Wikipedija",
-      "source_url": "https://hr.wikipedia.org/",
-      "events": [
-        {
-          "year": 1699,
-          "text": "Sklopljen je mir u Srijemskim Karlovcima."
-        },
-        {
-          "year": 1793,
-          "text": "Giljotiniranjem je pogubljen Luj XVI., kralj Francuske, nakon što ga je dva dana ranije francuski parlament proglasio krivim za izdaju."
-        },
-        {
-          "year": 1840,
-          "text": "Hrvatski ban Franjo Vlašić, nakon što su Mađari u Požunskom saboru donijeli zaključak o uvođenju mađarskog jezika u javni život Hrvatske, predstavkom je privolio cara i kralja Ferdinanda da ne potvrdi taj zaključak."
-        },
-        {
-          "year": 1899,
-          "text": "Tvrtka Opel je započela s proizvodnjom automobila."
-        },
-        {
-          "year": 1976,
-          "text": "Istovremeno su iz Pariza i Londona poletjela dva Konkorda na prvi komercijalni let."
-        }
-      ]
+      "source": "PatriaSoul",
+      "source_url": "https://patriasoul.github.io/Patriasoul-portal-v2/",
+      "events": []
     },
     "01-22": {
       "date": "01-22",
@@ -1476,66 +1455,9 @@
     },
     "01-30": {
       "date": "01-30",
-      "source": "Hrvatska Wikipedija",
-      "source_url": "https://hr.wikipedia.org/",
-      "events": [
-        {
-          "year": 1595,
-          "text": "Prvi put su izvedeni Romeo i Julija, tregedija Williama Shakespearea."
-        },
-        {
-          "year": 1667,
-          "text": "potpisan Andrusovski mir, čime je završio rusko-poljski rat."
-        },
-        {
-          "year": 1889,
-          "text": "Nadvojvoda Rudolf od Austrije, nasljednik Austro-Ugarskog prijestolja, pronađen je mrtav u dvorcu Mayerling zajedno s ljubavnicom Marijom Vetsera."
-        },
-        {
-          "year": 1933,
-          "text": "Adolf Hitler prisegnuo je za njemačkog kancelara."
-        },
-        {
-          "year": 1945,
-          "text": "Njemački brod \"Wilhelm Gustloff\" potonuo u Baltičkom moru – najveća pomorska nesreća u zabilježenoj povijesti sa 7,000 – 9,000 žrtava."
-        },
-        {
-          "year": 1948,
-          "text": "Hinduistički aktivist Nathuram Godse ubija Mahatmu Ghandija."
-        },
-        {
-          "year": 1948,
-          "text": "Otvorene zimske olimpijske igre u St. Moritzu (Švicarska)."
-        },
-        {
-          "year": 1968,
-          "text": "U Vijetnamskom ratu snage Viet Conga pokrenule su ofenzivu Tết."
-        },
-        {
-          "year": 1972,
-          "text": "Krvava nedjelja (Bloody Sunday), Derry/Londonderry, Sjeverna Irska."
-        },
-        {
-          "year": 1993,
-          "text": "Dr. Franjo Tuđman postavio kamen temeljac za novi Maslenički most"
-        },
-        {
-          "year": 2003,
-          "text": "Belgija službeno priznala istospolne brakove."
-        },
-        {
-          "year": 2020,
-          "text": "NASA umirovila svemirski teleskop Spitzer."
-        },
-        {
-          "year": 2020,
-          "text": "SZO proglasila epidemiju COVID-19 bolesti"
-        },
-        {
-          "year": 2025,
-          "text": "Hrvatska rukometna reprezentacija pobijedila Francusku rezultatom 31:28 u polufinalu svjetskoga prvenstva i ušla u svoje prvo svjetsko finale nakon 2009. [https://www.index.hr/mobile/sport/clanak/hrvatska-francuska-3128-hrvatska-je-u-finalu-svjetskog-prvenstva/2637486.aspx?index_ref=naslovnica_sport_prva_m HRVATSKA - FRANCUSKA 31:28 Hrvatska je u finalu Svjetskog prvenstva]"
-        }
-      ]
+      "source": "PatriaSoul",
+      "source_url": "https://patriasoul.github.io/Patriasoul-portal-v2/",
+      "events": []
     },
     "01-31": {
       "date": "01-31",
@@ -2266,38 +2188,9 @@
     },
     "02-13": {
       "date": "02-13",
-      "source": "Hrvatska Wikipedija",
-      "source_url": "https://hr.wikipedia.org/",
-      "events": [
-        {
-          "year": 1358,
-          "text": "Potpisan Zadarski mir kojim je hrvatsko-ugarski kralj Ludovik I. Anžuvinac porazio Mletke i vratio Zadar pod svoje okrilje."
-        },
-        {
-          "year": 1880,
-          "text": "Thomas Edison promatrao je Edisonov učinak, koji je kasnije oblikovao osnovu dioda vakuumskih cijevi Johna Ambrosea Fleminga."
-        },
-        {
-          "year": 1881,
-          "text": "Hubertine Auclert, vođa francuskih sufražetkinja u Parizu, pokrenula je feminističke novine La Citoyenne."
-        },
-        {
-          "year": 1911,
-          "text": "Osnovan HNK Hajduk Split."
-        },
-        {
-          "year": 1945,
-          "text": "Saveznici su započeli s bombardiranjem Dresdena (grad na istoku Njemačke) u kojem je poginulo ljudi."
-        },
-        {
-          "year": 1970,
-          "text": "Švicarski pisac popularne fantastike Erich von Däniken osuđen je zbog prijevara na tri i pol godine zatvora."
-        },
-        {
-          "year": 2001,
-          "text": "potres u Salvadoru, 315 žrtava."
-        }
-      ]
+      "source": "PatriaSoul",
+      "source_url": "https://patriasoul.github.io/Patriasoul-portal-v2/",
+      "events": []
     },
     "02-14": {
       "date": "02-14",
@@ -2437,9 +2330,18 @@
     },
     "02-18": {
       "date": "02-18",
-      "source": "PatriaSoul",
-      "source_url": "https://patriasoul.github.io/Patriasoul-portal-v2/",
-      "events": []
+      "source": "Hrvatska Wikipedija",
+      "source_url": "https://hr.wikipedia.org/",
+      "events": [
+        {
+          "year": 1358,
+          "text": "U Zadru sklopljen glasoviti Zadarski mir između Mletačke Republike i ugarsko-hrvatskog kralja Ludovika I. Anžuvinca kojim su se Mlečani odrekli Dalmacije."
+        },
+        {
+          "year": 2008,
+          "text": "Afganistan postao prva država koja je priznala nezavisnost Kosova."
+        }
+      ]
     },
     "02-19": {
       "date": "02-19",
@@ -2449,9 +2351,26 @@
     },
     "02-20": {
       "date": "02-20",
-      "source": "PatriaSoul",
-      "source_url": "https://patriasoul.github.io/Patriasoul-portal-v2/",
-      "events": []
+      "source": "Hrvatska Wikipedija",
+      "source_url": "https://hr.wikipedia.org/",
+      "events": [
+        {
+          "year": 1935,
+          "text": "Vrbske žrtve; režim Kraljevine Jugoslavije mučki ubio hrvatske seljake iz Gornje Vrbe i Ruščiće u Slavonskom Brodu"
+        },
+        {
+          "year": 1951,
+          "text": "Meteorit težak 1,9 kg pao je u Molunatu, 40 km od Dubrovnika. Dobio je službeni naziv \"Dubrovnik\"."
+        },
+        {
+          "year": 1960,
+          "text": "The Rocking Kings sviraju s tada 17-godišnjim gitaristom Jamesom Marshallom Hendrixom (kasnije poznat kao Jimi), u njegovu rodnom gradu Seattleu u Washington Hallu. Jimi svira na svojoj prvoj gitari Supro Ozark."
+        },
+        {
+          "year": 1986,
+          "text": "Silvio Berlusconi kupio talijanski nogometni klub AC Milan"
+        }
+      ]
     },
     "02-21": {
       "date": "02-21",
@@ -4195,48 +4114,20 @@
     },
     "05-07": {
       "date": "05-07",
-      "source": "Index Kalendar",
-      "source_url": "https://www.index.hr/kalendar?datum=0705",
+      "source": "Hrvatska Wikipedija",
+      "source_url": "https://hr.wikipedia.org/",
       "events": [
         {
-          "year": 1948,
-          "text": "Komunisti uhitili istaknutog hrvatskog komunista Andriju Hebranga"
+          "year": 1954,
+          "text": "Bitka kod Dien Bien Phua u Indokineskom ratu završila je francuskim porazom."
         },
         {
-          "year": 1915,
-          "text": "Potopljena Lusitania LUSITANIA, britanski putni&#x10D;ki brod u vlasni&#x161;tvu Cunard Linea, potopljen je 7. svibnja 1915. godine tijekom Prvog svjetskog rata."
+          "year": 1991,
+          "text": "U Pologu zaustavljeni JNA tenkovi"
         },
         {
-          "year": 2010,
-          "text": "U kina stigao \"Iron Man 2\" ZARADIO je vi&#x161;e od 620 milijuna dolara i bio nominiran za Oscara, ali gledatelji se ni godinama kasnije ne sla&#x17E;u je li rije&#x10D; o podcijenjenom hitu ili slabijem Marvelovom nastavku."
-        },
-        {
-          "year": 1999,
-          "text": "U kinima se počeo prikazivati film Mumija NA DANA&#x160;NJI dan, 7. svibnja 1999. godine, u kinima se po&#x10D;eo prikazivati remake slavnog horora iz 1930-ih."
-        },
-        {
-          "year": 1997,
-          "text": "U kina je stigao Peti element NA DANA&#x160;NJI dan, 7. svibnja 1997. godine, premijerno je prikazan Peti element."
-        },
-        {
-          "year": 1697,
-          "text": "Izgorio švedski dvorac Tre Kronor DANA 17. svibnja 1697. godine veliki po&#x17E;ar uni&#x161;tio je dvorac Tre Kronor, kraljevsku rezidenciju u Stockholmu u &#x160;vedskoj, koja je stolje&#x107;ima bila sredi&#x161;te &#x161;vedske monarhije."
-        },
-        {
-          "year": 1892,
-          "text": "Je li Tito bio heroj ili zločinac?"
-        },
-        {
-          "year": 1892,
-          "text": "1980."
-        },
-        {
-          "year": 1919,
-          "text": "1952."
-        },
-        {
-          "year": 1840,
-          "text": "1893."
+          "year": 2008,
+          "text": "Dmitrij Medvedev položio predsjedničku zakletvu Rusije."
         }
       ]
     },
@@ -4285,79 +4176,67 @@
     },
     "05-09": {
       "date": "05-09",
-      "source": "Hrvatska Wikipedija",
-      "source_url": "https://hr.wikipedia.org/",
+      "source": "Index Kalendar",
+      "source_url": "https://www.index.hr/kalendar?datum=0905",
       "events": [
         {
-          "year": 1859,
-          "text": "Od eksplozije nakon požara u brodskoj barutani potonuo jedrenjak habsburške mornarice vrste brik Triton ispred lokrumske obale, pri čemu je poginulo 95 mornara."
+          "year": 1941,
+          "text": "Zarobljavanje podmornice U-110 s netaknutim sustavom Enigma"
         },
         {
-          "year": 1945,
-          "text": "Dan pobjede Njemačka je potpisala bezuvjetnu kapitulaciju sa SSSR-om u Drugom svjetskom ratu."
+          "year": 1980,
+          "text": "U kina je stigao Petak 13. KULTNI horor zapo&#x10D;eo je fran&#x161;izu vrijednu vi&#x161;e od 400 milijuna dolara."
         },
         {
-          "year": 1950,
-          "text": "Robert Schuman objavio Deklaraciju. Od 1985. taj dan se slavi kao Dan Europe"
+          "year": 1672,
+          "text": "Najvažniji Rus nije ni Nikola ni Lenjin, već gromada od čovjeka zvana Petar Veliki"
+        },
+        {
+          "year": 1672,
+          "text": "1725."
+        },
+        {
+          "year": 1949,
+          "text": "Billy Joel"
         }
       ]
     },
     "05-10": {
       "date": "05-10",
-      "source": "Hrvatska Wikipedija",
-      "source_url": "https://hr.wikipedia.org/",
+      "source": "Index Kalendar",
+      "source_url": "https://www.index.hr/kalendar?datum=1005",
       "events": [
         {
-          "year": 1497,
-          "text": "Talijanski moreplovac Amerigo Vespucci krenuo je na prvo putovanje u Novi svijet, koji će dobiti njegovo ime"
-        },
-        {
-          "year": 1534,
-          "text": "Kristofor Kolumbo skrenuo s kursa i došao na Kajmanske otoke"
-        },
-        {
-          "year": 1801,
-          "text": "Tripolitski paša objavio rat SAD-u čime je započeo Prvi berberski rat"
-        },
-        {
-          "year": 1857,
-          "text": "Izbio je Indijski ustanak 1857. protiv britanske vlasti, koji je nakon godinu dana ratovanja ugušen u krvi"
-        },
-        {
-          "year": 1865,
-          "text": "Uhićen Jefferson Davis"
-        },
-        {
-          "year": 1869,
-          "text": "Dovršena je transkontinentalna pruga koja je povezala istočnu i zapadnu obalu SAD-a"
-        },
-        {
-          "year": 1924,
-          "text": "Za direktora FBI-a postavljen je J. Edgar Hoover"
-        },
-        {
-          "year": 1933,
-          "text": "Nacisti na berlinskom trgu Beberplatz spalili preko 25.000 knjiga"
+          "year": 1940,
+          "text": "Njemačka napala Nizozemsku, Belgiju i Luksemburg"
         },
         {
           "year": 1940,
-          "text": "Winston Churchill postavljen za engleskog premijera"
+          "text": "Churchll postao premijer Ujedinjenog Kraljevstva WINSTON Churchill postao je premijer Ujedinjenog Kraljevstva 10. svibnja 1940., u trenutku kada je Drugi svjetski rat ulazio u kriti&#x10D;nu fazu."
         },
         {
-          "year": 1968,
-          "text": "Vijetnamski rat: U Parizu su počeli mirovni pregovori između SAD-a i Sjevernog Vijetnama"
+          "year": 1941,
+          "text": "Rudolf Hess sletio u Škotsku SLIJETANJE Rudolfa Hessa, zamjenika Adolfa Hitlera, u &#x160;kotsku 10. svibnja 1941. jedan je od najneobi&#x10D;nijih i najkontroverznijih doga&#x111;aja Drugog svjetskog rata."
         },
         {
-          "year": 1994,
-          "text": "Nelson Mandela inauguriran kao prvi predsjednik JAR-e"
+          "year": 1940,
+          "text": "Britanci okupirali Island U RANO jutro 10. svibnja 1940. britanski ratni brodovi pojavili su se pred Reykjav&#xED;kom."
         },
         {
-          "year": 2007,
-          "text": "Otvoreno je Veleposlanstvo Republike Crne Gore u Zagrebu"
+          "year": 1774,
+          "text": "Bio je poznat po ljubavnicama i apsolutizmu. Nakon njega počeli su neredi"
         },
         {
-          "year": 2020,
-          "text": "Broj ukupnih slučajeva COVID-19 preskočio brojku od 4 000 000"
+          "year": 1899,
+          "text": "1956."
+        },
+        {
+          "year": 1939,
+          "text": "2011."
+        },
+        {
+          "year": 1774,
+          "text": "1774."
         }
       ]
     },
@@ -4524,8 +4403,8 @@
           "text": "Emitirana posljednja epizoda \"Seinfelda\" BIOGRAFIJA Larryja Davida otkriva tajne snimanja kontroverzne epizode \"Seinfelda\", od strogih mjera sigurnosti do podijeljenih reakcija publike."
         },
         {
-          "year": 1610,
-          "text": "Francuski kralj koji je priznao prava protestantima izboden je dok se vozio Parizom"
+          "year": 1922,
+          "text": "Komunist i vojnik, profesor i prosvjednik pa general i predsjednik: Franjo Tuđman"
         },
         {
           "year": 1922,
@@ -4540,12 +4419,12 @@
           "text": "1771."
         },
         {
-          "year": 1610,
-          "text": "1610."
-        },
-        {
           "year": 1998,
           "text": "1998."
+        },
+        {
+          "year": 1610,
+          "text": "1610."
         }
       ]
     },
@@ -7840,16 +7719,12 @@
           "text": "Son of Sam počeo ubijati NEW YORK je u ljeto 1977. ve&#x107; bio grad na rubu &#x17E;ivaca."
         },
         {
-          "year": 2018,
-          "text": "Sjećanje na Olivera: Jedan od njegovih najvećih hitova nije se svidio njegovoj majci"
+          "year": 1890,
+          "text": "Bio je sirotinja s teškim mentalnim problemima. Danas su njegova djela neprocjenjiva"
         },
         {
           "year": 1883,
           "text": "1945."
-        },
-        {
-          "year": 2018,
-          "text": "2018."
         },
         {
           "year": 1890,
@@ -7858,6 +7733,10 @@
         {
           "year": 2008,
           "text": "2008."
+        },
+        {
+          "year": 2018,
+          "text": "2018."
         }
       ]
     },
@@ -8043,44 +7922,68 @@
     },
     "08-03": {
       "date": "08-03",
-      "source": "Index Kalendar",
-      "source_url": "https://www.index.hr/kalendar?datum=0308",
+      "source": "Hrvatska Wikipedija",
+      "source_url": "https://hr.wikipedia.org/",
       "events": [
         {
-          "year": 1492,
-          "text": "Kolumbo kreće na zapad"
+          "year": 8,
+          "text": "Tiberije pobijedio Dalmate na rijeci Bathinus"
         },
         {
-          "year": 1936,
-          "text": "Jesse Owens osvojio prvu zlatnu medalju JAMES Cleveland \"Jesse\" Owens (1913. &#x2013; 1980.) jedan je od najve&#x107;ih atleti&#x10D;ara u povijesti, &#x10D;ije su &#x10D;etiri zlatne medalje na Olimpijskim igrama u Berlinu 1936. godine postale simbol izvrsnosti, ali i predmet politi&#x10D;kih kontroverzi."
+          "year": 1492,
+          "text": "Kristofor Kolumbo otisnuo se u Hulevi (južna Španjolska) s tri broda prema zapadu kako bi pronašao novi put prema Indiji."
+        },
+        {
+          "year": 1571,
+          "text": "Turci nakon jedanaestmjesečne opsade zauzeli grad Famagustu na Cipru"
+        },
+        {
+          "year": 1914,
+          "text": "Prvi svjetski rat: Njemačka objavila rat Francuskoj"
         },
         {
           "year": 1958,
-          "text": "Američka podmornica dosegla Sjeverni pol PODMORNICA USS Nautilus (SSN-571) u&#x161;la je u povijest kao prva podmornica koja je 3. kolovoza 1958. godine dosegla Sjeverni pol plove&#x107;i ispod arkti&#x10D;kog leda."
+          "text": "podmornica Nautilus prva prošla ispod ledene kape Sjevernog pola"
         },
         {
-          "year": 1980,
-          "text": "Završila Olimpijada u Moskvi DANA 3. kolovoza 1980. zavr&#x161;ene su XXII. ljetne Olimpijske igre u Moskvi, natjecanje koje je umjesto sportskih uspjeha ostalo zapam&#x107;eno po jednom od najve&#x107;ih politi&#x10D;kih bojkota u povijesti olimpijskog pokreta."
+          "year": 1960,
+          "text": "Niger se osamostalio od Francuske"
         },
         {
-          "year": 1832,
-          "text": "Ivan plemeniti Zajc definirao je hrvatsku glazbenu kulturu 19. stoljeća"
+          "year": 2004,
+          "text": "NASA lansirala svemirsku letjelicu MESSENGER u misiji na planet Merkur."
         },
         {
-          "year": 1832,
-          "text": "1914."
+          "year": 2005,
+          "text": "Mahmud Ahmadinežad službeno postao predsjednik Irana."
         },
         {
-          "year": 1952,
-          "text": "Osvaldo Ardiles"
+          "year": 2005,
+          "text": "Predsjednik Mauritanije Maaouya Ould Sid'Ahmed Taya svrgnut u vojnom udaru."
         },
         {
-          "year": 1937,
-          "text": "Steven Berkoff"
+          "year": 2013,
+          "text": "U sudaru autobusa i vlaka na željezničkom prijelazu kod Siverića ozlijeđeno je 16 osoba."
         },
         {
-          "year": 1968,
-          "text": "1968."
+          "year": 2013,
+          "text": "Objavljena snimka na kojoj gradonačelnik Vukovara SDP-ov Željko Sabo pokušava podmititi s 50.000 kuna i nekoliko funkcija HDZ-ovu gradsku vijećnicu Mariju Budimir kako bi si osigurao većinu u gradskom vijeću. Zbog čitave afere Sabo je na kraju osuđen te je proveo 8 mjeseci u zatvoru."
+        },
+        {
+          "year": 2016,
+          "text": "München: Bivši šefovi UDBA-e Josip Perković i Zdravko Mustač proglašeni su krivima za pomaganje u ubojstvu hrvatskog emigranta Stjepana Đurekovića 1983. godine. Obojica su osuđeni na doživotnu kaznu zatvora koju će odslužiti u Hrvatskoj. Sudac Manfred Dauster prilikom obrazloženja presude izjavio je: \"Samo je polovična istina da je Hrvatska otvorila svoje arhive. Mnogi dokumenti su prebačeni u privatne arhive.\""
+        },
+        {
+          "year": 2017,
+          "text": "Legendarni ukrajinski boksač Vladimir Kličko objavio kraj karijere."
+        },
+        {
+          "year": 2017,
+          "text": "FC Barcelona objavila da njihov napadač Neymar odlazi u Paris Saint-Germain FC za 222 milijuna eura, što je postalo najskuplji transfer u povijesti nogometa."
+        },
+        {
+          "year": 2019,
+          "text": "Pokolj u Teksasu: Patrick Wood Crusius (21) ušao u Walmartovu trgovinu u El Pasu i počeo pucati. Pritom je ubio 20 ljudi te ranio 26, a motiv mu je bila mržnja i rasizam, bio inspiriran napadom u Christchurchu. U noći na 4.8. masovna pucnjava i u Daytonu, Ohio u kojoj je bez političkog motiva (samo je želio ubijati ljude) Connor Stephen Betts ubio 9, ranio 27 osoba."
         }
       ]
     },
@@ -11605,32 +11508,52 @@
     },
     "10-24": {
       "date": "10-24",
-      "source": "Hrvatska Wikipedija",
-      "source_url": "https://hr.wikipedia.org/",
+      "source": "Index Kalendar",
+      "source_url": "https://www.index.hr/kalendar?datum=2410",
       "events": [
         {
           "year": 1929,
-          "text": "\"Crni Četvrtak\" propast tržišta vrijednosnim papirima u New York-u."
+          "text": "Crni četvrtak"
         },
         {
-          "year": 1935,
-          "text": "Italija okupirala Etiopiju."
+          "year": 2014,
+          "text": "Premijerno prikazan John Wick 24. LISTOPADA 2014. godine premijerno je prikazan John Wick, akcijski film o osveti biv&#x161;eg pla&#x107;enika koji je neo&#x10D;ekivano postao jedan od najutjecajnijih akcijskih naslova 21. stolje&#x107;a."
         },
         {
-          "year": 1945,
-          "text": "Osnovani Ujedinjeni narodi."
+          "year": 2025,
+          "text": "Premijerno prikazan film Gattaca 24. LISTOPADA 1997. godine premijeru je imao film Gattaca, redatelja i scenarista Andrewa Niccola, koji je donio hladnu, minimalisti&#x10D;ku i uznemiruju&#x107;e uvjerljivu viziju budu&#x107;nosti u kojoj genetika odre&#x111;uje sudbinu, a slobodna volja postaje luksuz."
         },
         {
-          "year": 1964,
-          "text": "Sjeverna Rodezija stekla neovisnost od Ujedinjenog kraljevstva i postaje Republika Zambija (Južna Rodezija ostaje kolonija)."
+          "year": 1947,
+          "text": "Walt Disney svjedočio protiv komunista GODINE 1947. Sjedinjene Ameri&#x10D;ke Dr&#x17E;ave bile su u jeku Crvene panike - razdoblja straha od komunisti&#x10D;kog utjecaja koji je zahvatio politiku, dru&#x161;tvo i kulturu."
         },
         {
-          "year": 2003,
-          "text": "Concorde izvršio posljednji komercijalni let."
+          "year": 1917,
+          "text": "Počela Bitka kod Kobarida BITKA kod Kobarida, poznata i kao Dvanaesta bitka na So&#x10D;i ili Caporettska ofenziva, trajala je od 24. listopada do 9. studenoga 1917. i predstavljala jednu od najupe&#x10D;atljivijih pobjeda Sredi&#x161;njih sila u Prvom svjetskom ratu."
         },
         {
-          "year": 2007,
-          "text": "Počela gradnja pelješkoga mosta."
+          "year": 1946,
+          "text": "Zemlja prvi put fotografirana iz Svemira PRVA fotografija Zemlje snimljena iz svemira nastala je 24. listopada 1946. godine, samo godinu i pol nakon zavr&#x161;etka Drugog svjetskog rata."
+        },
+        {
+          "year": 1989,
+          "text": "Egon Krenz postao čelnik DDR-a. Posljednji čelnik Istočne Njemačke EGON Krenz, posljednji generalni sekretar Socijalisti&#x10D;ke partije jedinstva Njema&#x10D;ke (SED) i predsjednik Dr&#x17E;avnog vije&#x107;a Njema&#x10D;ke Demokratske Republike (DDR), ostao je kontroverzna li&#x10D;nost njema&#x10D;ke povijesti."
+        },
+        {
+          "year": 1937,
+          "text": "2018."
+        },
+        {
+          "year": 1873,
+          "text": "1873."
+        },
+        {
+          "year": 1944,
+          "text": "1944."
+        },
+        {
+          "year": 1972,
+          "text": "1972."
         }
       ]
     },
@@ -11972,36 +11895,28 @@
     },
     "11-02": {
       "date": "11-02",
-      "source": "Index Kalendar",
-      "source_url": "https://www.index.hr/kalendar?datum=0211",
+      "source": "Hrvatska Wikipedija",
+      "source_url": "https://hr.wikipedia.org/",
       "events": [
         {
-          "year": 1791,
-          "text": "Bitka kod Wabasha"
+          "year": 1875,
+          "text": "Johann Palisa iz Mornaričke zvjezdarnice u Puli otkrio asteroid 153 Hilda."
         },
         {
-          "year": 2018,
-          "text": "Izašla je posljednja sezona Kuće od karata 2. STUDENOGA 2018. godine iza&#x161;la je posljednja sezona Ku&#x107;e od karata (House of Cards), dramske serije koja je popularizirala Netflix i \"bingeanje\"."
+          "year": 1891,
+          "text": "Tragična smrt 16 pralja iz mjesta Preko koje su stradale u prevrtanju broda kojim se u Zadar prevozilo čisto rublje spremno za isporuku njihovim vlasnicima."
         },
         {
-          "year": 1930,
-          "text": "Okrunjen Haile Selassie POKRET Rastafari, koji se razvio na Jamajci 1930-ih, smatrao ga je bo&#x17E;anskim utjelovljenjem i simbolom afri&#x10D;kog ponosa i oslobo&#x111;enja. Time je biv&#x161;i etiopski car postao duhovna i kulturna ikona daleko izvan granica Afrike."
+          "year": 1986,
+          "text": "U Srpskom narodnom kazalištu u Novom Sadu praizvedena je Bruccijeva opera Gilgameš."
         },
         {
-          "year": 1912,
-          "text": "Završila Bitka kod Lüleburgaza BITKA kod L&#xFC;leburgaza, poznata i kao Bitka kod L&#xFC;leburgaz-Bunarhisara, odigrala se od 28. listopada do 2. studenoga 1912. godine u isto&#x10D;noj Trakiji, na podru&#x10D;ju dana&#x161;nje europske Turske."
+          "year": 1991,
+          "text": "JNA i srpske paravojne postrojbe slomile su otpor branitelja vukovarske četvrti Lušca, u kojoj su nakon okupacije pobili 59 osoba, većinom civila."
         },
         {
-          "year": 1755,
-          "text": "Marija Antoaneta - priče i mitovi o najpoznatijoj europskoj kraljici"
-        },
-        {
-          "year": 1755,
-          "text": "1793."
-        },
-        {
-          "year": 1766,
-          "text": "1857."
+          "year": 2017,
+          "text": "Pongo tapanuliensis klasificiran je kao novootkrivena vrsta orangutana. [https://www.vecernji.hr/techsci/orangutani-tapanuli-otkriveni-majmuni-1205350 www.vecernji.hr], \"Na Sumatri otkrivena nova vrsta orangutana"
         }
       ]
     },
@@ -13429,12 +13344,12 @@
           "text": "Napad na Pearl Harbour NAPAD na Pearl Harbour bio je po&#x10D;etak sukoba izme&#x111;u Japana i SAD-a u Drugom svjetskom ratu."
         },
         {
-          "year": 1787,
-          "text": "Delaware postao prva američka savezna država SEDMOG prosinca 1787. mali, ali politi&#x10D;ki iznimno organiziran Delaware postao je prva savezna dr&#x17E;ava koja je ratificirala novi Ustav Sjedinjenih Dr&#x17E;ava."
-        },
-        {
           "year": 1949,
           "text": "Chiang Kai-shek prebjegao na Tajvan KRAJEM 1940-ih Kina se na&#x161;la u jednoj od najdramati&#x10D;nijih epizoda svoje moderne povijesti. Nakon japanske kapitulacije 1945., stari sukob izme&#x111;u Nacionalisti&#x10D;ke stranke (Kuomintang, KMT) i kineskih komunista ponovno je buknuo."
+        },
+        {
+          "year": 1787,
+          "text": "Delaware postao prva američka savezna država SEDMOG prosinca 1787. mali, ali politi&#x10D;ki iznimno organiziran Delaware postao je prva savezna dr&#x17E;ava koja je ratificirala novi Ustav Sjedinjenih Dr&#x17E;ava."
         },
         {
           "year": 1924,
@@ -13445,12 +13360,12 @@
           "text": "2013."
         },
         {
-          "year": 1956,
-          "text": "Larry Bird"
-        },
-        {
           "year": 1553,
           "text": "1610."
+        },
+        {
+          "year": 1947,
+          "text": "2018."
         },
         {
           "year": 1937,
