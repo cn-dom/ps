@@ -1,11 +1,11 @@
 {
   "source": "DHMZ",
-  "updated_at": "2026-12-08T04:25:57.319192+00:00",
+  "updated_at": "2026-12-08T18:36:28.131993+00:00",
   "warnings": [
     {
       "day": "today",
-      "event": "Žuto upozorenje za snijeg/poledicu",
-      "description": "Mjestimice poledica zbog niske temperature. Moguća je i oborina koja se može smrzavati pri dodiru s hladnom podlogom.",
+      "event": "Žuto upozorenje za maglu",
+      "description": "Vidljivost mjestimice značajno smanjena zbog guste magle.",
       "severity": "Moderate",
       "urgency": "Future",
       "areas": [
@@ -14,12 +14,42 @@
     },
     {
       "day": "today",
-      "event": "Žuto upozorenje za snijeg/poledicu",
-      "description": "Mjestimice poledica zbog niske temperature. Moguća je i oborina koja se može smrzavati pri dodiru s hladnom podlogom.",
+      "event": "Žuto upozorenje za hladnoću",
+      "description": "Hladno jutro.",
+      "severity": "Moderate",
+      "urgency": "Future",
+      "areas": [
+        "Grad Zagreb"
+      ]
+    },
+    {
+      "day": "today",
+      "event": "Žuto upozorenje za maglu",
+      "description": "Vidljivost mjestimice značajno smanjena zbog guste magle.",
       "severity": "Moderate",
       "urgency": "Future",
       "areas": [
         "Zagrebačka"
+      ]
+    },
+    {
+      "day": "today",
+      "event": "Žuto upozorenje za hladnoću",
+      "description": "Hladno jutro.",
+      "severity": "Moderate",
+      "urgency": "Future",
+      "areas": [
+        "Zagrebačka"
+      ]
+    },
+    {
+      "day": "today",
+      "event": "Žuto upozorenje za snijeg/poledicu",
+      "description": "Mjestimice poledica zbog niske temperature.",
+      "severity": "Moderate",
+      "urgency": "Future",
+      "areas": [
+        "Krapinsko-zagorska"
       ]
     },
     {
@@ -34,12 +64,72 @@
     },
     {
       "day": "today",
+      "event": "Žuto upozorenje za maglu",
+      "description": "Vidljivost mjestimice značajno smanjena zbog guste magle.",
+      "severity": "Moderate",
+      "urgency": "Future",
+      "areas": [
+        "Krapinsko-zagorska"
+      ]
+    },
+    {
+      "day": "today",
+      "event": "Žuto upozorenje za hladnoću",
+      "description": "Hladno jutro.",
+      "severity": "Moderate",
+      "urgency": "Future",
+      "areas": [
+        "Krapinsko-zagorska"
+      ]
+    },
+    {
+      "day": "today",
+      "event": "Žuto upozorenje za snijeg/poledicu",
+      "description": "Mjestimice poledica zbog niske temperature.",
+      "severity": "Moderate",
+      "urgency": "Future",
+      "areas": [
+        "Varaždinska"
+      ]
+    },
+    {
+      "day": "today",
       "event": "Žuto upozorenje za snijeg/poledicu",
       "description": "Mjestimice poledica zbog niske temperature. Moguća je i oborina koja se može smrzavati pri dodiru s hladnom podlogom.",
       "severity": "Moderate",
       "urgency": "Future",
       "areas": [
         "Varaždinska"
+      ]
+    },
+    {
+      "day": "today",
+      "event": "Žuto upozorenje za maglu",
+      "description": "Vidljivost mjestimice značajno smanjena zbog guste magle.",
+      "severity": "Moderate",
+      "urgency": "Future",
+      "areas": [
+        "Varaždinska"
+      ]
+    },
+    {
+      "day": "today",
+      "event": "Žuto upozorenje za hladnoću",
+      "description": "Hladno jutro.",
+      "severity": "Moderate",
+      "urgency": "Future",
+      "areas": [
+        "Varaždinska"
+      ]
+    },
+    {
+      "day": "today",
+      "event": "Žuto upozorenje za snijeg/poledicu",
+      "description": "Mjestimice poledica zbog niske temperature.",
+      "severity": "Moderate",
+      "urgency": "Future",
+      "areas": [
+        "Koprivničko-križevačka"
       ]
     },
     {
@@ -54,12 +144,62 @@
     },
     {
       "day": "today",
+      "event": "Žuto upozorenje za hladnoću",
+      "description": "Hladno jutro.",
+      "severity": "Moderate",
+      "urgency": "Future",
+      "areas": [
+        "Koprivničko-križevačka"
+      ]
+    },
+    {
+      "day": "today",
+      "event": "Žuto upozorenje za snijeg/poledicu",
+      "description": "Mjestimice poledica zbog niske temperature.",
+      "severity": "Moderate",
+      "urgency": "Future",
+      "areas": [
+        "Međimurska"
+      ]
+    },
+    {
+      "day": "today",
       "event": "Žuto upozorenje za snijeg/poledicu",
       "description": "Mjestimice poledica zbog niske temperature. Moguća je i oborina koja se može smrzavati pri dodiru s hladnom podlogom.",
       "severity": "Moderate",
       "urgency": "Future",
       "areas": [
         "Međimurska"
+      ]
+    },
+    {
+      "day": "today",
+      "event": "Žuto upozorenje za maglu",
+      "description": "Vidljivost mjestimice značajno smanjena zbog guste magle.",
+      "severity": "Moderate",
+      "urgency": "Future",
+      "areas": [
+        "Međimurska"
+      ]
+    },
+    {
+      "day": "today",
+      "event": "Žuto upozorenje za hladnoću",
+      "description": "Hladno jutro.",
+      "severity": "Moderate",
+      "urgency": "Future",
+      "areas": [
+        "Međimurska"
+      ]
+    },
+    {
+      "day": "today",
+      "event": "Žuto upozorenje za snijeg/poledicu",
+      "description": "Mjestimice poledica zbog niske temperature.",
+      "severity": "Moderate",
+      "urgency": "Future",
+      "areas": [
+        "Bjelovarsko-bilogorska"
       ]
     },
     {
@@ -74,12 +214,52 @@
     },
     {
       "day": "today",
+      "event": "Žuto upozorenje za hladnoću",
+      "description": "Hladno jutro.",
+      "severity": "Moderate",
+      "urgency": "Future",
+      "areas": [
+        "Bjelovarsko-bilogorska"
+      ]
+    },
+    {
+      "day": "today",
+      "event": "Žuto upozorenje za snijeg/poledicu",
+      "description": "Mjestimice poledica zbog niske temperature.",
+      "severity": "Moderate",
+      "urgency": "Future",
+      "areas": [
+        "Virovitičko-podravska"
+      ]
+    },
+    {
+      "day": "today",
       "event": "Žuto upozorenje za snijeg/poledicu",
       "description": "Mjestimice poledica zbog niske temperature. Moguća je i oborina koja se može smrzavati pri dodiru s hladnom podlogom.",
       "severity": "Moderate",
       "urgency": "Future",
       "areas": [
         "Virovitičko-podravska"
+      ]
+    },
+    {
+      "day": "today",
+      "event": "Žuto upozorenje za hladnoću",
+      "description": "Hladno jutro.",
+      "severity": "Moderate",
+      "urgency": "Future",
+      "areas": [
+        "Virovitičko-podravska"
+      ]
+    },
+    {
+      "day": "today",
+      "event": "Žuto upozorenje za snijeg/poledicu",
+      "description": "Mjestimice poledica zbog niske temperature.",
+      "severity": "Moderate",
+      "urgency": "Future",
+      "areas": [
+        "Požeško-slavonska"
       ]
     },
     {
@@ -94,12 +274,62 @@
     },
     {
       "day": "today",
+      "event": "Žuto upozorenje za hladnoću",
+      "description": "Hladno jutro.",
+      "severity": "Moderate",
+      "urgency": "Future",
+      "areas": [
+        "Požeško-slavonska"
+      ]
+    },
+    {
+      "day": "today",
+      "event": "Žuto upozorenje za snijeg/poledicu",
+      "description": "Mjestimice poledica zbog niske temperature.",
+      "severity": "Moderate",
+      "urgency": "Future",
+      "areas": [
+        "Brodsko-posavska"
+      ]
+    },
+    {
+      "day": "today",
       "event": "Žuto upozorenje za snijeg/poledicu",
       "description": "Mjestimice poledica zbog niske temperature. Moguća je i oborina koja se može smrzavati pri dodiru s hladnom podlogom.",
       "severity": "Moderate",
       "urgency": "Future",
       "areas": [
         "Brodsko-posavska"
+      ]
+    },
+    {
+      "day": "today",
+      "event": "Žuto upozorenje za maglu",
+      "description": "Vidljivost mjestimice značajno smanjena zbog guste magle.",
+      "severity": "Moderate",
+      "urgency": "Future",
+      "areas": [
+        "Brodsko-posavska"
+      ]
+    },
+    {
+      "day": "today",
+      "event": "Žuto upozorenje za hladnoću",
+      "description": "Hladno jutro.",
+      "severity": "Moderate",
+      "urgency": "Future",
+      "areas": [
+        "Brodsko-posavska"
+      ]
+    },
+    {
+      "day": "today",
+      "event": "Žuto upozorenje za snijeg/poledicu",
+      "description": "Mjestimice poledica zbog niske temperature.",
+      "severity": "Moderate",
+      "urgency": "Future",
+      "areas": [
+        "Osječko-baranjska"
       ]
     },
     {
@@ -114,8 +344,28 @@
     },
     {
       "day": "today",
+      "event": "Žuto upozorenje za maglu",
+      "description": "Vidljivost mjestimice značajno smanjena zbog guste magle.",
+      "severity": "Moderate",
+      "urgency": "Future",
+      "areas": [
+        "Osječko-baranjska"
+      ]
+    },
+    {
+      "day": "today",
+      "event": "Žuto upozorenje za hladnoću",
+      "description": "Hladno jutro.",
+      "severity": "Moderate",
+      "urgency": "Future",
+      "areas": [
+        "Osječko-baranjska"
+      ]
+    },
+    {
+      "day": "today",
       "event": "Žuto upozorenje za snijeg/poledicu",
-      "description": "Mjestimice poledica zbog niske temperature. Moguća je i oborina koja se može smrzavati pri dodiru s hladnom podlogom.",
+      "description": "Mjestimice poledica zbog niske temperature.",
       "severity": "Moderate",
       "urgency": "Future",
       "areas": [
@@ -129,13 +379,33 @@
       "severity": "Moderate",
       "urgency": "Future",
       "areas": [
+        "Vukovarsko-srijemska"
+      ]
+    },
+    {
+      "day": "today",
+      "event": "Žuto upozorenje za hladnoću",
+      "description": "Hladno jutro.",
+      "severity": "Moderate",
+      "urgency": "Future",
+      "areas": [
+        "Vukovarsko-srijemska"
+      ]
+    },
+    {
+      "day": "today",
+      "event": "Žuto upozorenje za hladnoću",
+      "description": "Hladno jutro.",
+      "severity": "Moderate",
+      "urgency": "Future",
+      "areas": [
         "Sisačko-moslavačka"
       ]
     },
     {
       "day": "today",
-      "event": "Žuto upozorenje za snijeg/poledicu",
-      "description": "Mjestimice poledica zbog niske temperature. Moguća je i oborina koja se može smrzavati pri dodiru s hladnom podlogom.",
+      "event": "Žuto upozorenje za hladnoću",
+      "description": "Hladno jutro.",
       "severity": "Moderate",
       "urgency": "Future",
       "areas": [
@@ -144,8 +414,8 @@
     },
     {
       "day": "today",
-      "event": "Žuto upozorenje za snijeg/poledicu",
-      "description": "U gorju mjestimice poledica zbog niske temperature. Moguća je i oborina koja se može smrzavati pri dodiru s hladnom podlogom.",
+      "event": "Žuto upozorenje za hladnoću",
+      "description": "U unutrašnjosti hladno jutro.",
       "severity": "Moderate",
       "urgency": "Future",
       "areas": [
@@ -154,8 +424,8 @@
     },
     {
       "day": "today",
-      "event": "Žuto upozorenje za snijeg/poledicu",
-      "description": "U gorju mjestimice poledica zbog niske temperature. Moguća je i oborina koja se može smrzavati pri dodiru s hladnom podlogom.",
+      "event": "Žuto upozorenje za hladnoću",
+      "description": "U unutrašnjosti hladno jutro.",
       "severity": "Moderate",
       "urgency": "Future",
       "areas": [
@@ -164,8 +434,8 @@
     },
     {
       "day": "today",
-      "event": "Yellow snow ice warning",
-      "description": "Black ice locally.",
+      "event": "Yellow fog warning",
+      "description": "Significantly reduced visibility in places caused by dense fog.",
       "severity": "Moderate",
       "urgency": "Future",
       "areas": [
@@ -174,8 +444,28 @@
     },
     {
       "day": "today",
-      "event": "Yellow snow ice warning",
-      "description": "Black ice locally.",
+      "event": "Yellow low temperature warning",
+      "description": "In the morning low air temperature.",
+      "severity": "Moderate",
+      "urgency": "Future",
+      "areas": [
+        "Grad Zagreb"
+      ]
+    },
+    {
+      "day": "today",
+      "event": "Yellow fog warning",
+      "description": "Significantly reduced visibility in places caused by dense fog.",
+      "severity": "Moderate",
+      "urgency": "Future",
+      "areas": [
+        "Zagrebačka"
+      ]
+    },
+    {
+      "day": "today",
+      "event": "Yellow low temperature warning",
+      "description": "In the morning low air temperature.",
       "severity": "Moderate",
       "urgency": "Future",
       "areas": [
@@ -194,8 +484,48 @@
     },
     {
       "day": "today",
+      "event": "Yellow fog warning",
+      "description": "Significantly reduced visibility in places caused by dense fog.",
+      "severity": "Moderate",
+      "urgency": "Future",
+      "areas": [
+        "Krapinsko-zagorska"
+      ]
+    },
+    {
+      "day": "today",
+      "event": "Yellow low temperature warning",
+      "description": "In the morning low air temperature.",
+      "severity": "Moderate",
+      "urgency": "Future",
+      "areas": [
+        "Krapinsko-zagorska"
+      ]
+    },
+    {
+      "day": "today",
       "event": "Yellow snow ice warning",
       "description": "Black ice locally.",
+      "severity": "Moderate",
+      "urgency": "Future",
+      "areas": [
+        "Varaždinska"
+      ]
+    },
+    {
+      "day": "today",
+      "event": "Yellow fog warning",
+      "description": "Significantly reduced visibility in places caused by dense fog.",
+      "severity": "Moderate",
+      "urgency": "Future",
+      "areas": [
+        "Varaždinska"
+      ]
+    },
+    {
+      "day": "today",
+      "event": "Yellow low temperature warning",
+      "description": "In the morning low air temperature.",
       "severity": "Moderate",
       "urgency": "Future",
       "areas": [
@@ -214,8 +544,38 @@
     },
     {
       "day": "today",
+      "event": "Yellow low temperature warning",
+      "description": "In the morning low air temperature.",
+      "severity": "Moderate",
+      "urgency": "Future",
+      "areas": [
+        "Koprivničko-križevačka"
+      ]
+    },
+    {
+      "day": "today",
       "event": "Yellow snow ice warning",
       "description": "Black ice locally.",
+      "severity": "Moderate",
+      "urgency": "Future",
+      "areas": [
+        "Međimurska"
+      ]
+    },
+    {
+      "day": "today",
+      "event": "Yellow fog warning",
+      "description": "Significantly reduced visibility in places caused by dense fog.",
+      "severity": "Moderate",
+      "urgency": "Future",
+      "areas": [
+        "Međimurska"
+      ]
+    },
+    {
+      "day": "today",
+      "event": "Yellow low temperature warning",
+      "description": "In the morning low air temperature.",
       "severity": "Moderate",
       "urgency": "Future",
       "areas": [
@@ -234,8 +594,28 @@
     },
     {
       "day": "today",
+      "event": "Yellow low temperature warning",
+      "description": "In the morning low air temperature.",
+      "severity": "Moderate",
+      "urgency": "Future",
+      "areas": [
+        "Bjelovarsko-bilogorska"
+      ]
+    },
+    {
+      "day": "today",
       "event": "Yellow snow ice warning",
       "description": "Black ice locally.",
+      "severity": "Moderate",
+      "urgency": "Future",
+      "areas": [
+        "Virovitičko-podravska"
+      ]
+    },
+    {
+      "day": "today",
+      "event": "Yellow low temperature warning",
+      "description": "In the morning low air temperature.",
       "severity": "Moderate",
       "urgency": "Future",
       "areas": [
@@ -254,8 +634,38 @@
     },
     {
       "day": "today",
+      "event": "Yellow low temperature warning",
+      "description": "In the morning low air temperature.",
+      "severity": "Moderate",
+      "urgency": "Future",
+      "areas": [
+        "Požeško-slavonska"
+      ]
+    },
+    {
+      "day": "today",
       "event": "Yellow snow ice warning",
       "description": "Black ice locally.",
+      "severity": "Moderate",
+      "urgency": "Future",
+      "areas": [
+        "Brodsko-posavska"
+      ]
+    },
+    {
+      "day": "today",
+      "event": "Yellow fog warning",
+      "description": "Significantly reduced visibility in places caused by dense fog.",
+      "severity": "Moderate",
+      "urgency": "Future",
+      "areas": [
+        "Brodsko-posavska"
+      ]
+    },
+    {
+      "day": "today",
+      "event": "Yellow low temperature warning",
+      "description": "In the morning low air temperature.",
       "severity": "Moderate",
       "urgency": "Future",
       "areas": [
@@ -274,6 +684,26 @@
     },
     {
       "day": "today",
+      "event": "Yellow fog warning",
+      "description": "Significantly reduced visibility in places caused by dense fog.",
+      "severity": "Moderate",
+      "urgency": "Future",
+      "areas": [
+        "Osječko-baranjska"
+      ]
+    },
+    {
+      "day": "today",
+      "event": "Yellow low temperature warning",
+      "description": "In the morning low air temperature.",
+      "severity": "Moderate",
+      "urgency": "Future",
+      "areas": [
+        "Osječko-baranjska"
+      ]
+    },
+    {
+      "day": "today",
       "event": "Yellow snow ice warning",
       "description": "Black ice locally.",
       "severity": "Moderate",
@@ -284,8 +714,18 @@
     },
     {
       "day": "today",
-      "event": "Yellow snow ice warning",
-      "description": "Black ice locally.",
+      "event": "Yellow low temperature warning",
+      "description": "In the morning low air temperature.",
+      "severity": "Moderate",
+      "urgency": "Future",
+      "areas": [
+        "Vukovarsko-srijemska"
+      ]
+    },
+    {
+      "day": "today",
+      "event": "Yellow low temperature warning",
+      "description": "In the morning low air temperature.",
       "severity": "Moderate",
       "urgency": "Future",
       "areas": [
@@ -294,8 +734,8 @@
     },
     {
       "day": "today",
-      "event": "Yellow snow ice warning",
-      "description": "Black ice locally.",
+      "event": "Yellow low temperature warning",
+      "description": "In the morning low air temperature.",
       "severity": "Moderate",
       "urgency": "Future",
       "areas": [
@@ -304,8 +744,8 @@
     },
     {
       "day": "today",
-      "event": "Yellow snow ice warning",
-      "description": "Black ice locally.",
+      "event": "Yellow low temperature warning",
+      "description": "In the morning low air temperature in hinterlands.",
       "severity": "Moderate",
       "urgency": "Future",
       "areas": [
@@ -314,8 +754,8 @@
     },
     {
       "day": "today",
-      "event": "Yellow snow ice warning",
-      "description": "Black ice locally.",
+      "event": "Yellow low temperature warning",
+      "description": "In the morning low air temperature in hinterlands.",
       "severity": "Moderate",
       "urgency": "Future",
       "areas": [
@@ -550,21 +990,19 @@
   ],
   "rainfall_text": [],
   "adriatic_text": [
-    "Izvješće Službe Pomorskog meteorološkog centra Split DHMZ-a dana 07.12.2026. u 19 sati",
-    "Još danas podno Velebita i na krajnjem jugu Jadrana mala mogućnost za udare bure 35-40 čvorova.",
-    "Sa sjeverozapada se prema Jadranu proteže anticiklonalni greben.",
+    "Izvješće Službe Pomorskog meteorološkog centra Split DHMZ-a dana 08.12.2026. u 19 sati",
+    "Anticiklonalni greben sa sjeverozapada slabi.",
     "Vremenska prognoza za Jadran za prvih 12 sati",
-    "Bura 5-15, podno Velebita i na krajnjem jugu još danas mala mogućnost za buru 10-20 čvorova. Na otvorenom moru sjeverozapadni vjetar 5-15, na južnom i srednjem Jadranu do 20 čvorova. More 2-3. Vidljivost 20 km. Pretežno vedro, na otvorenom moru promjenljivo oblačno uz vrlo malu mogućnost za kišu ili pljusak.",
-    "Na otvorenom moru slab do pojačan sjeverozapadni vjetar. Uz obalu slaba, samo ponegdje umjerena bura, okrenut će na slab do umjeren sjeverozapadni vjetar. More malo do umjereno valovito. Umjereno oblačno, više naoblake će biti na sjeveru Jadrana i od sredine dana."
+    "Tiho ili uglavnom sjeverozapadni vjetar 4-12, na južnom, danas i na srednjem Jadranu do 16 čvorova. Uz obalu južnog Jadrana i bura 6-16 čvorova. More 1-2, na otvorenom srednjeg i na južnom Jadranu ponegdje 3. Vidljivost 20 km, na krajnjem sjeveru moguća manja od 4 km zbog sumaglice. Na južnom Jadranu postupno naoblačenje, drugdje promjenjivo oblačno. Na otvorenom moru južnog Jadrana moguća je kiša.",
+    "Tiho ili uglavnom slab do umjeren sjeverozapadni vjetar, uz obalu južnog Jadrana i bura. More mirno ili malo valovito, na otvorenom srednjeg i na južnom Jadranu ponegdje i umjereno valovito. Prijepodne na krajnjem sjeveru Jadrana moguća je sumaglica. Promjenjivo oblačno, na otvorenom moru južnog Jadrana moguća je kiša."
   ],
   "sailors_text": [
-    "VREMENSKO IZVJEŠĆE, dan 07.12.2026 u 18:00 sati",
-    "Još danas podno Velebita i na krajnjem jugu Jadrana mala mogućnost za udare NE vjetra 35-40 čvorova.",
-    "Sa sjeverozapada se prema Jadranu proteže anticiklonalni greben.",
-    "Vremenska prognoza za sljedeća 24 sata, vrijedi do: 08.12.2026 u 18 sati",
-    "N i NE vjetar 4-12, na jugu područja do 16 čvorova, slabit će i okretati na NW 4-10 čvorova. Još danas podno Velebita mala mogućnost za NE vjetar 10-20 čvorova. More 2-3 u smirivanju na 1-2, najprije na sjeveru područja. Vidljivost 20 km. Pretežno vedro, sutra od sredine dana postupno naoblačenje.",
-    "NE u okretanju na NW vjetar 6-16 čvorova. Na otvorenom moru NW vjetar 10-20 čvorova. More 2-3. Vidljivost 20 km. Pretežno vedro, sutra od sredine dana umjereno oblačno. Na otvorenom moru promjenljivo oblačno, još danas uz vrlo malu mogućnost za kišu ili pljusak.",
-    "NE u okretanju na NW vjetar 6-16 čvorova. Na krajnjem jugu još danas manja mogućnost za NE vjetar 10-20 čvorova. Na otvorenom moru NW vjetar 10-20 čvorova. More 2-3. Vidljivost 20 km. Pretežno vedro, na otvorenom moru promjenljivo oblačno, još danas uz vrlo malu mogućnost za kišu ili pljusak."
+    "VREMENSKO IZVJEŠĆE, dan 08.12.2026 u 18:00 sati",
+    "Anticiklonalni greben sa sjeverozapada slabi.",
+    "Vremenska prognoza za sljedeća 24 sata, vrijedi do: 09.12.2026 u 18 sati",
+    "Tiho ili uglavnom NW vjetar 4-12 čvorova. More 1-2. Vidljivost 20 km, na sjeveru područja u noći i ujutro moguća manja od 4 km zbog sumaglice. Promjenjivo oblačno.",
+    "Tiho ili uglavnom NW vjetar 4-12, danas do 16 čvorova. More 1-2, na otvorenom 2-3.Vidljivost 20 km. Promjenjivo oblačno.",
+    "Vjetar NW, uz obalu i NE 6-16 čvorova. More 2-3. Vidljivost 20 km. Postupno naoblačenje, na otvorenom moru moguća je kiša."
   ],
   "croatia_forecast_text": []
 }
