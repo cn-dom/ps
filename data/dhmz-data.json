@@ -1,11 +1,11 @@
 {
   "source": "DHMZ",
-  "updated_at": "2026-12-09T05:50:34.568969+00:00",
+  "updated_at": "2026-12-09T21:09:53.717391+00:00",
   "warnings": [
     {
       "day": "today",
       "event": "Žuto upozorenje za snijeg/poledicu",
-      "description": "Mjestimice poledica zbog niske temperature. Lokalno moguća oborina koja se može smrzavati pri dodiru s hladnom podlogom.",
+      "description": "Mjestimice poledica.",
       "severity": "Moderate",
       "urgency": "Future",
       "areas": [
@@ -15,7 +15,7 @@
     {
       "day": "today",
       "event": "Žuto upozorenje za snijeg/poledicu",
-      "description": "Mjestimice poledica zbog niske temperature. Lokalno moguća oborina koja se može smrzavati pri dodiru s hladnom podlogom.",
+      "description": "Mjestimice poledica.",
       "severity": "Moderate",
       "urgency": "Future",
       "areas": [
@@ -25,7 +25,7 @@
     {
       "day": "today",
       "event": "Žuto upozorenje za snijeg/poledicu",
-      "description": "Mjestimice poledica zbog niske temperature. Lokalno moguća oborina koja se može smrzavati pri dodiru s hladnom podlogom.",
+      "description": "Mjestimice poledica.",
       "severity": "Moderate",
       "urgency": "Future",
       "areas": [
@@ -35,7 +35,7 @@
     {
       "day": "today",
       "event": "Žuto upozorenje za snijeg/poledicu",
-      "description": "Mjestimice poledica zbog niske temperature. Lokalno moguća oborina koja se može smrzavati pri dodiru s hladnom podlogom.",
+      "description": "Mjestimice poledica.",
       "severity": "Moderate",
       "urgency": "Future",
       "areas": [
@@ -45,7 +45,7 @@
     {
       "day": "today",
       "event": "Žuto upozorenje za snijeg/poledicu",
-      "description": "Mjestimice poledica zbog niske temperature. Lokalno moguća oborina koja se može smrzavati pri dodiru s hladnom podlogom.",
+      "description": "Mjestimice poledica.",
       "severity": "Moderate",
       "urgency": "Future",
       "areas": [
@@ -55,7 +55,7 @@
     {
       "day": "today",
       "event": "Žuto upozorenje za snijeg/poledicu",
-      "description": "Mjestimice poledica zbog niske temperature. Lokalno moguća oborina koja se može smrzavati pri dodiru s hladnom podlogom.",
+      "description": "Mjestimice poledica.",
       "severity": "Moderate",
       "urgency": "Future",
       "areas": [
@@ -65,7 +65,7 @@
     {
       "day": "today",
       "event": "Žuto upozorenje za snijeg/poledicu",
-      "description": "Mjestimice poledica zbog niske temperature. Lokalno moguća oborina koja se može smrzavati pri dodiru s hladnom podlogom.",
+      "description": "Mjestimice poledica.",
       "severity": "Moderate",
       "urgency": "Future",
       "areas": [
@@ -75,7 +75,7 @@
     {
       "day": "today",
       "event": "Žuto upozorenje za snijeg/poledicu",
-      "description": "Mjestimice poledica zbog niske temperature. Lokalno moguća oborina koja se može smrzavati pri dodiru s hladnom podlogom.",
+      "description": "Mjestimice poledica.",
       "severity": "Moderate",
       "urgency": "Future",
       "areas": [
@@ -85,7 +85,7 @@
     {
       "day": "today",
       "event": "Žuto upozorenje za snijeg/poledicu",
-      "description": "Mjestimice poledica zbog niske temperature. Lokalno moguća oborina koja se može smrzavati pri dodiru s hladnom podlogom.",
+      "description": "Mjestimice poledica.",
       "severity": "Moderate",
       "urgency": "Future",
       "areas": [
@@ -95,7 +95,7 @@
     {
       "day": "today",
       "event": "Žuto upozorenje za snijeg/poledicu",
-      "description": "Mjestimice poledica zbog niske temperature. Lokalno moguća oborina koja se može smrzavati pri dodiru s hladnom podlogom.",
+      "description": "Mjestimice poledica.",
       "severity": "Moderate",
       "urgency": "Future",
       "areas": [
@@ -105,7 +105,7 @@
     {
       "day": "today",
       "event": "Žuto upozorenje za snijeg/poledicu",
-      "description": "Mjestimice poledica zbog niske temperature. Lokalno moguća oborina koja se može smrzavati pri dodiru s hladnom podlogom.",
+      "description": "Mjestimice poledica.",
       "severity": "Moderate",
       "urgency": "Future",
       "areas": [
@@ -115,7 +115,7 @@
     {
       "day": "today",
       "event": "Žuto upozorenje za snijeg/poledicu",
-      "description": "Mjestimice poledica zbog niske temperature. Lokalno moguća oborina koja se može smrzavati pri dodiru s hladnom podlogom.",
+      "description": "Mjestimice poledica.",
       "severity": "Moderate",
       "urgency": "Future",
       "areas": [
@@ -125,7 +125,7 @@
     {
       "day": "today",
       "event": "Žuto upozorenje za snijeg/poledicu",
-      "description": "Mjestimice poledica zbog niske temperature. Lokalno moguća oborina koja se može smrzavati pri dodiru s hladnom podlogom.",
+      "description": "Mjestimice poledica.",
       "severity": "Moderate",
       "urgency": "Future",
       "areas": [
@@ -135,7 +135,7 @@
     {
       "day": "today",
       "event": "Žuto upozorenje za snijeg/poledicu",
-      "description": "Mjestimice poledica zbog niske temperature. Lokalno moguća oborina koja se može smrzavati pri dodiru s hladnom podlogom.",
+      "description": "Mjestimice poledica, zbog oborine koja se može smrzavati pri dodiru s hladnom podlogom.",
       "severity": "Moderate",
       "urgency": "Future",
       "areas": [
@@ -145,7 +145,7 @@
     {
       "day": "today",
       "event": "Žuto upozorenje za snijeg/poledicu",
-      "description": "U gorju mjestimice poledica zbog niske temperature. Lokalno moguća oborina koja se može smrzavati pri dodiru s hladnom podlogom.",
+      "description": "U gorju mjestimice poledica zbog oborine koja se može smrzavati pri dodiru s hladnom podlogom.",
       "severity": "Moderate",
       "urgency": "Future",
       "areas": [
@@ -155,7 +155,7 @@
     {
       "day": "today",
       "event": "Žuto upozorenje za snijeg/poledicu",
-      "description": "U gorju mjestimice poledica zbog niske temperature. Lokalno moguća oborina koja se može smrzavati pri dodiru s hladnom podlogom.",
+      "description": "U gorju mjestimice poledica zbog oborine koja se može smrzavati pri dodiru s hladnom podlogom.",
       "severity": "Moderate",
       "urgency": "Future",
       "areas": [
@@ -305,7 +305,7 @@
     {
       "day": "today",
       "event": "Yellow snow ice warning",
-      "description": "Black ice locally.",
+      "description": "Black ice locally in highlands.",
       "severity": "Moderate",
       "urgency": "Future",
       "areas": [
@@ -315,254 +315,31 @@
     {
       "day": "today",
       "event": "Yellow snow ice warning",
-      "description": "Black ice locally.",
+      "description": "Black ice locally in highlands.",
       "severity": "Moderate",
       "urgency": "Future",
       "areas": [
         "Ličko-senjska"
-      ]
-    },
-    {
-      "day": "day_after_tomorrow",
-      "event": "Zeleno upozorenje za vjetar",
-      "description": "Nema upozorenja!",
-      "severity": "Minor",
-      "urgency": "Future",
-      "areas": [
-        "Primorsko-goranska",
-        "Ličko-senjska",
-        "Zadarska",
-        "Šibensko-kninska",
-        "Splitsko-dalmatinska",
-        "Istarska",
-        "Dubrovačko-neretvanska",
-        "Grad Zagreb",
-        "Bjelovarsko-bilogorska",
-        "Virovitičko-podravska",
-        "Požeško-slavonska",
-        "Brodsko-posavska",
-        "Osječko-baranjska",
-        "Vukovarsko-srijemska",
-        "Karlovačka",
-        "Sisačko-moslavačka",
-        "Međimurska",
-        "Varaždinska",
-        "Koprivničko-križevačka",
-        "Krapinsko-zagorska",
-        "Zagrebačka"
-      ]
-    },
-    {
-      "day": "day_after_tomorrow",
-      "event": "Zeleno upozorenje za kišu",
-      "description": "Nema upozorenja!",
-      "severity": "Minor",
-      "urgency": "Future",
-      "areas": [
-        "Primorsko-goranska",
-        "Ličko-senjska",
-        "Zadarska",
-        "Šibensko-kninska",
-        "Splitsko-dalmatinska",
-        "Istarska",
-        "Dubrovačko-neretvanska",
-        "Grad Zagreb",
-        "Bjelovarsko-bilogorska",
-        "Virovitičko-podravska",
-        "Požeško-slavonska",
-        "Brodsko-posavska",
-        "Osječko-baranjska",
-        "Vukovarsko-srijemska",
-        "Karlovačka",
-        "Sisačko-moslavačka",
-        "Međimurska",
-        "Varaždinska",
-        "Koprivničko-križevačka",
-        "Krapinsko-zagorska",
-        "Zagrebačka"
-      ]
-    },
-    {
-      "day": "day_after_tomorrow",
-      "event": "Zeleno upozorenje za snijeg/poledicu",
-      "description": "Nema upozorenja!",
-      "severity": "Minor",
-      "urgency": "Future",
-      "areas": [
-        "Primorsko-goranska",
-        "Ličko-senjska",
-        "Zadarska",
-        "Šibensko-kninska",
-        "Splitsko-dalmatinska",
-        "Istarska",
-        "Dubrovačko-neretvanska",
-        "Grad Zagreb",
-        "Bjelovarsko-bilogorska",
-        "Virovitičko-podravska",
-        "Požeško-slavonska",
-        "Brodsko-posavska",
-        "Osječko-baranjska",
-        "Vukovarsko-srijemska",
-        "Karlovačka",
-        "Sisačko-moslavačka",
-        "Međimurska",
-        "Varaždinska",
-        "Koprivničko-križevačka",
-        "Krapinsko-zagorska",
-        "Zagrebačka"
-      ]
-    },
-    {
-      "day": "day_after_tomorrow",
-      "event": "Zeleno upozorenje za grmljavinsku oluju",
-      "description": "Nema upozorenja!",
-      "severity": "Minor",
-      "urgency": "Future",
-      "areas": [
-        "Primorsko-goranska",
-        "Ličko-senjska",
-        "Zadarska",
-        "Šibensko-kninska",
-        "Splitsko-dalmatinska",
-        "Istarska",
-        "Dubrovačko-neretvanska",
-        "Grad Zagreb",
-        "Bjelovarsko-bilogorska",
-        "Virovitičko-podravska",
-        "Požeško-slavonska",
-        "Brodsko-posavska",
-        "Osječko-baranjska",
-        "Vukovarsko-srijemska",
-        "Karlovačka",
-        "Sisačko-moslavačka",
-        "Međimurska",
-        "Varaždinska",
-        "Koprivničko-križevačka",
-        "Krapinsko-zagorska",
-        "Zagrebačka"
-      ]
-    },
-    {
-      "day": "day_after_tomorrow",
-      "event": "Zeleno upozorenje za maglu",
-      "description": "Nema upozorenja!",
-      "severity": "Minor",
-      "urgency": "Future",
-      "areas": [
-        "Primorsko-goranska",
-        "Ličko-senjska",
-        "Zadarska",
-        "Šibensko-kninska",
-        "Splitsko-dalmatinska",
-        "Istarska",
-        "Dubrovačko-neretvanska",
-        "Grad Zagreb",
-        "Bjelovarsko-bilogorska",
-        "Virovitičko-podravska",
-        "Požeško-slavonska",
-        "Brodsko-posavska",
-        "Osječko-baranjska",
-        "Vukovarsko-srijemska",
-        "Karlovačka",
-        "Sisačko-moslavačka",
-        "Međimurska",
-        "Varaždinska",
-        "Koprivničko-križevačka",
-        "Krapinsko-zagorska",
-        "Zagrebačka"
-      ]
-    },
-    {
-      "day": "day_after_tomorrow",
-      "event": "Zeleno upozorenje za hladnoću",
-      "description": "Nema upozorenja!",
-      "severity": "Minor",
-      "urgency": "Future",
-      "areas": [
-        "Primorsko-goranska",
-        "Ličko-senjska",
-        "Zadarska",
-        "Šibensko-kninska",
-        "Splitsko-dalmatinska",
-        "Istarska",
-        "Dubrovačko-neretvanska",
-        "Grad Zagreb",
-        "Bjelovarsko-bilogorska",
-        "Virovitičko-podravska",
-        "Požeško-slavonska",
-        "Brodsko-posavska",
-        "Osječko-baranjska",
-        "Vukovarsko-srijemska",
-        "Karlovačka",
-        "Sisačko-moslavačka",
-        "Međimurska",
-        "Varaždinska",
-        "Koprivničko-križevačka",
-        "Krapinsko-zagorska",
-        "Zagrebačka"
-      ]
-    },
-    {
-      "day": "day_after_tomorrow",
-      "event": "Zeleno upozorenje za vrućinu",
-      "description": "Nema upozorenja!",
-      "severity": "Minor",
-      "urgency": "Future",
-      "areas": [
-        "Primorsko-goranska",
-        "Ličko-senjska",
-        "Zadarska",
-        "Šibensko-kninska",
-        "Splitsko-dalmatinska",
-        "Istarska",
-        "Dubrovačko-neretvanska",
-        "Grad Zagreb",
-        "Bjelovarsko-bilogorska",
-        "Virovitičko-podravska",
-        "Požeško-slavonska",
-        "Brodsko-posavska",
-        "Osječko-baranjska",
-        "Vukovarsko-srijemska",
-        "Karlovačka",
-        "Sisačko-moslavačka",
-        "Međimurska",
-        "Varaždinska",
-        "Koprivničko-križevačka",
-        "Krapinsko-zagorska",
-        "Zagrebačka"
-      ]
-    },
-    {
-      "day": "day_after_tomorrow",
-      "event": "Zeleno upozorenje za vjetar",
-      "description": "Nema upozorenja!",
-      "severity": "Minor",
-      "urgency": "Future",
-      "areas": [
-        "Zapadna obala Istre",
-        "Kvarner i Kvarnerić",
-        "Velebitski kanal",
-        "Sjeverna Dalmacija",
-        "Srednja Dalmacija",
-        "Južna Dalmacija"
       ]
     }
   ],
   "rainfall_text": [],
   "adriatic_text": [
-    "Izvješće Službe Pomorskog meteorološkog centra Split DHMZ-a dana 09.12.2026. u 06 sati",
-    "Anticiklonalni greben nad Jadranom slabi, a sa sjevera se približava dolina s frontalnim sustavom.",
+    "Izvješće Službe Pomorskog meteorološkog centra Split DHMZ-a dana 09.12.2026. u 19 sati",
+    "Tijekom noći i jutra ponegdje magla. Postoji mala mogućnost za neverin.",
+    "Plitka dolina premješta se preko Jadrana na jugoistok.",
     "Vremenska prognoza za Jadran za prvih 12 sati",
-    "Tiho ili sjeverozapadni vjetar 4-12, na otvorenom moru južnog i dijela srednjeg Jadrana još prijepodne do 16 čvorova. More 1-2, na južnom i dijelu srednjeg Jadrana mjestimice 3. Vidljivost 10-20 km, još je jutros na krajnjem sjeveru moguće 1-4 km zbog sumaglice. Naoblačenje, potkraj dana je moguća kiša.",
-    "Tiho ili slab, na otvorenom moru samo ponegdje umjeren sjeverozapadni vjetar, na južnom Jadranu jugozapadni vjetar, uz obalu jugo u jačanju na slabo do umjereno. More malo, na otvorenom samo ponegdje umjereno valovito. Pretežno oblačno, mjestimice kiša. Na krajnjem sjeveru Jadrana je sutra moguća sumaglice."
+    "Tiho ili slab vjetar promjenjivog smjera, a na južnom i dijelu srednjeg Jadrana sjeverozapadnjak, uz obalu ponegdje i bura 4-12, na južnom Jadranu ponegdje do 16 čvorova. More 1-2, na južnom i dijelu srednjeg Jadrana 2-3. Vidljivost 10-20 km, samo ponegdje manja od 1 km zbog magle. Pretežno oblačno, ponegdje je moguća kiša ili pljusak s grmljavinom.",
+    "Tiho ili slab vjetar promjenjivog smjera. More mirno ili malo valovito, na južnom i dijelu srednjeg Jadrana ponegdje i umjereno valovito. Pretežno oblačno, ponegdje je moguća kiša ili pljusak s grmljavinom. Od sredine dana malo do umjereno oblačno."
   ],
   "sailors_text": [
-    "VREMENSKO IZVJEŠĆE, dan 09.12.2026 u 06:00 sati",
-    "Anticiklonalni greben nad Jadranom slabi, a sa sjevera se približava dolina s frontalnim sustavom.",
-    "Vremenska prognoza za sljedeća 24 sata, vrijedi do: 10.12.2026 u 06 sati",
-    "Tiho ili NW i W vjetar 4-12 čvorova. More 1-2. Vidljivost 10-20 km, na sjeveru područja je jutros i ponovno sutra moguće 1-4 km zbog sumaglice. Naoblačenje, u noći mjestimice kiša, uglavnom sutra na jugu područja.",
-    "Tiho ili NW vjetar 4-12, na otvorenom moru južnog dijela područja još prijepodne i ponovno u noći do 16 čvorova. More 1-2, na jugu područja 2-3. Vidljivost 10-20 km. Naoblačenje, potkraj dana i u noći mjestimice kiša.",
-    "NW vjetar 5-15, na otvorenom moru do 20 čvorova, slabit će na 4-10 čvorova. Potkraj dana SW, uz obalu SE i E vjetar 6-16 čvorova. More 2-3. Vidljivost 10-20 km. Naoblačenje, potkraj dana i u noći mjestimice kiša."
+    "VREMENSKO IZVJEŠĆE, dan 09.12.2026 u 18:00 sati",
+    "Tijekom noći i jutra ponegdje magla. Postoji mala mogućnost za neverin.",
+    "Plitka dolina premješta se preko Jadrana na jugoistok.",
+    "Vremenska prognoza za sljedeća 24 sata, vrijedi do: 10.12.2026 u 18 sati",
+    "Tiho ili vjetar promjenjivog smjera do 12 čvorova. More 1-2. Vidljivost 10-20 km, tijekom noći i jutra ponegdje manja od 1 km zbog magle. Promjenjivo oblačno, ponegdje je moguća kiša ili pljusak s grmljavinom. Od sredine dana malo do umjereno oblačno.",
+    "Tiho ili vjetar promjenjivog smjera, a tijekom noći i jutra na jugu područja NW, uz obalu i NE do 12 čvorova. More 1-2, na jugu područja 2-3. Vidljivost 10-20 km, tijekom noći i jutra ponegdje manja od 1 km zbog magle. Promjenjivo oblačno, ponegdje je moguća kiša ili pljusak s grmljavinom. Od sredine dana malo do umjereno oblačno.",
+    "Tiho ili vjetar promjenjivog smjera, a tijekom noći i jutra NW, uz obalu i NE 4-12, ponegdje do 16 čvorova. More 2-3. Vidljivost 10-20 km, tijekom noći i jutra ponegdje manja od 1 km zbog magle. Promjenjivo oblačno, ponegdje je moguća kiša ili pljusak s grmljavinom. Od sredine dana malo do umjereno oblačno."
   ],
   "croatia_forecast_text": []
 }
