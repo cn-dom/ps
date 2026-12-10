@@ -1,7 +1,7 @@
 {
   "source": "Hrvatska povijesna referenca",
   "source_url": "https://www.index.hr/kalendar",
-  "updated_at": "2026-12-09T17:02:49.659Z",
+  "updated_at": "2026-12-10T18:36:15.669Z",
   "dates": {
     "01-01": {
       "date": "01-01",
@@ -337,9 +337,74 @@
     },
     "01-05": {
       "date": "01-05",
-      "source": "PatriaSoul",
-      "source_url": "https://patriasoul.github.io/Patriasoul-portal-v2/",
-      "events": []
+      "source": "Hrvatska Wikipedija",
+      "source_url": "https://hr.wikipedia.org/",
+      "events": [
+        {
+          "year": 1769,
+          "text": "Škotski izumitelj James Watt patentirao je svoj parni stroj."
+        },
+        {
+          "year": 1892,
+          "text": "Prvi je put uspješno snimljeno svitanje."
+        },
+        {
+          "year": 1896,
+          "text": "Njemački fizičar Wilhelm Conrad Röntgen otkrio je X-zrake, za što je dobio i Nobelovu nagradu za fiziku."
+        },
+        {
+          "year": 1909,
+          "text": "Kolumbija je priznala neovisnost Paname."
+        },
+        {
+          "year": 1916,
+          "text": "Pred Medovskim zaljevom u Albaniji potonuo je talijanski brod 'Brindisi'. Poginulo je 390 ljudi."
+        },
+        {
+          "year": 1919,
+          "text": "Osnovana je Njemačka radnička stranka, koje se kasnije preimenovala u zloglasnu Njemačku Nacionalsocijalističku radničku stranku."
+        },
+        {
+          "year": 1919,
+          "text": "U Berlinu je počeo ustanak predvođen komunističkom organizacijom \"Savez Spartaka\" s Rose Luxemburg i Karlom Liebknechtom na čelu."
+        },
+        {
+          "year": 1925,
+          "text": "Guverner američke savezne države Wyoming postala je Nellie Taylor Ross, prva žena guverner u povijesti SAD-a."
+        },
+        {
+          "year": 1942,
+          "text": "Na osnovu sporazuma s nacističkom Njemačkom, Prvi korpus bugarske fašističke vojske je počeo okupaciju jugoistoka Srbije."
+        },
+        {
+          "year": 1949,
+          "text": "Na sastanku u Moskvi, vlade SSSR-a, Bugarske, Čehoslovačke, Mađarske, Poljske i Rumunjske donijele su odluku o stvaranju Savjeta za uzajamnu ekonomsku pomoć radi organizacije i usklađivanja dugoročnog razvoja zemalja članica."
+        },
+        {
+          "year": 1954,
+          "text": "Svoj su prvi koncert održali Zagrebački solisti, najugledniji hrvatski komorni ansambl."
+        },
+        {
+          "year": 1980,
+          "text": "Hawlett-Packard je proizveo svoje prvo osobno računalo."
+        },
+        {
+          "year": 1984,
+          "text": "Američki programer Richard Matthew Stallman započeo je razvoj projekta GNU."
+        },
+        {
+          "year": 1984,
+          "text": "Nakon devet godina postojanja grupa The Police je najavila oproštajni koncert za 2. ožujka."
+        },
+        {
+          "year": 1993,
+          "text": "Izvršeno posljednja smrtna kazna vješanjem u Sjedinjenim Državama."
+        },
+        {
+          "year": 1997,
+          "text": "Ruske su čete napustile Čečeniju."
+        }
+      ]
     },
     "01-06": {
       "date": "01-06",
@@ -2295,9 +2360,26 @@
     },
     "02-15": {
       "date": "02-15",
-      "source": "PatriaSoul",
-      "source_url": "https://patriasoul.github.io/Patriasoul-portal-v2/",
-      "events": []
+      "source": "Hrvatska Wikipedija",
+      "source_url": "https://hr.wikipedia.org/",
+      "events": [
+        {
+          "year": 1573,
+          "text": "U Zagrebu je pogubljen Ambroz Gubec, vođa seljačke bune."
+        },
+        {
+          "year": 1942,
+          "text": "U snažnom vojnom udaru Japanci su osvojili Singapur, nakon čega je zarobljeno više od 80 000 indijskih, australskih i britanskih vojnika."
+        },
+        {
+          "year": 1991,
+          "text": "Osnovana je 164. brigada HV, Starigrad iz sastava 112. brigade"
+        },
+        {
+          "year": 1997,
+          "text": "Osnovan Hrvatski auto i karting savez, nakon razdvajanja Hrvatskog auto i moto športskog saveza (HAMŠS) na Hrvatski auto i karting savez i Hrvatski motociklistički savez."
+        }
+      ]
     },
     "02-16": {
       "date": "02-16",
@@ -2334,18 +2416,9 @@
     },
     "02-18": {
       "date": "02-18",
-      "source": "Hrvatska Wikipedija",
-      "source_url": "https://hr.wikipedia.org/",
-      "events": [
-        {
-          "year": 1358,
-          "text": "U Zadru sklopljen glasoviti Zadarski mir između Mletačke Republike i ugarsko-hrvatskog kralja Ludovika I. Anžuvinca kojim su se Mlečani odrekli Dalmacije."
-        },
-        {
-          "year": 2008,
-          "text": "Afganistan postao prva država koja je priznala nezavisnost Kosova."
-        }
-      ]
+      "source": "PatriaSoul",
+      "source_url": "https://patriasoul.github.io/Patriasoul-portal-v2/",
+      "events": []
     },
     "02-19": {
       "date": "02-19",
@@ -2355,45 +2428,15 @@
     },
     "02-20": {
       "date": "02-20",
-      "source": "Hrvatska Wikipedija",
-      "source_url": "https://hr.wikipedia.org/",
-      "events": [
-        {
-          "year": 1935,
-          "text": "Vrbske žrtve; režim Kraljevine Jugoslavije mučki ubio hrvatske seljake iz Gornje Vrbe i Ruščiće u Slavonskom Brodu"
-        },
-        {
-          "year": 1951,
-          "text": "Meteorit težak 1,9 kg pao je u Molunatu, 40 km od Dubrovnika. Dobio je službeni naziv \"Dubrovnik\"."
-        },
-        {
-          "year": 1960,
-          "text": "The Rocking Kings sviraju s tada 17-godišnjim gitaristom Jamesom Marshallom Hendrixom (kasnije poznat kao Jimi), u njegovu rodnom gradu Seattleu u Washington Hallu. Jimi svira na svojoj prvoj gitari Supro Ozark."
-        },
-        {
-          "year": 1986,
-          "text": "Silvio Berlusconi kupio talijanski nogometni klub AC Milan"
-        }
-      ]
+      "source": "PatriaSoul",
+      "source_url": "https://patriasoul.github.io/Patriasoul-portal-v2/",
+      "events": []
     },
     "02-21": {
       "date": "02-21",
-      "source": "Hrvatska Wikipedija",
-      "source_url": "https://hr.wikipedia.org/",
-      "events": [
-        {
-          "year": 1431,
-          "text": "Počelo suđenje Ivani Orleanskoj"
-        },
-        {
-          "year": 1437,
-          "text": "Umro škotski kralj James I."
-        },
-        {
-          "year": 1848,
-          "text": "Objavljen Komunistički manifest"
-        }
-      ]
+      "source": "PatriaSoul",
+      "source_url": "https://patriasoul.github.io/Patriasoul-portal-v2/",
+      "events": []
     },
     "02-22": {
       "date": "02-22",
@@ -4440,12 +4483,8 @@
           "text": "Emitirana posljednja epizoda \"Seinfelda\" BIOGRAFIJA Larryja Davida otkriva tajne snimanja kontroverzne epizode \"Seinfelda\", od strogih mjera sigurnosti do podijeljenih reakcija publike."
         },
         {
-          "year": 1922,
-          "text": "Komunist i vojnik, profesor i prosvjednik pa general i predsjednik: Franjo Tuđman"
-        },
-        {
-          "year": 1922,
-          "text": "1999."
+          "year": 1944,
+          "text": "Živio je za automobilske utrke, a nakon teške nesreće postao je pionir blockbustera"
         },
         {
           "year": 1944,
@@ -4454,6 +4493,10 @@
         {
           "year": 1710,
           "text": "1771."
+        },
+        {
+          "year": 1922,
+          "text": "1999."
         },
         {
           "year": 1998,
@@ -6652,40 +6695,72 @@
     },
     "07-05": {
       "date": "07-05",
-      "source": "Index Kalendar",
-      "source_url": "https://www.index.hr/kalendar?datum=0507",
+      "source": "Hrvatska Wikipedija",
+      "source_url": "https://hr.wikipedia.org/",
       "events": [
         {
-          "year": 1996,
-          "text": "Rođena klonirana ovca Dolly"
+          "year": 863,
+          "text": "Ćiril i Metod su počeli širiti kršćanstvo po Velikomoravskoj kneževini"
         },
         {
-          "year": 890,
-          "text": "Dan Ćirila i Metoda &#x106;IRIL i Metod poznati su sveci u Pravoslavnoj crkvi, a povijesno su va&#x17E;ni slavenskim narodima jer su izmislili pismo koje je slu&#x17E;ilo za slavenske narodne jezike i prevo&#x111;enje kr&#x161;&#x107;anskih tekstova."
+          "year": 1687,
+          "text": "Engleski fizičar Isaac Newton napisao je Philosophiae naturalis principia mathematica, gdje je iznio teoriju gravitacije i tri osnovna zakona gibanja"
+        },
+        {
+          "year": 1811,
+          "text": "Venezuela postala prva južnoamerička država koja je proglasila neovisnost od Španjolske"
+        },
+        {
+          "year": 1865,
+          "text": "U Engleskoj je donesen prvi zakon o ograničenju brzine"
+        },
+        {
+          "year": 1943,
+          "text": "Nacistička Njemačka poduzela je golemu ofanzivu protiv sovjetske vojske kod Kurska na istočnom bojištu"
+        },
+        {
+          "year": 1946,
+          "text": "Na modnoj reviji u Parizu po prvi put je predstavljen bikini"
+        },
+        {
+          "year": 1950,
+          "text": "U Karlovcu zabilježena najviša temperatura u srpnju na tlu Hrvatske otkad je mjerenja. Tada je u Karlovcu izmjereno 42.4°C. [https://www.index.hr/mobile/vijesti/clanak/ovaj-neobicno-dug-toplinski-val-trajat-ce-jos-danima-krece-destabilizacija/2581981.aspx?index_ref=__ostalo_m Ovaj neobično dug toplinski val trajat će još danima. \"Kreće destabilizacija\"] Taj rekord do danas nije oboren"
+        },
+        {
+          "year": 1954,
+          "text": "Elvis Aron Presley snimio singlicu u počast svojoj majci, što je bio početak vrtoglavog uspona prema svjetskoj slavi"
+        },
+        {
+          "year": 1973,
+          "text": "U Ruandi izvršen vojni udar. Svrgnut predsjednik Grégoire Kayibanda, a na vlast dolazi general-bojnik Juvénal Habyarimana"
+        },
+        {
+          "year": 1975,
+          "text": "Zelenortski otoci stekli neovisnost"
+        },
+        {
+          "year": 1977,
+          "text": "U Pakistanu izvršen vojni udar kojim je general Mohamad Zija ul Hak zbacio s vlasti premijera Zulfikara Ali Buta"
+        },
+        {
+          "year": 1991,
+          "text": "EEZ izglasovala Embargo EEZ na uvoz oružja u SFRJ, koji je prije svega pogodio razoružanu Hrvatsku. Isti dan vrh JNA i Srbije dogovorio je vojnu osvetu Sloveniji i postavljanje snaga JNA na područja koje su velikosrpski pobunjenici u Hrvatskoj zauzeli, radi zadržavanja istih okupiranih područja i pokušaja osvajanja novih područja u RH"
+        },
+        {
+          "year": 2020,
+          "text": "Održani izbori za 10. saziv Hrvatskoga Sabora"
+        },
+        {
+          "year": 2022,
+          "text": "Mateo Žugec postao prvi hrvatski gimnastičar koji je na Mediteranskim igrama osvojio zlatno odličje"
+        },
+        {
+          "year": 2023,
+          "text": "U Zagrebu svečano otvorenje trećeg izdanja prestižnog šahovskog turnira pod nazivom Grand Chess Tour Croatia."
         },
         {
           "year": 2025,
-          "text": "Održan Thompsonov koncert na zagrebačkom Hipodromu NA DANA&#x160;NJI dan na zagreba&#x10D;kom Hipodromu je odr&#x17E;an najve&#x107;i koncert u Hrvatskoj."
-        },
-        {
-          "year": 1044,
-          "text": "Smrt ugarskog kralja Samuela Abe SAMUEL Aba, poznat i kao Aba S&#xE1;muel, bio je ugarski kralj koji je vladao od 1041. do 1044. godine."
-        },
-        {
-          "year": 1989,
-          "text": "Počelo emitiranje Seinfelda 5. SRPNJA 1989. zapo&#x10D;elo je jedno od najva&#x17E;nijih poglavlja televizijske povijesti. NBC je tada prikazao pilot epizodu serije The Seinfeld Chronicles."
-        },
-        {
-          "year": 1961,
-          "text": "Saračević je popravio ovratnik, pozdravio cure i otišao. Bio je to posljednji pozdrav"
-        },
-        {
-          "year": 1961,
-          "text": "2021."
-        },
-        {
-          "year": 1891,
-          "text": "1955."
+          "text": "Koncert Marka Perkovića Thompsona na zagrebačkom hipodromu pred 500 000 ljudi."
         }
       ]
     },
@@ -6890,44 +6965,56 @@
     },
     "07-11": {
       "date": "07-11",
-      "source": "Hrvatska Wikipedija",
-      "source_url": "https://hr.wikipedia.org/",
+      "source": "Index Kalendar",
+      "source_url": "https://www.index.hr/kalendar?datum=1107",
       "events": [
         {
-          "year": 1740,
-          "text": "Pogrom: Židovi su protjerani iz Male Rusije"
-        },
-        {
-          "year": 1811,
-          "text": "Talijanski znanstvenik Amedeo Avogadro objavio je teoriju o molekularnom sastavu plinova (Avogadrov zakon)"
-        },
-        {
-          "year": 1946,
-          "text": "Osnovan Međunarodni rukometni savez."
-        },
-        {
-          "year": 1972,
-          "text": "Započelo je svjetsko prvenstvo u šahu u kojem je Bobby Fischer porazio Borisa Spaskog. Dvoboj je kasnije proglašen »mečom stoljeća«."
-        },
-        {
-          "year": 1987,
-          "text": "UN je proglasio da se u Zagrebu rodio petmilijarditi stanovnik Zemlje, po imenu Matej Gašpar"
-        },
-        {
-          "year": 1991,
-          "text": "U policijskoj akciji koja je trajala 10 sati, osječka policija uhitila grupu srpskih terorista. [http://www.hic.hr/ZZ-spomenar20.htm Hrvatski spomenar - Dogodilo se 11. srpnja] , HIC"
-        },
-        {
           "year": 1995,
-          "text": "Nakon osvajanja grada, Vojska Republike Srpske je započela genocid u Srebrenici: u nekoliko je dana pobila preko 8.000 Bošnjaka"
+          "text": "Genocid u Srebrenici"
         },
         {
-          "year": 1998,
-          "text": "Hrvatska nogometna reprezentacija osvojila treće mjesto na Svjetskom nogometnom prvenstvu u Francuskoj pobijedivši Nizozemsku rezultatom 2:1."
+          "year": 1899,
+          "text": "Osnivanje Fiata FIAT je jedan od najpoznatijih brendova talijanske automobilske industrije, s tradicijom od gotovo 130 godina. Samo ime je skra&#x107;enica od \"Fabbrica Italiana Automobili di Torino\". Kompanija je nastala posredstvom ulaga&#x10D;a koji su 1899. godine zapo&#x10D;eli biznis."
         },
         {
           "year": 2018,
-          "text": "Hrvatska nogometna reprezentacija senzacionalno pobijedila Englesku s 2:1 (Perišić 68.', Mandžukić 109.') u polufinalu svjetskoga prvenstva u Rusiji. Ova se pobjeda po mnogima smatra najvećom utakmicom hrvatske nogometne reprezentacije. [https://www.vecernji.hr/sport/koja-je-nevolja-snasla-vidu-zasto-je-dalic-zelio-mijenjati-perisica-i-rekao-da-njegovi-igraci-nisu-normalni-1694107 Prije 5 godina dogodila se najveća pobjeda u povijesti. Vatrene je živciralo podcjenjivanje Engleza]"
+          "text": "Pobjeda protiv Engleza HRVATSKA se tom pobjedom plasirala u finale SP-a 2018. godine."
+        },
+        {
+          "year": 2021,
+          "text": "Bijeli lotos: Najnagrađivanija HBO serija posljednjih godina 11. SRPNJA 2021. na televizijskom kanalu HBO premijerno je prikazana serija The White Lotus (Bijeli lotos), koja je u vrlo kratkom roku postala globalni fenomen."
+        },
+        {
+          "year": 1962,
+          "text": "Gregory Peck je četiri puta bio nominiran za Oscara, ali donio mu ga je tek ovaj film 11. SRPNJA 1962. godine u ameri&#x10D;ka kina stigao je film Ubiti pticu rugalicu (To Kill a Mockingbird), ekranizacija istoimenog romana ameri&#x10D;ke autorice Harper Lee."
+        },
+        {
+          "year": 1804,
+          "text": "Američki potpredsjednik ubio političara u dvoboju U LJETO 1804. godine jedan od najpoznatijih dvoboja u ameri&#x10D;koj povijesti odigrao se izme&#x111;u Aarona Burra, biv&#x161;eg potpredsjednika Sjedinjenih Ameri&#x10D;kih Dr&#x17E;ava, i Alexandera Hamiltona, istaknutog dr&#x17E;avnika i jednog od utemeljitelja ameri&#x10D;kog ustavnog sustava."
+        },
+        {
+          "year": 1996,
+          "text": "Zagrebačka ekonomistica postala je najpoznatija košarkašica Jugoslavije"
+        },
+        {
+          "year": 1934,
+          "text": "2025."
+        },
+        {
+          "year": 1892,
+          "text": "1944."
+        },
+        {
+          "year": 1996,
+          "text": "1996."
+        },
+        {
+          "year": 1989,
+          "text": "1989."
+        },
+        {
+          "year": 2024,
+          "text": "2024."
         }
       ]
     },
@@ -9836,83 +9923,107 @@
     },
     "09-15": {
       "date": "09-15",
-      "source": "Hrvatska Wikipedija",
-      "source_url": "https://hr.wikipedia.org/",
+      "source": "Index Kalendar",
+      "source_url": "https://www.index.hr/kalendar?datum=1509",
       "events": [
         {
-          "year": 608,
-          "text": "Sveti Bonifacije IV. postaje papa."
-        },
-        {
-          "year": 1620,
-          "text": "Mayflower isplovljava iz luke Plymouth."
-        },
-        {
-          "year": 1821,
-          "text": "Kostarika, Gvatemala, Honduras, Nikaragva i Salvador stječu neovisnost."
-        },
-        {
           "year": 1851,
-          "text": "Zahvaljujući bašćanskom kleriku Petru Dorčiću pronađena je Bašćanska ploča, pisana glagoljicom otprilike 1100. godine, u crkvi sv. Lucije u Jurandvoru kod Baške na otoku Krku."
+          "text": "Pronađena Bašćanska ploča"
         },
         {
-          "year": 1920,
-          "text": "U Subotici osnovana Bunjevačko-šokačka stranka, ili kako su je zvali sami bački Hrvati – Vojvođanska hrvatska stranka, prva trajna i organizirana politička stranka bačkih Hrvata. DSHV: [http://www.hnl.org.rs/nova/hrvati-u-srbiji/72-politika/2548-sto-godina-modernog-i-samostalnog-politickog-djelovanja-hrvata-u-backoj Sto godina modernog i samostalnog političkog djelovanja Hrvata u Bačkoj ] Hrvatske novine, Subotica. 15. rujna 2020. . Pristupljeno 24. rujna 2020."
+          "year": 2008,
+          "text": "Propast banke Lehman Brothers DANA 15. rujna 2008. godine svijet je svjedo&#x10D;io jednom od najdramati&#x10D;nijih trenutaka u povijesti moderne ekonomije."
         },
         {
-          "year": 1928,
-          "text": "Sir Alexander Fleming otkriva antibiotik penicilin"
+          "year": 1916,
+          "text": "U bitci kod Flers-Courcelettea se prvi put pojavili tenkovi U HLADNIM jarcima Prvog svjetskog rata, gdje su se vojnici borili u blatu i &#x17E;ici, pojavila se nova sila koja je obe&#x107;avala promjenu tijeka sukoba."
         },
         {
-          "year": 1972,
-          "text": "Skupina hrvatskih emigrantskih proturežimskih političkih aktivista otela švedski zrakoplov radi puštanja zatočenih hrvatskih emigranata kojima je prijetilo izručenje u Jugoslaviju i smrtna kazna."
+          "year": 1949,
+          "text": "Konrad Adenauer postao kancelar Zapadne Njemačke KONRAD Adenauer, &#x10D;ovjek &#x10D;ije je vodstvo oblikovalo poslijeratnu Njema&#x10D;ku, postao je prvi savezni kancelar Savezne Republike Njema&#x10D;ke 15. rujna 1949. godine."
+        },
+        {
+          "year": 1999,
+          "text": "Premijera filma \"Vrtlog života\" FILM Sama Mendesa obilje&#x17E;io je kraj 1990-ih, a veliki uspjeh okrunio je s &#x10D;ak pet Oscara."
+        },
+        {
+          "year": 1935,
+          "text": "Donešeni Nürnberški zakoni DANA 15. rujna 1935. nacisti&#x10D;ka Njema&#x10D;ka napravila je jedan od klju&#x10D;nih koraka prema potpunom isklju&#x10D;ivanju &#x17D;idova iz njema&#x10D;kog dru&#x161;tva"
+        },
+        {
+          "year": 1789,
+          "text": "SAD uveo funkciju državnog tajnika KAD SE U Hrvatskoj govori o ameri&#x10D;koj politici, izraz \"dr&#x17E;avni tajnik\" mo&#x17E;e biti pomalo zbunjuju&#x107;i."
+        },
+        {
+          "year": 1254,
+          "text": "Trgovac iz Venecije proveo je 17 godina u Kini. Njegova knjiga bila je veliki hit"
+        },
+        {
+          "year": 1254,
+          "text": "1324."
+        },
+        {
+          "year": 1890,
+          "text": "1976."
+        },
+        {
+          "year": 1857,
+          "text": "1930."
         }
       ]
     },
     "09-16": {
       "date": "09-16",
-      "source": "Hrvatska Wikipedija",
-      "source_url": "https://hr.wikipedia.org/",
+      "source": "Index Kalendar",
+      "source_url": "https://www.index.hr/kalendar?datum=1609",
       "events": [
         {
-          "year": 335,
-          "text": "U Jeruzalemu je posvećena grobna crkva na brdu Golgoti. Današnja sakralna građevina, na koju prava polaže šest kršćanskih vjerskih zajednica, potječe s prijelaza 11. u 12. stoljeće."
+          "year": 1620,
+          "text": "Mayflower kreće za Novi Svijet"
         },
         {
-          "year": 1810,
-          "text": "Neovisnost Meksika od Španjolske."
+          "year": 1993,
+          "text": "Premijera serije \"Frasier\" SERIJA o psihijatru Frasieru Craneu obilje&#x17E;ila je televizijsku komediju 1990-ih."
         },
         {
-          "year": 1829,
-          "text": "U Zadru otvoren prvi javni gradski perivoj - Perivoj kraljice Jelene Madijevke."
+          "year": 1984,
+          "text": "Prva epizoda serije \"Poroci Miamija\" DON JOHNSON i Philip Michael Thomas proslavili su se kao detektivi Crockett i Tubbs."
         },
         {
-          "year": 1859,
-          "text": "U Frankfurtu na Majni osnovano je Njemačko nacionalno udruženje. Društvo je težilo državnom ujedinjenju Njemačke pod pruskim vodstvom."
+          "year": 2011,
+          "text": "U kina stigao film \"Vožnja\" STILIZIRANI neo-noir redatelja Nicolasa Windinga Refna postao je jedan od hitova 2011. godine."
         },
         {
-          "year": 1908,
-          "text": "Osnovan General Motors."
+          "year": 1920,
+          "text": "Teroristički napad na Wall Streetu EKSPLOZIJA na Wall Streetu 1920. godine bila je jedan od prvih velikih teroristi&#x10D;kih napada u Americi, ostaviv&#x161;i nerije&#x161;ene misterije i pove&#x107;avaju&#x107;i dru&#x161;tvene napetosti."
         },
         {
-          "year": 1919,
-          "text": "Potpisan mirovni ugovor između sila Antante i Austrije u Saint-Germainu."
+          "year": 1976,
+          "text": "Armenski plivač iz jezera spasio 20 ljudi &#x160;AVAR&#x160; Vladimirovi&#x10D; Karapetjan, armenski pliva&#x10D; i svjetski prvak u podvodnom plivanju s perajama, postao je legenda 16. rujna 1976. godine kada je u Jerevanu, tada&#x161;njem glavnom gradu Armenske SSR, spasio &#x17E;ivote putnika iz potonulog trolejbusa."
         },
         {
-          "year": 1953,
-          "text": "U New Yorku je održana premijera prvog filma u cinemascopeu \"The Robe\" s Richardom Burtonom i Jean Simmons u glavnim ulogama."
+          "year": 1979,
+          "text": "Dvije obitelji balonom pobjegle iz Istočne Njemačke U NO&#x106;I 16. rujna 1979., u &#x161;umi blizu granice izme&#x111;u Isto&#x10D;ne i Zapadne Njema&#x10D;ke, dva prijatelja i njihove obitelji vinula su se u nebo balonom koji su sami izgradili."
         },
         {
-          "year": 1963,
-          "text": "Malezija osnovana spajanjem Malajske Federacije, Singapura, Britanskog Sjevernog Bornea i Saravaka."
+          "year": 1889,
+          "text": "Nije voljela aute, prosila je po ulicama i umrla s 39 godina. Mercedes nosi njeno ime"
         },
         {
-          "year": 1978,
-          "text": "U potresu koji je pogodio Iran poginulo je 25.000 ljudi."
+          "year": 1889,
+          "text": "1929."
         },
         {
-          "year": 1991,
-          "text": "JNA gađala Otočac. U napadu su ubili 4 osobe i razorili crkvu sv. Trojstva. Hrvatske su snage u blizini Žrnovnice zauzeli vojnu bazu u kojoj su zaplijenili 55 raketa \"brod - brod\". U Splitu se predala i vojna tiskara, vojarna \"Visoko\" i komanda garnizona Split. JNA bombardirala radijski odašiljač na otoku Visu. Za isti je dan srpski general Ratko Mladić izdao zapovijed za napad 9. kninskom korpusu za nastavak okupacije teritorija RH. (priredio Branko Petričević): [http://www.braniteljski-portal.hr/Novosti/OBLJETNICE/Borbe-za-Maljkovo-i-HE-Peruca Borbe za Maljkovo i HE Peruća ], Braniteljski portal, 18. rujna 2014. Pristupljeno 2. svibnja 2016."
+          "year": 1934,
+          "text": "2021."
+        },
+        {
+          "year": 1891,
+          "text": "1980."
+        },
+        {
+          "year": 2025,
+          "text": "2025."
         }
       ]
     },
@@ -11376,12 +11487,8 @@
           "text": "Osnovana indijska država Azad Hind, saveznica Sila osovine AZAD Hind bila je politi&#x10D;ka i vojna struktura osnovana 21. listopada 1943. u Singapuru pod vodstvom Subhasa Chandre Bosea."
         },
         {
-          "year": 1833,
-          "text": "Ono što je izumio užasavalo ga je, pa se odlučio posvetiti nagradi za mir i znanost"
-        },
-        {
-          "year": 1833,
-          "text": "1896."
+          "year": 1983,
+          "text": "Imao je samo 24 godine kada je poginuo. Nikada nije zaboravljen"
         },
         {
           "year": 1983,
@@ -11390,6 +11497,10 @@
         {
           "year": 1939,
           "text": "2023."
+        },
+        {
+          "year": 1833,
+          "text": "1896."
         },
         {
           "year": 1916,
@@ -12232,126 +12343,98 @@
     },
     "11-10": {
       "date": "11-10",
-      "source": "Index Kalendar",
-      "source_url": "https://www.index.hr/kalendar?datum=1011",
+      "source": "Hrvatska Wikipedija",
+      "source_url": "https://hr.wikipedia.org/",
       "events": [
         {
           "year": 1444,
-          "text": "Bitka kod Varne"
+          "text": "U bitki kod Varne osmanske snage porazile su vojsku hrvatsko-ugarskog kralja Vladislava I. koji je i sam poginuo."
         },
         {
-          "year": 1202,
-          "text": "Križari započinju opsadu Zadra NA DANA&#x160;NJI dan kri&#x17E;ari su napali kr&#x161;&#x107;anski grad Zadar."
-        },
-        {
-          "year": 2018,
-          "text": "Najluđi UFC prekid TOG DANA vi&#x111;en je najlu&#x111;i prekid u povijesti UFC-a."
-        },
-        {
-          "year": 2023,
-          "text": "U kina je stigao film The Marvels SUPERHEROJSKI film The Marvels (u Hrvatskoj distribuiran pod naslovom Marveli) u kinima se po&#x10D;eo prikazivati 10. studenoga 2023. godine kao nastavak filma Captain Marvel te kao svojevrsna to&#x10D;ka u kojoj se spajaju filmovi i serije Marvelovog filmskog svemira (MCU)."
-        },
-        {
-          "year": 1991,
-          "text": "Pad Bogdanovaca DANA 10. studenoga 1991. godine, nakon &#x10D;etrdeset dana opsade, palo je selo Bogdanovci - mjesto koje je do posljednjeg trenutka bilo posljednji &#x161;tit pred Vukovarom i simbol otpora koji se pamti kao jedno od najtragi&#x10D;nijih poglavlja Domovinskog rata."
-        },
-        {
-          "year": 1942,
-          "text": "Započeo snajperski pohod Vasilija Zajceva NA DANA&#x160;NJI dan, 10. studenoga 1942., zapo&#x10D;eo je najsmrtonosniji period u karijeri Vasilija Grigorjevi&#x10D;a Zajceva, legendarnog sovjetskog snajperista iz bitke za Staljingrad."
+          "year": 1775,
+          "text": "Kongres SAD-a osnovao američke marince."
         },
         {
           "year": 1871,
-          "text": "Henry Morton Stanley pronašao Davida Livingstonea DANA 10. studenoga 1871. godine, na obali jezera Tanganjika, u mjestu Ujiji u dana&#x161;njoj Tanzaniji, dogodio se jedan od najpoznatijih susreta u povijesti istra&#x17E;ivanja."
+          "text": "Davida Livingstonea, koji se smatrao nestalim, pronašao je Henry Morton Stanley usred Afrike i navodno pozdravio riječima: „Dr. Livingstone, pretpostavljam?”"
         },
         {
-          "year": 1982,
-          "text": "Vodio je SSSR. U zadnjim danima života i vlasti donio je katastrofalnu odluku"
-        },
-        {
-          "year": 1923,
-          "text": "1935."
-        },
-        {
-          "year": 1977,
-          "text": "2009."
-        },
-        {
-          "year": 1888,
-          "text": "1972."
-        },
-        {
-          "year": 1982,
-          "text": "1982."
+          "year": 1991,
+          "text": "Pad obrane Bogdanovaca, nakon kojeg je Vukovar ostao odsječen, jer je presječen tzv. kukuruzni put, jedina komunikacija Vukovara sa slobodnim dijelom Hrvatske. am: [http://narod.hr/hrvatska/obiljezena-23-godisnjica-sloma-obrane-bogdanovaca/ Obilježena 23. godišnjica sloma obrane Bogdanovaca], narod.hr, 10. studenoga 2014."
         }
       ]
     },
     "11-11": {
       "date": "11-11",
-      "source": "Index Kalendar",
-      "source_url": "https://www.index.hr/kalendar?datum=1111",
+      "source": "Hrvatska Wikipedija",
+      "source_url": "https://hr.wikipedia.org/",
       "events": [
         {
+          "year": 43,
+          "text": "prije Krista – Oporučni glavni nasljednik i Cezarov usvojeni sin Gaj Julije Cezar Oktavijan, vojskovođa Marko Antonije i raniji vođa konjanika Lepid sklopili su u Bologni trojni savez – trijumvirat. Taj drugi trijumvirat u povijesti Rimskog Carstva dobio je od Senata pune ovlasti na pet godina kako bi u njegovu korist riješio građanski rat koji je izbio nakon Cezarova ubojstva."
+        },
+        {
+          "year": 1202,
+          "text": "Na poticaj Mlečana započela je križarska opsada Zadra, koja je završila propašću grada."
+        },
+        {
+          "year": 1606,
+          "text": "Potpisan je Žitvanski mir između Habsburške Monarhije i Osmanskog Carstva."
+        },
+        {
           "year": 1918,
-          "text": "Kraj Prvog svjetskog rata"
+          "text": "Njemačko Carstvo je kaputuliralo, što je i ujedno značilo kraj Prvoga svjetskog rata."
         },
         {
-          "year": 1923,
-          "text": "Uhićenje Adolfa Hitlera NA DANA&#x160;NJI dan uhi&#x107;en je Adolf Hitler u predgra&#x111;u Munchena. Policija ga je uhitila zbog pu&#x10D;a."
+          "year": 1949,
+          "text": "Ukazom vlade Narodne Republike Hrvatske u Zagrebu je utemeljen Državni zbor narodnih plesova i pjesama (LADO)."
         },
         {
-          "year": 1993,
-          "text": "Povlačenje Draženovog broja DRA&#x17D;EN PETROVI&#x106; je za Netse tijekom dvije i pol sezone odigrao ukupno 204 utakmice u kojima je prosje&#x10D;no postizao 19.5 poena uz 2.9 asistencija i 2.7 skokova."
-        },
-        {
-          "year": 1994,
-          "text": "Premijerno prikazan Intervju s vampirom INTERVJU s vampirom (Interview with a Vampire) premijerno je prikazan 11. studenoga 1994. godine i vrlo brzo postao jedan od najprepoznatljivijih i najcitiranijih vampirskih filmova moderne kinematografije."
-        },
-        {
-          "year": 2016,
-          "text": "U kinima se počeo prikazivati Arrival FILM Dolazak (Arrival) redatelja Denisa Villeneuvea, koji je u kina stigao 11. studenoga 2016. godine, jedno je od najinteligentnijih i emocionalno najdubljih ostvarenja suvremene znanstvene fantastike."
-        },
-        {
-          "year": 1990,
-          "text": "Dan samaca 11.11. je globalni Dan samaca nastao u Kini, slavi single status kao protute&#x17E;u Valentinovu, a zanimljivo je da &#x10D;ak 47% Hrvata &#x10D;ine samci."
-        },
-        {
-          "year": 1927,
-          "text": "Potpisana Seljačko-demokratska koalicija DANA 11. studenoga 1927. godine dogodio se jedan od va&#x17E;nijih politi&#x10D;kih preokreta u povijesti Kraljevine Srba, Hrvata i Slovenaca."
+          "year": 1960,
+          "text": "Proglašen je Nacionalni park Mljet, što je prvi pokušaj zaštite izvornog ekosustava na Jadranu."
         }
       ]
     },
     "11-12": {
       "date": "11-12",
-      "source": "Index Kalendar",
-      "source_url": "https://www.index.hr/kalendar?datum=1211",
+      "source": "Hrvatska Wikipedija",
+      "source_url": "https://hr.wikipedia.org/",
       "events": [
         {
           "year": 1920,
-          "text": "Potpisan Rapalski ugovor"
+          "text": "sklopljen Rapalski ugovor kojim je Kraljevina SHS prepustila Italiji velik dio hrvatske jadranske obale."
         },
         {
           "year": 1948,
-          "text": "Završen Tokijski proces TOKIJSKI proces bilo je su&#x111;enje japanskim ratnim zlo&#x10D;incima u Drugom svjetskom ratu."
+          "text": "U Tokiju završen Tokijski proces na kojem je 28 osoba osuđeno za ratne zločine pred Međunarodnim kaznenim sudom za Daleki istok."
         },
         {
-          "year": 1996,
-          "text": "Zrakoplovna nesreća kod Charkhi Dadria ZRAKOPLOVNA nesre&#x107;a kod Charkhi Dadria iz 1996. ostaje upam&#x107;ena kao najve&#x107;a nesre&#x107;a uzrokovana kolizijom aviona u zraku."
+          "year": 1970,
+          "text": "Ciklon Bhola pogodio je istočni Pakistan (današnji Bangladeš) i zapadni Bengal u Indiji. To je i dalje najsmrtonosniji tropski ciklon ikada zabilježen i jedna od najsmrtonosnijih svjetskih humanitarnih katastrofa. Najmanje 300.000 ljudi poginulo je u oluji."
         },
         {
-          "year": 1035,
-          "text": "Umro Knut Veliki DANA 18. listopada 1016. godine, nakon pobjede u bitci kod Assanduna, danski vikin&#x161;ki princ Knut Veliki (Knud den Store) efektivno je preuzeo kontrolu nad Engleskom, ozna&#x10D;iv&#x161;i po&#x10D;etak svoje vladavine."
+          "year": 1991,
+          "text": "Objavljen je prvi studijski album Tupaca Shakura pod imenom 2Pacalypse Now."
         },
         {
-          "year": 2008,
-          "text": "U kina je stigao Milijunaš s ulice MILIJUNA&#x160; s ulice (Slumdog Millionaire), film koji je u ameri&#x10D;ka kina stigao 12. studenoga 2008. godine, ostao je zapam&#x107;en kao jedan od najneo&#x10D;ekivanijih filmskih uspjeha 21. stolje&#x107;a."
+          "year": 1993,
+          "text": "Bitka na Bašinom Brdu kod Fojnice, pobjeda HV nad ABiH i početak ratnog preokreta u hrvatsko-bošnjačkom sukobu"
         },
         {
-          "year": 2019,
-          "text": "Na male ekrane stigao je The Mandalorian KAD JE 12. studenoga 2019. godine na Disney&#x2B; stigla serija The Mandalorian, mnogi obo&#x17E;avatelji Ratova zvijezda dobili su ono &#x161;to su dugo &#x10D;ekali - povratak iskonskom duhu galakti&#x10D;ke sage, ispri&#x10D;an u jednostavnijem, intimnijem i emotivnijem obliku."
+          "year": 1991,
+          "text": "Formirana je 141. brigada HV. [http://141brigada-hv.eu/povjesnica/ Povjesnica i ratni put] , Udruga veterana i prijatelja 141. brigada HV"
         },
         {
-          "year": 1944,
-          "text": "Potopljen Tripitz, najveći njemački bojni brod BRITANSKI bombarderi Lancaster 12. studenoga 1944. godine uni&#x161;tili su njema&#x10D;ki bojni brod Tirpitz u fjordu H&#xE5;k&#xF8;ya, pokraj Troms&#xF8;a u Norve&#x161;koj, tijekom operacije Catechism."
+          "year": 1995,
+          "text": "U Erdutu je potpisan Temeljni sporazum o području istočne Slavonije, Baranje i zapadnog Srijema, poznatiji pod nazivom Erdutski sporazum."
+        },
+        {
+          "year": 2001,
+          "text": "Airbus A300 američke kompanije American Airlines srušio se na njujorško predgrađe Queens zbog strukturalnog raspada. Poginulo 260 ljudi u zrakoplovu i 5 na tlu."
+        },
+        {
+          "year": 2017,
+          "text": "U potresu koji je pogodio granicu između Iraka i Irana poginula su 452 čovjeka, 7 156 ih je ranjeno, a oko 70 000 obeskućeno. [http://edition.cnn.com/2017/11/12/middleeast/iraq-earthquake/index.html edition.cnn.com], \"Powerful Iran-Iraq earthquake is deadliest of 2017\", objavljeno i pristupljeno 14. studenoga 2017."
         }
       ]
     },
@@ -13442,12 +13525,12 @@
       "source_url": "https://www.index.hr/kalendar?datum=1012",
       "events": [
         {
-          "year": 1983,
-          "text": "Supruga Lecha Walese preuzela Nobelovu nagradu umjesto njega"
+          "year": 1936,
+          "text": "Abdikacija kralja Edwarda VIII"
         },
         {
-          "year": 1936,
-          "text": "Abdikacija kralja Edwarda VIII EDWARD VIII. potpisao je abdikaciju kako bi proveo &#x17E;ivot sa &#x17E;enom koju voli."
+          "year": 1983,
+          "text": "Supruga Lecha Walese preuzela Nobelovu nagradu umjesto njega KADA je 1980. u brodogradili&#x161;tu Lenjin u Gdanjsku izbio veliki &#x161;trajk, malo tko je mogao predvidjeti da &#x107;e se pretvoriti u pokret koji &#x107;e ubrzati pad komunizma u Europi."
         },
         {
           "year": 1508,
@@ -13462,20 +13545,20 @@
           "text": "Potpisan mir između Španjolske i SAD-a, Španjolska prestala biti svjetska sila &#x160;PANJOLSKO-AMERI&#x10C;KI rat iz 1898. bio je kratak, ali presudan sukob koji je ozna&#x10D;io kraj jedne epohe i po&#x10D;etak nove globalne sile."
         },
         {
-          "year": 1991,
-          "text": "Kako je Karlo Metikoš početkom šezdesetih u Parizu postao Matt Collins"
+          "year": 1896,
+          "text": "Ono što je izumio užasavalo ga je, pa se odlučio posvetiti nagradi za mir i znanost"
         },
         {
-          "year": 1991,
-          "text": "1991."
+          "year": 1896,
+          "text": "1896."
         },
         {
           "year": 1999,
           "text": "1999."
         },
         {
-          "year": 1896,
-          "text": "1896."
+          "year": 1991,
+          "text": "1991."
         }
       ]
     },
