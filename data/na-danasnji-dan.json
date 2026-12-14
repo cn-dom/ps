@@ -1,7 +1,7 @@
 {
   "source": "Hrvatska povijesna referenca",
   "source_url": "https://www.index.hr/kalendar",
-  "updated_at": "2026-12-13T18:04:21.451Z",
+  "updated_at": "2026-12-14T19:43:44.515Z",
   "dates": {
     "01-01": {
       "date": "01-01",
@@ -2410,36 +2410,24 @@
     },
     "02-17": {
       "date": "02-17",
+      "source": "PatriaSoul",
+      "source_url": "https://patriasoul.github.io/Patriasoul-portal-v2/",
+      "events": []
+    },
+    "02-18": {
+      "date": "02-18",
       "source": "Hrvatska Wikipedija",
       "source_url": "https://hr.wikipedia.org/",
       "events": [
         {
-          "year": 1854,
-          "text": "Britanija je priznala nezavisnost Slobodne Države Oranje u današnjoj Provinciji Slobodna Država, Južna Afrika"
-        },
-        {
-          "year": 1895,
-          "text": "Balet Labuđe jezero prvi je put izveden u cijelosti s glazbom Čajkovskog u Sankt Peterburgu, Rusija"
-        },
-        {
-          "year": 1960,
-          "text": "The Everly Brothers potpisuju milijun dolara vrijedan ugovor s izdavačkom kućom Warner Brothers Recordsom (izvorno samo filmskom kompanijom, dok nije postala veliki multimedijalni konglomerat)."
+          "year": 1358,
+          "text": "U Zadru sklopljen glasoviti Zadarski mir između Mletačke Republike i ugarsko-hrvatskog kralja Ludovika I. Anžuvinca kojim su se Mlečani odrekli Dalmacije."
         },
         {
           "year": 2008,
-          "text": "Kosovo proglasilo neovisnost od Srbije."
-        },
-        {
-          "year": 2024,
-          "text": "Hrvatska vaterpolska reprezentacija osvojila Svjetsko prvenstvo u Dohi 2024. pobjedom nad Italijom rezultatom 15:13."
+          "text": "Afganistan postao prva država koja je priznala nezavisnost Kosova."
         }
       ]
-    },
-    "02-18": {
-      "date": "02-18",
-      "source": "PatriaSoul",
-      "source_url": "https://patriasoul.github.io/Patriasoul-portal-v2/",
-      "events": []
     },
     "02-19": {
       "date": "02-19",
@@ -3949,12 +3937,12 @@
           "text": "1983."
         },
         {
-          "year": 1872,
-          "text": "1918."
-        },
-        {
           "year": 1767,
           "text": "1845."
+        },
+        {
+          "year": 1218,
+          "text": "1291."
         },
         {
           "year": 1994,
@@ -6931,83 +6919,87 @@
     },
     "07-10": {
       "date": "07-10",
-      "source": "Hrvatska Wikipedija",
-      "source_url": "https://hr.wikipedia.org/",
+      "source": "Index Kalendar",
+      "source_url": "https://www.index.hr/kalendar?datum=1007",
       "events": [
         {
-          "year": 48,
-          "text": "Julije Cezar je u bitki kod Drača jedva pobijedio Pompeja"
-        },
-        {
-          "year": 1553,
-          "text": "Jane Grey postaje engleska kraljica"
-        },
-        {
-          "year": 1890,
-          "text": "Wyoming postaje 44. savezna država SAD-a"
-        },
-        {
-          "year": 1897,
-          "text": "Prestaje izlaziti Hrvatska misao, časopis u Pragu."
-        },
-        {
           "year": 1940,
-          "text": "Uspostavljena Višijska Francuska"
+          "text": "Počinje bombardiranje britanskih gradova u Drugom svjetskom ratu"
         },
         {
-          "year": 1962,
-          "text": "Lansiran Telstar, prvi komunikacijski satelit"
+          "year": 1942,
+          "text": "Amerikanci pronašli neoštećeni japanski lovac Mitsubishi A6M Zero DANA 10. srpnja 1942. godine ameri&#x10D;ke snage prona&#x161;le su gotovo neo&#x161;te&#x107;eni japanski lovac Mitsubishi A6M Zero na otoku Akutan, koji pripada Aleutskim otocima na Aljaski."
         },
         {
-          "year": 2010,
-          "text": "Održani veliki prosvjedi u Kataloniji protiv ograničenja autonomije Katalonije koje je nametnula središnja španjolska Vlada."
+          "year": 1509,
+          "text": "Najjači kritičar Crkve 16. stoljeća bježao je od katolika i inspirirao protestante"
         },
         {
-          "year": 2021,
-          "text": "Hrvatski teniski par Mate Pavić i Nikola Mektić osvojili Wimbledon u kategoriji muških parova."
+          "year": 1509,
+          "text": "1564."
+        },
+        {
+          "year": 1856,
+          "text": "1943."
+        },
+        {
+          "year": 1943,
+          "text": "1993."
         }
       ]
     },
     "07-11": {
       "date": "07-11",
-      "source": "Hrvatska Wikipedija",
-      "source_url": "https://hr.wikipedia.org/",
+      "source": "Index Kalendar",
+      "source_url": "https://www.index.hr/kalendar?datum=1107",
       "events": [
         {
-          "year": 1740,
-          "text": "Pogrom: Židovi su protjerani iz Male Rusije"
-        },
-        {
-          "year": 1811,
-          "text": "Talijanski znanstvenik Amedeo Avogadro objavio je teoriju o molekularnom sastavu plinova (Avogadrov zakon)"
-        },
-        {
-          "year": 1946,
-          "text": "Osnovan Međunarodni rukometni savez."
-        },
-        {
-          "year": 1972,
-          "text": "Započelo je svjetsko prvenstvo u šahu u kojem je Bobby Fischer porazio Borisa Spaskog. Dvoboj je kasnije proglašen »mečom stoljeća«."
-        },
-        {
-          "year": 1987,
-          "text": "UN je proglasio da se u Zagrebu rodio petmilijarditi stanovnik Zemlje, po imenu Matej Gašpar"
-        },
-        {
-          "year": 1991,
-          "text": "U policijskoj akciji koja je trajala 10 sati, osječka policija uhitila grupu srpskih terorista. [http://www.hic.hr/ZZ-spomenar20.htm Hrvatski spomenar - Dogodilo se 11. srpnja] , HIC"
-        },
-        {
           "year": 1995,
-          "text": "Nakon osvajanja grada, Vojska Republike Srpske je započela genocid u Srebrenici: u nekoliko je dana pobila preko 8.000 Bošnjaka"
+          "text": "Genocid u Srebrenici"
         },
         {
-          "year": 1998,
-          "text": "Hrvatska nogometna reprezentacija osvojila treće mjesto na Svjetskom nogometnom prvenstvu u Francuskoj pobijedivši Nizozemsku rezultatom 2:1."
+          "year": 1899,
+          "text": "Osnivanje Fiata FIAT je jedan od najpoznatijih brendova talijanske automobilske industrije, s tradicijom od gotovo 130 godina. Samo ime je skra&#x107;enica od \"Fabbrica Italiana Automobili di Torino\". Kompanija je nastala posredstvom ulaga&#x10D;a koji su 1899. godine zapo&#x10D;eli biznis."
         },
         {
           "year": 2018,
-          "text": "Hrvatska nogometna reprezentacija senzacionalno pobijedila Englesku s 2:1 (Perišić 68.', Mandžukić 109.') u polufinalu svjetskoga prvenstva u Rusiji. Ova se pobjeda po mnogima smatra najvećom utakmicom hrvatske nogometne reprezentacije. [https://www.vecernji.hr/sport/koja-je-nevolja-snasla-vidu-zasto-je-dalic-zelio-mijenjati-perisica-i-rekao-da-njegovi-igraci-nisu-normalni-1694107 Prije 5 godina dogodila se najveća pobjeda u povijesti. Vatrene je živciralo podcjenjivanje Engleza]"
+          "text": "Pobjeda protiv Engleza HRVATSKA se tom pobjedom plasirala u finale SP-a 2018. godine."
+        },
+        {
+          "year": 2021,
+          "text": "Bijeli lotos: Najnagrađivanija HBO serija posljednjih godina 11. SRPNJA 2021. na televizijskom kanalu HBO premijerno je prikazana serija The White Lotus (Bijeli lotos), koja je u vrlo kratkom roku postala globalni fenomen."
+        },
+        {
+          "year": 1962,
+          "text": "Gregory Peck je četiri puta bio nominiran za Oscara, ali donio mu ga je tek ovaj film 11. SRPNJA 1962. godine u ameri&#x10D;ka kina stigao je film Ubiti pticu rugalicu (To Kill a Mockingbird), ekranizacija istoimenog romana ameri&#x10D;ke autorice Harper Lee."
+        },
+        {
+          "year": 1804,
+          "text": "Američki potpredsjednik ubio političara u dvoboju U LJETO 1804. godine jedan od najpoznatijih dvoboja u ameri&#x10D;koj povijesti odigrao se izme&#x111;u Aarona Burra, biv&#x161;eg potpredsjednika Sjedinjenih Ameri&#x10D;kih Dr&#x17E;ava, i Alexandera Hamiltona, istaknutog dr&#x17E;avnika i jednog od utemeljitelja ameri&#x10D;kog ustavnog sustava."
+        },
+        {
+          "year": 1996,
+          "text": "Zagrebačka ekonomistica postala je najpoznatija košarkašica Jugoslavije"
+        },
+        {
+          "year": 1934,
+          "text": "2025."
+        },
+        {
+          "year": 1892,
+          "text": "1944."
+        },
+        {
+          "year": 1996,
+          "text": "1996."
+        },
+        {
+          "year": 1989,
+          "text": "1989."
+        },
+        {
+          "year": 2024,
+          "text": "2024."
         }
       ]
     },
@@ -8000,12 +7992,8 @@
           "text": "Završila Postdamska konferencija POTSDAMSKA konferencija 1945. postavila je temelje poslijeratnog svjetskog poretka uz porast napetosti koje su vodile do Hladnog rata."
         },
         {
-          "year": 1932,
-          "text": "Britanski glumački velikan nije znao kad je rođen. Pa je odabrao datum"
-        },
-        {
-          "year": 1932,
-          "text": "2013."
+          "year": 1968,
+          "text": "Najveći luđak njemačkog nogometa. Suigraču je oteo ženu, iz reprezentacije je otjeran"
         },
         {
           "year": 1968,
@@ -8014,6 +8002,10 @@
         {
           "year": 1992,
           "text": "Charli XCX"
+        },
+        {
+          "year": 1932,
+          "text": "2013."
         },
         {
           "year": 1934,
@@ -10459,40 +10451,48 @@
     },
     "09-28": {
       "date": "09-28",
-      "source": "Hrvatska Wikipedija",
-      "source_url": "https://hr.wikipedia.org/",
+      "source": "Index Kalendar",
+      "source_url": "https://www.index.hr/kalendar?datum=2809",
       "events": [
         {
-          "year": 365,
-          "text": "Rimski general Prokopije potplaćuje vojnike da ga proglase carem."
+          "year": 1987,
+          "text": "Emitirana prva epizoda serije \"Zvjezdane staze: Nova generacija\""
         },
         {
-          "year": 892,
-          "text": "Prvi pisani spomen gradića Livna. Spominje ga se u povelji hrvatskog kneza Mutimira (\"livanjski župan Želimir\")"
+          "year": 1994,
+          "text": "Potonuće MS Estonia MS ESTONIJA bio je putni&#x10D;ki kruzer i trajekt koji je 1994. potonuo u Balti&#x10D;kom moru."
         },
         {
-          "year": 1066,
-          "text": "Iskrcavanjem normanskih trupa kod Pevenseya počela je borba za englesko prijestolje na koje je pravo polagao normanski vojvoda Vilim. Vilim I. Osvajač je osvojio vlast nekoliko tjedana poslije, kad je u Bici kod Hastingsa pobijedio kralja Harolda II."
+          "year": 2012,
+          "text": "Počelo prikazivanje filma \"Na putu do zvijezda\" FILM je pokrenuo fran&#x161;izu koja je trajala godinama."
         },
         {
-          "year": 1864,
-          "text": "Međunarodna radnička skupština u Londonu obnovila je International Working Men\"s Association (Međunarodno radničko udruženje)."
+          "year": 2001,
+          "text": "U kina stigla komedija \"Zoolander\" BLUE Steel postao je ve&#x107;i od samog filma."
         },
         {
-          "year": 1951,
-          "text": "U Argentini je ugušen pokušaj puča protiv predsjednika Juana Peróna. Nakon toga on je proglasio ratno stanje."
+          "year": 351,
+          "text": "Bitka kod Murse BITKA kod Murse, odigrana 28. rujna 351. godine, jedna je od najzna&#x10D;ajnijih bitaka kasnog Rimskog Carstva"
         },
         {
-          "year": 1961,
-          "text": "Sirija je istupila iz Ujedinjene Arapske Republike (UAR) i postala samostalna republika."
+          "year": 1213,
+          "text": "Ubijena Gertruda od Andechs-Meranije GERTRUDA od Andechs-Meranije, poznata i kao Gertruda Meranska, bila je jedna od najutjecajnijih i najtragi&#x10D;nijih figura srednjovjekovne Europe."
         },
         {
-          "year": 1969,
-          "text": "U Gunji sagrađena prva džamija na području Hrvatske"
+          "year": 1970,
+          "text": "Zbog njega su London i Pariz doživjeli tešku sramotu, Arapi ga i danas slave"
         },
         {
-          "year": 1990,
-          "text": "Donesen Ustav Srbije u Narodnoj skupštini Srbije. Donesena je i Odluka o proglašenju Ustavnoga zakona i Ukaz o proglašenju zakona o izboru Predsjednika Republike Srbije. Ovim je činom Srbija postala suverena, neovisna i teritorijalno jedinstvena država te je istupila iz SFRJ. Curać, Marko: Srbija je još u špilji velikosrpske ideologije. Hrvatski list, Zagreb. str. 17. 12. rujna 2019.."
+          "year": 1934,
+          "text": "2025."
+        },
+        {
+          "year": 1970,
+          "text": "1970."
+        },
+        {
+          "year": 1895,
+          "text": "1895."
         }
       ]
     },
@@ -13698,6 +13698,10 @@
           "text": "Havarija M/T Petar Zoranić"
         },
         {
+          "year": 1911,
+          "text": "Roald Amundsen stiže na Južni pol NA DANA&#x160;NJI dan Roald Amundsen stigao je na Ju&#x17E;ni pol."
+        },
+        {
           "year": 1819,
           "text": "Alabama postala 22. savezna država SAD-a ALABAMA je postala 22. savezna dr&#x17E;ava Sjedinjenih Ameri&#x10D;kih Dr&#x17E;ava 14. prosinca 1819. godine."
         },
@@ -13710,12 +13714,12 @@
           "text": "NDH objavila rat SAD-u NEZAVISNA Dr&#x17E;ava Hrvatska objavila je rat Sjedinjenim Ameri&#x10D;kim Dr&#x17E;avama 14. prosinca 1941. godine, svega nekoliko dana nakon japanskog napada na Pearl Harbor i ulaska SAD-a u Drugi svjetski rat."
         },
         {
-          "year": 1911,
-          "text": "Roald Amundsen stiže na Južni pol NA DANA&#x160;NJI dan Roald Amundsen stigao je na Ju&#x17E;ni pol."
+          "year": 2013,
+          "text": "Britanski glumački velikan nije znao kad je rođen. Pa je odabrao datum"
         },
         {
-          "year": 1799,
-          "text": "Uključio se u borbe protiv Britanaca. Postao je prvi predsjednik SAD-a"
+          "year": 2013,
+          "text": "2013."
         },
         {
           "year": 1799,
@@ -13724,10 +13728,6 @@
         {
           "year": 1918,
           "text": "1918."
-        },
-        {
-          "year": 2013,
-          "text": "2013."
         }
       ]
     },
