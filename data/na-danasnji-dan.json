@@ -1,7 +1,7 @@
 {
   "source": "Hrvatska povijesna referenca",
   "source_url": "https://www.index.hr/kalendar",
-  "updated_at": "2026-12-14T19:43:44.515Z",
+  "updated_at": "2026-12-15T23:29:15.222Z",
   "dates": {
     "01-01": {
       "date": "01-01",
@@ -2410,9 +2410,30 @@
     },
     "02-17": {
       "date": "02-17",
-      "source": "PatriaSoul",
-      "source_url": "https://patriasoul.github.io/Patriasoul-portal-v2/",
-      "events": []
+      "source": "Hrvatska Wikipedija",
+      "source_url": "https://hr.wikipedia.org/",
+      "events": [
+        {
+          "year": 1854,
+          "text": "Britanija je priznala nezavisnost Slobodne Države Oranje u današnjoj Provinciji Slobodna Država, Južna Afrika"
+        },
+        {
+          "year": 1895,
+          "text": "Balet Labuđe jezero prvi je put izveden u cijelosti s glazbom Čajkovskog u Sankt Peterburgu, Rusija"
+        },
+        {
+          "year": 1960,
+          "text": "The Everly Brothers potpisuju milijun dolara vrijedan ugovor s izdavačkom kućom Warner Brothers Recordsom (izvorno samo filmskom kompanijom, dok nije postala veliki multimedijalni konglomerat)."
+        },
+        {
+          "year": 2008,
+          "text": "Kosovo proglasilo neovisnost od Srbije."
+        },
+        {
+          "year": 2024,
+          "text": "Hrvatska vaterpolska reprezentacija osvojila Svjetsko prvenstvo u Dohi 2024. pobjedom nad Italijom rezultatom 15:13."
+        }
+      ]
     },
     "02-18": {
       "date": "02-18",
@@ -2431,9 +2452,78 @@
     },
     "02-19": {
       "date": "02-19",
-      "source": "PatriaSoul",
-      "source_url": "https://patriasoul.github.io/Patriasoul-portal-v2/",
-      "events": []
+      "source": "Hrvatska Wikipedija",
+      "source_url": "https://hr.wikipedia.org/",
+      "events": [
+        {
+          "year": 1291,
+          "text": "Potpisan sporazum iz Tarascona."
+        },
+        {
+          "year": 1594,
+          "text": "Sigismund III., kralj Poljsko-litavske Unije, okrunjen je za kralja Švedske."
+        },
+        {
+          "year": 1674,
+          "text": "Treći englesko-nizozemski rat završio je potpisivanjem Westminsterskog sporazuma."
+        },
+        {
+          "year": 1826,
+          "text": "Rodio se Matija Mesić, povjesničar i prvi rektor zagrebačkog sveučilišta."
+        },
+        {
+          "year": 1910,
+          "text": "Manchester United odigrao prvu utakmicu na Old Traffordu."
+        },
+        {
+          "year": 1935,
+          "text": "Sibinjske žrtve; u sibinjskom kraju režim Kraljevine Jugoslavije ubio hrvatske seljake."
+        },
+        {
+          "year": 1939,
+          "text": "Talijanske vojne jedinice u Adis Abebi počinile masakr u znak odmazde zbog neuspjelog atentata na potkralja maršala Grazianija."
+        },
+        {
+          "year": 1942,
+          "text": "Zračni napadi na Darwin, glavni grad Sjevernog Teritorija, Australija uništili su 242 bombardera i lovaca japanske carske mornarice."
+        },
+        {
+          "year": 1942,
+          "text": "Potpisana je U.S. Executive Order 9066, odobrivši premještaj i zatvaranje 112.000 japanskih Amerikanaca."
+        },
+        {
+          "year": 1945,
+          "text": "Započela bitka za Iwo Jimu."
+        },
+        {
+          "year": 1982,
+          "text": "Probni let Boeinga 757."
+        },
+        {
+          "year": 1986,
+          "text": "U okviru sovjetskog svemirskog programa lansirana je svemirska postaja Mir, prva dugoročna istraživačka postaja u svemiru."
+        },
+        {
+          "year": 1990,
+          "text": "osnovan Istarski demokratski sabor."
+        },
+        {
+          "year": 1996,
+          "text": "Institut za suvremenu povijest postao dio Hrvatskog instituta za povijest."
+        },
+        {
+          "year": 1999,
+          "text": "Posljednji koncert Animatora u klubu Kulušić."
+        },
+        {
+          "year": 2002,
+          "text": "Objavljen album Don't Worry About Me Joeyja Ramonea."
+        },
+        {
+          "year": 2020,
+          "text": "Zoran Milanović prisegnuo za Predsjednika Republike Hrvatske."
+        }
+      ]
     },
     "02-20": {
       "date": "02-20",
@@ -4792,32 +4882,44 @@
     },
     "05-22": {
       "date": "05-22",
-      "source": "Index Kalendar",
-      "source_url": "https://www.index.hr/kalendar?datum=2205",
+      "source": "Hrvatska Wikipedija",
+      "source_url": "https://hr.wikipedia.org/",
       "events": [
         {
+          "year": 1819,
+          "text": "Zaplovio je SS Savannah, prvi parobrod koji je preplovio Atlantski ocean."
+        },
+        {
+          "year": 1897,
+          "text": "Krvavi izbori u Bošnjacima: na predizbornomu skupu, mađaronski orijentirani žandari ubili osmero hrvatskih seljaka iz Bošnjaka."
+        },
+        {
           "year": 1939,
-          "text": "Potpisan Čelični pakt"
+          "text": "Drugi svjetski rat: Njemačka i Italija potpisale su Čelični pakt."
         },
         {
-          "year": 1762,
-          "text": "Pomeranijski rat PROTUPRUSKOJ koaliciji u Europi pridru&#x17E;ila se i &#x160;vedska koja je zapo&#x10D;ela Pomeranijski rat 1757. godine. Rat je zavr&#x161;io potpisivanjem mira u Hamburgu na dana&#x161;nji dan 1762. godine."
+          "year": 1960,
+          "text": "Najsnažniji potres ikada zabilježen (9,5 Richtera) pogodio Čile"
         },
         {
-          "year": 1942,
-          "text": "Ova slika stoji na ulazu u UN. Na njoj je Hrvat trenutak pred vješanje JEDNA od poznatijih slika iz Drugog svjetskog rata stoji na ulazu u zgradu Ujedinjenih naroda u New Yorku, a na njoj se nalazi - Hrvat."
+          "year": 1967,
+          "text": "323 poginulih u požaru u Bruxellesu."
         },
         {
-          "year": 1481,
-          "text": "Bajazid II. postao sultan BAJAZID II. bio je osmanski sultan u 15. stolje&#x107;u, poznat po periodu miru i stabilnosti."
+          "year": 1980,
+          "text": "U Japanu je objavljen Pac-Man Iwatanija Torua dizajnera videoigara, jedna od najuspješnijih videoigara u povijesti."
         },
         {
-          "year": 1996,
-          "text": "U kina je stigao film Nemoguća misija 22. SVIBNJA 1996. godine, svjetsku premijeru imao je film Nemogu&#x107;a misija."
+          "year": 1992,
+          "text": "Republika Hrvatska primljena u članstvo Ujedinjenih naroda"
         },
         {
-          "year": 1942,
-          "text": "Meksiko proglasio rat Silama osovine MEKSIKO se dugo poku&#x161;avao dr&#x17E;ati podalje od Drugog svjetskog rata. Zemlja je imala vlastite probleme, svje&#x17E;e politi&#x10D;ke rane i slo&#x17E;en odnos sa Sjedinjenim Dr&#x17E;avama."
+          "year": 2020,
+          "text": "U Kninu je predstavljen prijedlog zakona o proglašavanju Dinare parkom prirode koji bi obuhvatio masiv Dinare (Dinara, Troglav i Kamešnica), izvorišni dio i gornji tok rijeke Cetine te krška polja uz Cetinu (Hrvatačko, Paško i Vrličko). HINA: [https://www.24sata.hr/news/dinara-postaje-12-park-prirode-u-hrvatskoj-davno-je-trebala-694689 Dinara postaje 12. Park prirode u Hrvatskoj: 'Davno je trebala' ] 24sata. 22. svibnja 2020. Pristupljeno 23. svibnja 2020."
+        },
+        {
+          "year": 2022,
+          "text": "Paulina Jaricot u Lyonu proglašena blaženicom Katoličke Crkve."
         }
       ]
     },
@@ -5509,12 +5611,12 @@
           "text": "1941."
         },
         {
-          "year": 1976,
-          "text": "1976."
-        },
-        {
           "year": 1942,
           "text": "1942."
+        },
+        {
+          "year": 1976,
+          "text": "1976."
         }
       ]
     },
@@ -9028,36 +9130,44 @@
     },
     "08-26": {
       "date": "08-26",
-      "source": "Index Kalendar",
-      "source_url": "https://www.index.hr/kalendar?datum=2608",
+      "source": "Hrvatska Wikipedija",
+      "source_url": "https://hr.wikipedia.org/",
       "events": [
         {
-          "year": 1995,
-          "text": "Vlak slobode iz Zagreba krenuo prema Splitu"
+          "year": 1071,
+          "text": "Odigrala se Bitka kod Mancikerta."
         },
         {
-          "year": 1789,
-          "text": "Usvojena Deklaracija o pravima čovjeka i građanina USVOJENA je Deklaracija o pravima &#x10D;ovjeka i gra&#x111;anina."
-        },
-        {
-          "year": 1542,
-          "text": "Orellana stiže do ušća Amazone FRANCISCO de Orellana sti&#x17E;e do u&#x161;&#x107;a Amazone, pre&#x17E;ivjev&#x161;i najopasniji put ikad."
+          "year": 1914,
+          "text": "Francuske i britanske postrojbe, nakon višednevnih borbi, osvojile njemačku koloniju Togo u zapadnoj Africi."
         },
         {
           "year": 1939,
-          "text": "Potpisivanje sporazuma Cvetković-Maček DRAGI&#x160;A Cvetkovi&#x107; i Vladko Ma&#x10D;ek potpisuju dokument kojim je rije&#x161;eno hrvatsko pitanje u Jugoslaviji."
+          "text": "U osvit Drugoga svjetskog rata potpisan je sporazumom Cvetković-Maček i time stvorena Banovina Hrvatska. Krešimir Erdelja, Igor Stojaković, Koraci kroz vrijeme 4, udžbenik povijesti u četvrtom razredu gimnazije, 5. izdanje, Školska knjiga, Zagreb 2020., str. 153, 154"
         },
         {
-          "year": 2016,
-          "text": "U kinima se počeo prikazivati horor Don't Breathe 26. KOLOVOZA 2016. godine u ameri&#x10D;ka kina stigao je horor-triler Don't Breathe, redatelja Fedea &#xC1;lvareza."
+          "year": 1941,
+          "text": "Strijeljani zarobljeni pripadnici Prvog splitskog partizanskog odreda u Ruduši kod Sinja."
         },
         {
-          "year": 1994,
-          "text": "U kina je stigao kontroverzni film Natural Born Killers 26. KOLOVOZA 1994. godine u ameri&#x10D;ka kina stigao je film Natural Born Killers (Ro&#x111;eni ubojice), kontroverzni triler u re&#x17E;iji Olivera Stonea."
+          "year": 1942,
+          "text": "Partizani oslobađaju 700 djece iz Koncentracijskog logora za djecu Jastrebarsko u NDH nakon čega se logor zatvara."
         },
         {
-          "year": 1346,
-          "text": "Bitka kod Crécyja BITKA kod Cr&#xE9;cyja 1346. bila je klju&#x10D;ni trenutak u Stogodi&#x161;njem ratu, gdje je mala engleska vojska neo&#x10D;ekivano porazila brojniju francusku silu, nagovijestiv&#x161;i pad vite&#x161;kog doba i uspon profesionalnih vojski."
+          "year": 1945,
+          "text": "Subotičke novine \"Slobodna Vojvodina\" počele izlaziti pod imenom \"Hrvatska riječ\"."
+        },
+        {
+          "year": 1990,
+          "text": "Velika rudarska tragedija u jami Dobrnja II rudnika Kreka. Poginulo 180 rudara."
+        },
+        {
+          "year": 1995,
+          "text": "Vlak slobode krenuo iz Zagreba za Split, preko Karlovca, Gospića i Knina, simbolički obnovio željezničku vezu između sjevera i juga Hrvatske."
+        },
+        {
+          "year": 2008,
+          "text": "Rusija priznala neovisnost pobunjenih gruzijskih pokrajina Južne Osetije i Abhazije."
         }
       ]
     },
@@ -13737,16 +13847,20 @@
       "source_url": "https://www.index.hr/kalendar?datum=1512",
       "events": [
         {
-          "year": 1840,
-          "text": "Sprovod Napoleona Bonapartea u Parizu"
+          "year": 1999,
+          "text": "U odronima u Venezueli poginuli deseci tisuća ljudi"
         },
         {
-          "year": 1999,
-          "text": "U odronima u Venezueli poginuli deseci tisuća ljudi DANA 15. prosinca 1999. godine Venezuelu je pogodila jedna od najsmrtonosnijih prirodnih katastrofa u njezinoj povijesti."
+          "year": 1840,
+          "text": "Sprovod Napoleona Bonapartea u Parizu NAPOLEON Bonaparte, jedan od najutjecajnijih ljudi europske povijesti, gotovo dvadeset godina nakon smrti vratio se u Francusku."
         },
         {
           "year": 1961,
           "text": "Adolf Eichmann osuđen na smrt ADOLF Eichmann (19. o&#x17E;ujka 1906. &#x2013; 31. svibnja 1962.) bio je visoki nacisti&#x10D;ki du&#x17E;nosnik i jedan od glavnih organizatora Holokausta."
+        },
+        {
+          "year": 1969,
+          "text": "John Lennon održao posljednji koncert u Velikoj Britaniji JOHN Lennon je 1969. u Londonu odr&#x17E;ao svoj posljednji koncert u Britaniji, okupiv&#x161;i glazbene velikane na legendarnom humanitarnom nastupu za UNICEF."
         },
         {
           "year": 1832,
@@ -14213,12 +14327,12 @@
           "text": "2007."
         },
         {
-          "year": 1923,
-          "text": "1923."
-        },
-        {
           "year": 1855,
           "text": "1855."
+        },
+        {
+          "year": 1923,
+          "text": "1923."
         }
       ]
     },
