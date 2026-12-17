@@ -1,6 +1,6 @@
 {
   "source": "DHMZ",
-  "updated_at": "2026-12-17T13:14:26.906285+00:00",
+  "updated_at": "2026-12-17T19:45:40.082976+00:00",
   "warnings": [
     {
       "day": "today",
@@ -305,21 +305,21 @@
   ],
   "rainfall_text": [],
   "adriatic_text": [
-    "Izvješće Službe Pomorskog meteorološkog centra Split DHMZ-a dana 17.12.2026. u 12 sati",
-    "U noći i ujutro mjestimice udari juga 35-45 čvorova. U noći na sjevernom Jadranu mogući neverini.",
+    "Izvješće Službe Pomorskog meteorološkog centra Split DHMZ-a dana 17.12.2026. u 19 sati",
+    "Mjestimice udari juga 35-45 čvorova. Na sjevernom Jadranu mogući su neverini.",
     "Jadranu se sa zapada približava plitka dolina.",
     "Vremenska prognoza za Jadran za prvih 12 sati",
-    "Jugo 6-16, u noći na sjevernom i srednjem Jadranu u jačanju na 10-20, mjestimice do 24 čvora. More u jačanju na 2-3. Vidljivost 10-20 km. Pretežno oblačno, uglavnom od noći mjestimice uz kišu, a na sjevernom Jadranu moguć je i pljusak s grmljavinom.",
-    "Umjereno do pojačano, mjestimice i jako jugo. More umjereno valovito i valovito. Pretežno oblačno, mjestimice uz kišu, a na sjevernom Jadranu moguć je i pljusak s grmljavinom."
+    "Jugo u jačanju na 10-20, mjestimice do 24 čvora. More u jačanju na 2-3, u drugom dijelu noći 3-4. Vidljivost 10-20 km. Pretežno oblačno, mjestimice moguća kiša, a na sjevernom Jadranu i pljusak s grmljavinom.",
+    "Umjereno do pojačano, mjestimice jako, podno Velebita i vrlo jako jugo. More umjereno valovito i valovito. Pretežno oblačno, mjestimice moguća kiša, a na sjevernom Jadranu i pljusak s grmljavinom."
   ],
   "sailors_text": [
-    "VREMENSKO IZVJEŠĆE, dan 17.12.2026 u 12:00 sati",
-    "U noći i ujutro mjestimice udari SE vjetra 35-45 čvorova. U noći na sjevernom Jadranu mogući neverini.",
+    "VREMENSKO IZVJEŠĆE, dan 17.12.2026 u 18:00 sati",
+    "Mjestimice udari SE vjetra 35-45 čvorova. Na sjevernom Jadranu mogući su neverini.",
     "Jadranu se sa zapada približava plitka dolina.",
-    "Vremenska prognoza za sljedeća 24 sata, vrijedi do: 18.12.2026 u 12 sati",
-    "Vjetar SE 6-16, u noći u jačanju na 10-20, mjestimice do 24 čvora. More u jačanju na 2-3, sutra 3-4. Vidljivost 10-20 km. Pretežno oblačno, uglavnom od noći mjestimice uz kišu, a moguć je i pljusak s grmljavinom.",
-    "Vjetar SE 6-16, u noći u jačanju na 10-20, mjestimice do 24 čvora. More u jačanju na 2-3, sutra 3-4. Vidljivost 10-20 km. Pretežno oblačno, uglavnom od noći mjestimice uz kišu.",
-    "Vjetar SE 6-16, sutra u jačanju na 10-20, mjestimice do 24 čvora. More u jačanju na 2-3, sutra 3-4. Vidljivost 10-20 km. Pretežno oblačno, uglavnom od noći mjestimice uz kišu."
+    "Vremenska prognoza za sljedeća 24 sata, vrijedi do: 18.12.2026 u 18 sati",
+    "Vjetar SE u jačanju na 10-20, mjestimice do 24, od jutra podno Velebita mjestimice i do 28 čvorova. More u jačanju na 2-3, od drugog dijela noći 3-4. Vidljivost 10-20 km. Pretežno oblačno, moguća je kiša ili pljusak s grmljavinom.",
+    "Vjetar SE u jačanju na 10-20, mjestimice do 24 čvora. More u jačanju na 2-3, od drugog dijela noći 3-4. Vidljivost 10-20 km. Pretežno oblačno, mjestimice moguća i kiša.",
+    "Vjetar SE 6-16, u drugom dijelu noći u jačanju na 10-20, mjestimice do 24 čvora. More u jačanju na 2-3, od drugog dijela noći 3-4. Vidljivost 10-20 km. Pretežno oblačno, mjestimice moguća i kiša."
   ],
   "croatia_forecast_text": []
 }
