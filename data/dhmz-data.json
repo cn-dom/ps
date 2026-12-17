@@ -1,6 +1,6 @@
 {
   "source": "DHMZ",
-  "updated_at": "2026-12-17T05:57:55.540387+00:00",
+  "updated_at": "2026-12-17T13:14:26.906285+00:00",
   "warnings": [
     {
       "day": "today",
@@ -60,6 +60,126 @@
       "urgency": "Future",
       "areas": [
         "North Dalmatia region"
+      ]
+    },
+    {
+      "day": "day_after_tomorrow",
+      "event": "Žuto upozorenje za vjetar",
+      "description": "Na obali i otocima jako do olujno jugo i južni vjetar.",
+      "severity": "Moderate",
+      "urgency": "Future",
+      "areas": [
+        "Primorsko-goranska"
+      ]
+    },
+    {
+      "day": "day_after_tomorrow",
+      "event": "Žuto upozorenje za vjetar",
+      "description": "Mjestimice jak južni i jugozapadni vjetar s olujnim udarima.",
+      "severity": "Moderate",
+      "urgency": "Future",
+      "areas": [
+        "Istarska"
+      ]
+    },
+    {
+      "day": "day_after_tomorrow",
+      "event": "Žuto upozorenje za vjetar",
+      "description": "Duž obale jako do olujno jugo i južni vjetar.",
+      "severity": "Moderate",
+      "urgency": "Future",
+      "areas": [
+        "Ličko-senjska"
+      ]
+    },
+    {
+      "day": "day_after_tomorrow",
+      "event": "Žuto upozorenje za vjetar",
+      "description": "Na obali i otocima jako do olujno jugo i južni vjetar.",
+      "severity": "Moderate",
+      "urgency": "Future",
+      "areas": [
+        "Zadarska"
+      ]
+    },
+    {
+      "day": "day_after_tomorrow",
+      "event": "Žuto upozorenje za vjetar",
+      "description": "Na obali i otocima jako do olujno jugo i južni vjetar.",
+      "severity": "Moderate",
+      "urgency": "Future",
+      "areas": [
+        "Šibensko-kninska"
+      ]
+    },
+    {
+      "day": "day_after_tomorrow",
+      "event": "Žuto upozorenje za vjetar",
+      "description": "Na obali i otocima jako do olujno jugo i južni vjetar.",
+      "severity": "Moderate",
+      "urgency": "Future",
+      "areas": [
+        "Splitsko-dalmatinska"
+      ]
+    },
+    {
+      "day": "day_after_tomorrow",
+      "event": "Yellow wind warning",
+      "description": "Strong jugo (SE wind) and S wind with gale force gusts along the coast and on the islands.",
+      "severity": "Moderate",
+      "urgency": "Future",
+      "areas": [
+        "Primorsko-goranska"
+      ]
+    },
+    {
+      "day": "day_after_tomorrow",
+      "event": "Yellow wind warning",
+      "description": "Locally strong  S and SW wind with gale force gusts.",
+      "severity": "Moderate",
+      "urgency": "Future",
+      "areas": [
+        "Istarska"
+      ]
+    },
+    {
+      "day": "day_after_tomorrow",
+      "event": "Yellow wind warning",
+      "description": "Strong jugo (SE wind) and S wind with gale force gusts along the coast.",
+      "severity": "Moderate",
+      "urgency": "Future",
+      "areas": [
+        "Ličko-senjska"
+      ]
+    },
+    {
+      "day": "day_after_tomorrow",
+      "event": "Yellow wind warning",
+      "description": "Strong jugo (SE wind) and S wind with gale force gusts along the coast and on the islands.",
+      "severity": "Moderate",
+      "urgency": "Future",
+      "areas": [
+        "Zadarska"
+      ]
+    },
+    {
+      "day": "day_after_tomorrow",
+      "event": "Yellow wind warning",
+      "description": "Strong jugo (SE wind) and S wind with gale force gusts along the coast and on the islands.",
+      "severity": "Moderate",
+      "urgency": "Future",
+      "areas": [
+        "Šibensko-kninska"
+      ]
+    },
+    {
+      "day": "day_after_tomorrow",
+      "event": "Yellow wind warning",
+      "description": "Strong jugo (SE wind) and S wind with gale force gusts along the coast and on the islands.",
+      "severity": "Moderate",
+      "urgency": "Future",
+      "areas": [
+        "Splitsko-dalmatinska"
       ]
     },
     {
@@ -185,21 +305,21 @@
   ],
   "rainfall_text": [],
   "adriatic_text": [
-    "Izvješće Službe Pomorskog meteorološkog centra Split DHMZ-a dana 17.12.2026. u 06 sati",
-    "Tijekom prijepodneva ponegdje magla. Noćas mjestimice udari juga 35-40 čvorova. Na sjevernom Jadranu u noći mogući neverini.",
-    "Anticiklonalno polje nad Jadranom slabi, a sa zapada se približava plitka dolina.",
+    "Izvješće Službe Pomorskog meteorološkog centra Split DHMZ-a dana 17.12.2026. u 12 sati",
+    "U noći i ujutro mjestimice udari juga 35-45 čvorova. U noći na sjevernom Jadranu mogući neverini.",
+    "Jadranu se sa zapada približava plitka dolina.",
     "Vremenska prognoza za Jadran za prvih 12 sati",
-    "Tiho ili jugo do 12, a poslijepodne 6-16 čvorova. More 1-2, od sredine dana 2-3. Vidljivost 10-20 km, prijepodne ponegdje manja od 1 km zbog magle. Promjenjivo do pretežno oblačno, samo ponegdje uz malo kiše. Još prijepodne na južnom i dijelu srednjeg Jadrana pretežno vedro, ponegdje uz umjerenu naoblaku.",
-    "Umjereno do pojačano, noćas i jako jugo. More malo do umjereno valovito, noćas i valovito. Promjenjivo do pretežno oblačno, uglavnom u noći ponegdje uz kišu."
+    "Jugo 6-16, u noći na sjevernom i srednjem Jadranu u jačanju na 10-20, mjestimice do 24 čvora. More u jačanju na 2-3. Vidljivost 10-20 km. Pretežno oblačno, uglavnom od noći mjestimice uz kišu, a na sjevernom Jadranu moguć je i pljusak s grmljavinom.",
+    "Umjereno do pojačano, mjestimice i jako jugo. More umjereno valovito i valovito. Pretežno oblačno, mjestimice uz kišu, a na sjevernom Jadranu moguć je i pljusak s grmljavinom."
   ],
   "sailors_text": [
-    "VREMENSKO IZVJEŠĆE, dan 17.12.2026 u 06:00 sati",
-    "Tijekom prijepodneva ponegdje magla. Noćas mjestimice udari SE vjetra 35-40 čvorova. Na sjevernom Jadranu u noći mogući neverini.",
-    "Anticiklonalno polje nad Jadranom slabi, a sa zapada se približava plitka dolina.",
-    "Vremenska prognoza za sljedeća 24 sata, vrijedi do: 18.12.2026 u 06 sati",
-    "Tiho ili SE do 12 čvorova, poslijepodne 6-16, a noćas 12-24 čvora. More 1-2, od sredine dana 2-3, noćas 3-4. Vidljivost 10-20 km, prijepodne ponegdje manja od 1 km zbog magle. Promjenjivo do pretežno oblačno, uglavnom navečer i u noći ponegdje uz kišu.",
-    "Tiho ili SE do 12 čvorova, poslijepodne 6-16, a noćas 12-24 čvora. More 1-2, od sredine dana 2-3, noćas 3-4. Vidljivost 10-20 km, prijepodne ponegdje manja od 1 km zbog magle. Promjenjivo do pretežno oblačno, uglavnom u noći ponegdje uz kišu. Još u početku na jugu područja pretežno vedro, ponegdje uz umjerenu naoblaku.",
-    "Tiho ili SE do 12 čvorova, poslijepodne 6-16, a noćas 12-24 čvora. More 1-2, od sredine dana 2-3, noćas 3-4. Vidljivost 10-20 km, prijepodne ponegdje manja od 1 km zbog magle. Pretežno vedro, ponegdje uz umjerenu naoblaku. Od sredine dana promjenjivo do pretežno oblačno, uglavnom u noći ponegdje uz kišu."
+    "VREMENSKO IZVJEŠĆE, dan 17.12.2026 u 12:00 sati",
+    "U noći i ujutro mjestimice udari SE vjetra 35-45 čvorova. U noći na sjevernom Jadranu mogući neverini.",
+    "Jadranu se sa zapada približava plitka dolina.",
+    "Vremenska prognoza za sljedeća 24 sata, vrijedi do: 18.12.2026 u 12 sati",
+    "Vjetar SE 6-16, u noći u jačanju na 10-20, mjestimice do 24 čvora. More u jačanju na 2-3, sutra 3-4. Vidljivost 10-20 km. Pretežno oblačno, uglavnom od noći mjestimice uz kišu, a moguć je i pljusak s grmljavinom.",
+    "Vjetar SE 6-16, u noći u jačanju na 10-20, mjestimice do 24 čvora. More u jačanju na 2-3, sutra 3-4. Vidljivost 10-20 km. Pretežno oblačno, uglavnom od noći mjestimice uz kišu.",
+    "Vjetar SE 6-16, sutra u jačanju na 10-20, mjestimice do 24 čvora. More u jačanju na 2-3, sutra 3-4. Vidljivost 10-20 km. Pretežno oblačno, uglavnom od noći mjestimice uz kišu."
   ],
   "croatia_forecast_text": []
 }
