@@ -1,6 +1,6 @@
 {
   "source": "DHMZ",
-  "updated_at": "2026-12-17T00:11:04.962043+00:00",
+  "updated_at": "2026-12-17T05:57:55.540387+00:00",
   "warnings": [
     {
       "day": "today",
@@ -185,21 +185,21 @@
   ],
   "rainfall_text": [],
   "adriatic_text": [
-    "Izvješće Službe Pomorskog meteorološkog centra Split DHMZ-a dana 16.12.2026. u 19 sati",
-    "Uglavnom u noći i ujutro na sjevernom i dijelu srednjeg Jadrana moguća je magla. Od prijepodneva na sjevernom Jadranu mogući su neverini.",
-    "Anticiklonalno polje nad Jadranom postupno slabi, a sa sjeverozapada se približava plitka dolina s frontalnim poremećajem.",
+    "Izvješće Službe Pomorskog meteorološkog centra Split DHMZ-a dana 17.12.2026. u 06 sati",
+    "Tijekom prijepodneva ponegdje magla. Noćas mjestimice udari juga 35-40 čvorova. Na sjevernom Jadranu u noći mogući neverini.",
+    "Anticiklonalno polje nad Jadranom slabi, a sa zapada se približava plitka dolina.",
     "Vremenska prognoza za Jadran za prvih 12 sati",
-    "Tiho ili vjetar promjenjivog smjera 4-10 čvorova. Prema jutru jugo, na otvorenom moru sjevernog Jadrana i jugozapadni vjetar 4-10, na sjevernom i srednjem Jadranu 6-16 čvorova. More 1-2. Vidljivost 10-20 km, na sjevernom Jadranu moguća oko 5 km zbog sumaglice, a na sjevernom i srednjem Jadranu i manja od 1 km zbog magle. Postupno naoblačenje.",
-    "Slabo do umjereno jugo, na otvorenom moru sjevernog Jadrana i jugozapadni vjetar. More u jačanju na malo do umjereno valovito. Tijekom jutra je na sjevernom i dijelu srednjeg Jadrana moguća magla. Promjenjivo do pretežno oblačno, od prijepodneva na sjevernom Jadranu moguća je kiša ili poneki pljusak s grmljavinom."
+    "Tiho ili jugo do 12, a poslijepodne 6-16 čvorova. More 1-2, od sredine dana 2-3. Vidljivost 10-20 km, prijepodne ponegdje manja od 1 km zbog magle. Promjenjivo do pretežno oblačno, samo ponegdje uz malo kiše. Još prijepodne na južnom i dijelu srednjeg Jadrana pretežno vedro, ponegdje uz umjerenu naoblaku.",
+    "Umjereno do pojačano, noćas i jako jugo. More malo do umjereno valovito, noćas i valovito. Promjenjivo do pretežno oblačno, uglavnom u noći ponegdje uz kišu."
   ],
   "sailors_text": [
-    "VREMENSKO IZVJEŠĆE, dan 16.12.2026 u 18:00 sati",
-    "Uglavnom u noći i ujutro na sjevernom i dijelu srednjeg Jadrana moguća je magla. Od prijepodneva na sjevernom Jadranu mogući su neverini.",
-    "Anticiklonalno polje nad Jadranom postupno slabi, a sa sjeverozapada se približava plitka dolina s frontalnim poremećajem.",
-    "Vremenska prognoza za sljedeća 24 sata, vrijedi do: 17.12.2026 u 18 sati",
-    "Tiho ili vjetar promjenjivog smjera 4-10 čvorova. Prema jutru vjetar SE, na otvorenom moru i SW postupno u jačanju na 6-16 čvorova. More 1-2, sutra prema sredini dana u jačanju na 2-3. Vidljivost 5-15 km, uglavnom u noći i ujutro moguća manja od 1 km zbog magle. Postupno naoblačenje, a sutra od prijepodneva je moguća kiša ili poneki pljusak s grmljavinom.",
-    "Tiho ili vjetar promjenjivog smjera 4-10 čvorova. Prema jutru vjetar SE postupno u jačanju na 6-16 čvorova. More 1-2, sutra prema sredini dana u jačanju na 2-3. Vidljivost 10-20 km, uglavnom u noći i ujutro na sjeveru područja moguća manja od 1 km zbog magle. Tijekom noći postupno naoblačenje.",
-    "Tiho ili vjetar promjenjivog smjera 4-10 čvorova. Od jutra vjetar SE 4-10, poslijepodne do 16 čvorova. More 1-2, poslijepodne 2-3. Vidljivost 10-20 km. Prema jutru postupno naoblačenje."
+    "VREMENSKO IZVJEŠĆE, dan 17.12.2026 u 06:00 sati",
+    "Tijekom prijepodneva ponegdje magla. Noćas mjestimice udari SE vjetra 35-40 čvorova. Na sjevernom Jadranu u noći mogući neverini.",
+    "Anticiklonalno polje nad Jadranom slabi, a sa zapada se približava plitka dolina.",
+    "Vremenska prognoza za sljedeća 24 sata, vrijedi do: 18.12.2026 u 06 sati",
+    "Tiho ili SE do 12 čvorova, poslijepodne 6-16, a noćas 12-24 čvora. More 1-2, od sredine dana 2-3, noćas 3-4. Vidljivost 10-20 km, prijepodne ponegdje manja od 1 km zbog magle. Promjenjivo do pretežno oblačno, uglavnom navečer i u noći ponegdje uz kišu.",
+    "Tiho ili SE do 12 čvorova, poslijepodne 6-16, a noćas 12-24 čvora. More 1-2, od sredine dana 2-3, noćas 3-4. Vidljivost 10-20 km, prijepodne ponegdje manja od 1 km zbog magle. Promjenjivo do pretežno oblačno, uglavnom u noći ponegdje uz kišu. Još u početku na jugu područja pretežno vedro, ponegdje uz umjerenu naoblaku.",
+    "Tiho ili SE do 12 čvorova, poslijepodne 6-16, a noćas 12-24 čvora. More 1-2, od sredine dana 2-3, noćas 3-4. Vidljivost 10-20 km, prijepodne ponegdje manja od 1 km zbog magle. Pretežno vedro, ponegdje uz umjerenu naoblaku. Od sredine dana promjenjivo do pretežno oblačno, uglavnom u noći ponegdje uz kišu."
   ],
   "croatia_forecast_text": []
 }
