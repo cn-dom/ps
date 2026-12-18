@@ -1,65 +1,145 @@
 {
   "source": "DHMZ",
-  "updated_at": "2026-12-17T19:45:40.082976+00:00",
+  "updated_at": "2026-12-18T00:39:24.588321+00:00",
   "warnings": [
     {
       "day": "today",
       "event": "Žuto upozorenje za vjetar",
-      "description": "Mjestimice jako jugo. Najjači udari vjetra 35-40 čvorova  (65-75 km/h)",
+      "description": "Na obali i otocima jako do olujno jugo i južni vjetar, u unutrašnjosti jak jugozapadnjak s olujnim udarima.",
       "severity": "Moderate",
       "urgency": "Future",
       "areas": [
-        "Kvarner i Kvarnerić"
+        "Primorsko-goranska"
+      ]
+    },
+    {
+      "day": "today",
+      "event": "Žuto upozorenje za kišu",
+      "description": "Lokalno obilna kiša. Moguće urbane i bujične poplave.",
+      "severity": "Moderate",
+      "urgency": "Future",
+      "areas": [
+        "Primorsko-goranska"
       ]
     },
     {
       "day": "today",
       "event": "Žuto upozorenje za vjetar",
-      "description": "Mjestimice jako jugo. Najjači udari vjetra 35-40 čvorova  (65-75 km/h)",
+      "description": "Na obali jako do olujno jugo.",
       "severity": "Moderate",
       "urgency": "Future",
       "areas": [
-        "Velebitski kanal"
+        "Ličko-senjska"
       ]
     },
     {
       "day": "today",
       "event": "Žuto upozorenje za vjetar",
-      "description": "Mjestimice jako jugo. Najjači udari vjetra 35-40 čvorova  (65-75 km/h)",
+      "description": "Na obali i otocima jako do olujno jugo.",
       "severity": "Moderate",
       "urgency": "Future",
       "areas": [
-        "Sjeverna Dalmacija"
+        "Zadarska"
+      ]
+    },
+    {
+      "day": "today",
+      "event": "Žuto upozorenje za vjetar",
+      "description": "Na obali i otocima jako do olujno jugo.",
+      "severity": "Moderate",
+      "urgency": "Future",
+      "areas": [
+        "Šibensko-kninska"
+      ]
+    },
+    {
+      "day": "today",
+      "event": "Žuto upozorenje za vjetar",
+      "description": "Na obali i otocima jako do olujno jugo.",
+      "severity": "Moderate",
+      "urgency": "Future",
+      "areas": [
+        "Splitsko-dalmatinska"
+      ]
+    },
+    {
+      "day": "today",
+      "event": "Žuto upozorenje za vjetar",
+      "description": "Na obali i otocima jako do olujno jugo.",
+      "severity": "Moderate",
+      "urgency": "Future",
+      "areas": [
+        "Dubrovačko-neretvanska"
       ]
     },
     {
       "day": "today",
       "event": "Yellow wind warning",
-      "description": "Locally strong SE wind. Maximum wind gusts 35-40 knots (65-75 km/h)",
+      "description": "Strong jugo ( SE wind) and S wind with gale force gusts along the coast and on the islands, in the mountains strong SW wind withe gale force gusts.",
       "severity": "Moderate",
       "urgency": "Future",
       "areas": [
-        "Kvarner i Kvarneric"
+        "Primorsko-goranska"
+      ]
+    },
+    {
+      "day": "today",
+      "event": "Yellow rain warning",
+      "description": "Heavy rain locally. Possible urban and flash floods.",
+      "severity": "Moderate",
+      "urgency": "Future",
+      "areas": [
+        "Primorsko-goranska"
       ]
     },
     {
       "day": "today",
       "event": "Yellow wind warning",
-      "description": "Locally strong SE wind. Maximum wind gusts 35-40 knots (65-75 km/h)",
+      "description": "Strong to gale force jugo (SE wind) at the coast.",
       "severity": "Moderate",
       "urgency": "Future",
       "areas": [
-        "Velebit channel"
+        "Ličko-senjska"
       ]
     },
     {
       "day": "today",
       "event": "Yellow wind warning",
-      "description": "Locally strong SE wind. Maximum wind gusts 35-40 knots (65-75 km/h)",
+      "description": "Strong jugo (SE wind) with gale force gusts along the coast and on the islands.",
       "severity": "Moderate",
       "urgency": "Future",
       "areas": [
-        "North Dalmatia region"
+        "Zadarska"
+      ]
+    },
+    {
+      "day": "today",
+      "event": "Yellow wind warning",
+      "description": "Strong jugo (SE wind) with gale force gusts along the coast and on the islands.",
+      "severity": "Moderate",
+      "urgency": "Future",
+      "areas": [
+        "Šibensko-kninska"
+      ]
+    },
+    {
+      "day": "today",
+      "event": "Yellow wind warning",
+      "description": "Strong jugo (SE wind) with gale force gusts along the coast and on the islands.",
+      "severity": "Moderate",
+      "urgency": "Future",
+      "areas": [
+        "Splitsko-dalmatinska"
+      ]
+    },
+    {
+      "day": "today",
+      "event": "Yellow wind warning",
+      "description": "Strong jugo (SE wind) with gale force gusts along the coast and on the islands.",
+      "severity": "Moderate",
+      "urgency": "Future",
+      "areas": [
+        "Dubrovačko-neretvanska"
       ]
     },
     {
@@ -75,7 +155,7 @@
     {
       "day": "day_after_tomorrow",
       "event": "Žuto upozorenje za vjetar",
-      "description": "Mjestimice jak južni i jugozapadni vjetar s olujnim udarima.",
+      "description": "Na obali i otocima jako do olujno jugo i južni vjetar.",
       "severity": "Moderate",
       "urgency": "Future",
       "areas": [
@@ -85,7 +165,7 @@
     {
       "day": "day_after_tomorrow",
       "event": "Žuto upozorenje za vjetar",
-      "description": "Duž obale jako do olujno jugo i južni vjetar.",
+      "description": "Na obali i otocima jako do olujno jugo.",
       "severity": "Moderate",
       "urgency": "Future",
       "areas": [
@@ -95,7 +175,7 @@
     {
       "day": "day_after_tomorrow",
       "event": "Žuto upozorenje za vjetar",
-      "description": "Na obali i otocima jako do olujno jugo i južni vjetar.",
+      "description": "Na obali i otocima jako do olujno jugo.",
       "severity": "Moderate",
       "urgency": "Future",
       "areas": [
@@ -105,7 +185,7 @@
     {
       "day": "day_after_tomorrow",
       "event": "Žuto upozorenje za vjetar",
-      "description": "Na obali i otocima jako do olujno jugo i južni vjetar.",
+      "description": "Na obali i otocima jako do olujno jugo.",
       "severity": "Moderate",
       "urgency": "Future",
       "areas": [
@@ -115,11 +195,21 @@
     {
       "day": "day_after_tomorrow",
       "event": "Žuto upozorenje za vjetar",
-      "description": "Na obali i otocima jako do olujno jugo i južni vjetar.",
+      "description": "Na obali i otocima jako do olujno jugo.",
       "severity": "Moderate",
       "urgency": "Future",
       "areas": [
         "Splitsko-dalmatinska"
+      ]
+    },
+    {
+      "day": "day_after_tomorrow",
+      "event": "Žuto upozorenje za vjetar",
+      "description": "Na obali i otocima jako do olujno jugo.",
+      "severity": "Moderate",
+      "urgency": "Future",
+      "areas": [
+        "Dubrovačko-neretvanska"
       ]
     },
     {
@@ -135,7 +225,7 @@
     {
       "day": "day_after_tomorrow",
       "event": "Yellow wind warning",
-      "description": "Locally strong  S and SW wind with gale force gusts.",
+      "description": "Strong jugo (SE wind) and S wind with gale force gusts along the coast and on the islands.",
       "severity": "Moderate",
       "urgency": "Future",
       "areas": [
@@ -145,7 +235,7 @@
     {
       "day": "day_after_tomorrow",
       "event": "Yellow wind warning",
-      "description": "Strong jugo (SE wind) and S wind with gale force gusts along the coast.",
+      "description": "Strong jugo (SE wind) with gale force gusts along the coast and on the islands.",
       "severity": "Moderate",
       "urgency": "Future",
       "areas": [
@@ -155,7 +245,7 @@
     {
       "day": "day_after_tomorrow",
       "event": "Yellow wind warning",
-      "description": "Strong jugo (SE wind) and S wind with gale force gusts along the coast and on the islands.",
+      "description": "Strong jugo (SE wind) with gale force gusts along the coast and on the islands.",
       "severity": "Moderate",
       "urgency": "Future",
       "areas": [
@@ -165,7 +255,7 @@
     {
       "day": "day_after_tomorrow",
       "event": "Yellow wind warning",
-      "description": "Strong jugo (SE wind) and S wind with gale force gusts along the coast and on the islands.",
+      "description": "Strong jugo (SE wind) with gale force gusts along the coast and on the islands.",
       "severity": "Moderate",
       "urgency": "Future",
       "areas": [
@@ -175,7 +265,7 @@
     {
       "day": "day_after_tomorrow",
       "event": "Yellow wind warning",
-      "description": "Strong jugo (SE wind) and S wind with gale force gusts along the coast and on the islands.",
+      "description": "Strong jugo (SE wind) with gale force gusts along the coast and on the islands.",
       "severity": "Moderate",
       "urgency": "Future",
       "areas": [
@@ -184,8 +274,18 @@
     },
     {
       "day": "day_after_tomorrow",
+      "event": "Yellow wind warning",
+      "description": "Strong jugo (SE wind) with gale force gusts along the coast and on the islands.",
+      "severity": "Moderate",
+      "urgency": "Future",
+      "areas": [
+        "Dubrovačko-neretvanska"
+      ]
+    },
+    {
+      "day": "day_after_tomorrow",
       "event": "Žuto upozorenje za vjetar",
-      "description": "Mjestimice jako jugo. Najjači udari vjetra 35-45 čvorova  (65-85 km/h)",
+      "description": "Mjestimice jako jugo i južni vjetar. Najjači udari vjetra 35-40 čvorova  (65-75 km/h)",
       "severity": "Moderate",
       "urgency": "Future",
       "areas": [
@@ -195,7 +295,7 @@
     {
       "day": "day_after_tomorrow",
       "event": "Žuto upozorenje za vjetar",
-      "description": "Mjestimice jako jugo. Najjači udari vjetra 35-45 čvorova  (65-85 km/h)",
+      "description": "Jako, mjestimice vrlo jako jugo i južni vjetar. Najjači udari vjetra 35-45 čvorova  (65-85 km/h)",
       "severity": "Moderate",
       "urgency": "Future",
       "areas": [
@@ -205,7 +305,7 @@
     {
       "day": "day_after_tomorrow",
       "event": "Žuto upozorenje za vjetar",
-      "description": "Mjestimice jako jugo. Najjači udari vjetra 35-45 čvorova  (65-85 km/h)",
+      "description": "Jako, mjestimice vrlo jako jugo i južni vjetar. Najjači udari vjetra 35-45 čvorova  (65-85 km/h)",
       "severity": "Moderate",
       "urgency": "Future",
       "areas": [
@@ -215,7 +315,7 @@
     {
       "day": "day_after_tomorrow",
       "event": "Žuto upozorenje za vjetar",
-      "description": "Mjestimice jako jugo. Najjači udari vjetra 35-45 čvorova  (65-85 km/h)",
+      "description": "Jako, mjestimice vrlo jako jugo i južni vjetar. Najjači udari vjetra 35-45 čvorova  (65-85 km/h)",
       "severity": "Moderate",
       "urgency": "Future",
       "areas": [
@@ -225,7 +325,7 @@
     {
       "day": "day_after_tomorrow",
       "event": "Žuto upozorenje za vjetar",
-      "description": "Mjestimice jako jugo. Najjači udari vjetra 35-45 čvorova  (65-85 km/h)",
+      "description": "Jako, mjestimice vrlo jako jugo i južni vjetar. Najjači udari vjetra 35-45 čvorova  (65-85 km/h)",
       "severity": "Moderate",
       "urgency": "Future",
       "areas": [
@@ -235,7 +335,7 @@
     {
       "day": "day_after_tomorrow",
       "event": "Žuto upozorenje za vjetar",
-      "description": "Mjestimice jako jugo. Najjači udari vjetra 35-45 čvorova  (65-85 km/h)",
+      "description": "Jako, mjestimice vrlo jako jugo i južni vjetar. Najjači udari vjetra 35-45 čvorova  (65-85 km/h)",
       "severity": "Moderate",
       "urgency": "Future",
       "areas": [
@@ -245,7 +345,7 @@
     {
       "day": "day_after_tomorrow",
       "event": "Yellow wind warning",
-      "description": "Locally strong SE wind. Maximum wind gusts 35-45 knot (65-85 km/h)",
+      "description": "Locally strong SE and S wind. Maximum wind gusts 35-40 knots (65-75 km/h)",
       "severity": "Moderate",
       "urgency": "Future",
       "areas": [
@@ -255,7 +355,7 @@
     {
       "day": "day_after_tomorrow",
       "event": "Yellow wind warning",
-      "description": "Locally strong SE wind. Maximum wind gusts 35-45 knot (65-85 km/h)",
+      "description": "Strong, locally near gale SE and S wind. Maximum wind gusts 35-45 knots (65-85 km/h)",
       "severity": "Moderate",
       "urgency": "Future",
       "areas": [
@@ -265,7 +365,7 @@
     {
       "day": "day_after_tomorrow",
       "event": "Yellow wind warning",
-      "description": "Locally strong SE wind. Maximum wind gusts 35-45 knot (65-85 km/h)",
+      "description": "Strong, locally near gale SE and S wind. Maximum wind gusts 35-45 knots (65-85 km/h)",
       "severity": "Moderate",
       "urgency": "Future",
       "areas": [
@@ -275,7 +375,7 @@
     {
       "day": "day_after_tomorrow",
       "event": "Yellow wind warning",
-      "description": "Locally strong SE wind. Maximum wind gusts 35-45 knot (65-85 km/h)",
+      "description": "Strong, locally near gale SE and S wind. Maximum wind gusts 35-45 knots (65-85 km/h)",
       "severity": "Moderate",
       "urgency": "Future",
       "areas": [
@@ -285,7 +385,7 @@
     {
       "day": "day_after_tomorrow",
       "event": "Yellow wind warning",
-      "description": "Locally strong SE wind. Maximum wind gusts 35-45 knot (65-85 km/h)",
+      "description": "Strong, locally near gale SE and S wind. Maximum wind gusts 35-45 knots (65-85 km/h)",
       "severity": "Moderate",
       "urgency": "Future",
       "areas": [
@@ -295,7 +395,7 @@
     {
       "day": "day_after_tomorrow",
       "event": "Yellow wind warning",
-      "description": "Locally strong SE wind. Maximum wind gusts 35-45 knot (65-85 km/h)",
+      "description": "Strong, locally near gale SE and S wind. Maximum wind gusts 35-45 knots (65-85 km/h)",
       "severity": "Moderate",
       "urgency": "Future",
       "areas": [
