@@ -1,7 +1,7 @@
 {
   "source": "Hrvatska povijesna referenca",
   "source_url": "https://www.index.hr/kalendar",
-  "updated_at": "2026-12-19T09:27:54.749Z",
+  "updated_at": "2026-12-20T09:35:47.515Z",
   "dates": {
     "01-01": {
       "date": "01-01",
@@ -2452,9 +2452,78 @@
     },
     "02-19": {
       "date": "02-19",
-      "source": "PatriaSoul",
-      "source_url": "https://patriasoul.github.io/Patriasoul-portal-v2/",
-      "events": []
+      "source": "Hrvatska Wikipedija",
+      "source_url": "https://hr.wikipedia.org/",
+      "events": [
+        {
+          "year": 1291,
+          "text": "Potpisan sporazum iz Tarascona."
+        },
+        {
+          "year": 1594,
+          "text": "Sigismund III., kralj Poljsko-litavske Unije, okrunjen je za kralja Švedske."
+        },
+        {
+          "year": 1674,
+          "text": "Treći englesko-nizozemski rat završio je potpisivanjem Westminsterskog sporazuma."
+        },
+        {
+          "year": 1826,
+          "text": "Rodio se Matija Mesić, povjesničar i prvi rektor zagrebačkog sveučilišta."
+        },
+        {
+          "year": 1910,
+          "text": "Manchester United odigrao prvu utakmicu na Old Traffordu."
+        },
+        {
+          "year": 1935,
+          "text": "Sibinjske žrtve; u sibinjskom kraju režim Kraljevine Jugoslavije ubio hrvatske seljake."
+        },
+        {
+          "year": 1939,
+          "text": "Talijanske vojne jedinice u Adis Abebi počinile masakr u znak odmazde zbog neuspjelog atentata na potkralja maršala Grazianija."
+        },
+        {
+          "year": 1942,
+          "text": "Zračni napadi na Darwin, glavni grad Sjevernog Teritorija, Australija uništili su 242 bombardera i lovaca japanske carske mornarice."
+        },
+        {
+          "year": 1942,
+          "text": "Potpisana je U.S. Executive Order 9066, odobrivši premještaj i zatvaranje 112.000 japanskih Amerikanaca."
+        },
+        {
+          "year": 1945,
+          "text": "Započela bitka za Iwo Jimu."
+        },
+        {
+          "year": 1982,
+          "text": "Probni let Boeinga 757."
+        },
+        {
+          "year": 1986,
+          "text": "U okviru sovjetskog svemirskog programa lansirana je svemirska postaja Mir, prva dugoročna istraživačka postaja u svemiru."
+        },
+        {
+          "year": 1990,
+          "text": "osnovan Istarski demokratski sabor."
+        },
+        {
+          "year": 1996,
+          "text": "Institut za suvremenu povijest postao dio Hrvatskog instituta za povijest."
+        },
+        {
+          "year": 1999,
+          "text": "Posljednji koncert Animatora u klubu Kulušić."
+        },
+        {
+          "year": 2002,
+          "text": "Objavljen album Don't Worry About Me Joeyja Ramonea."
+        },
+        {
+          "year": 2020,
+          "text": "Zoran Milanović prisegnuo za Predsjednika Republike Hrvatske."
+        }
+      ]
     },
     "02-20": {
       "date": "02-20",
@@ -4230,6 +4299,10 @@
         {
           "year": 1697,
           "text": "Izgorio švedski dvorac Tre Kronor DANA 17. svibnja 1697. godine veliki po&#x17E;ar uni&#x161;tio je dvorac Tre Kronor, kraljevsku rezidenciju u Stockholmu u &#x160;vedskoj, koja je stolje&#x107;ima bila sredi&#x161;te &#x161;vedske monarhije."
+        },
+        {
+          "year": 1954,
+          "text": "Kapitulacija Francuske u Vijetnamu OKO 20 SATI 19. prosinca 1946. godine u Hanoju je nestalo struje. Ubrzo su se gradom za&#x10D;ule eksplozije i pucnjava."
         },
         {
           "year": 1892,
@@ -7073,48 +7146,40 @@
     },
     "07-13": {
       "date": "07-13",
-      "source": "Index Kalendar",
-      "source_url": "https://www.index.hr/kalendar?datum=1307",
+      "source": "Hrvatska Wikipedija",
+      "source_url": "https://hr.wikipedia.org/",
       "events": [
         {
+          "year": 982,
+          "text": "Saraceni u savezu s Bizantom pobjeđuju cara Otona II. kod Crotonea"
+        },
+        {
+          "year": 1579,
+          "text": "osnovan je Karlovac"
+        },
+        {
+          "year": 1643,
+          "text": "Engleski građanski rat: rojalističke snage pobjeđuju parlamentarce Williama Wallera"
+        },
+        {
           "year": 1878,
-          "text": "Berlinski kongres"
+          "text": "Završio je Berlinski kongres, na kojem su europske velesile priznale samostalnost Crne Gore, Rumunjske i Srbije od Osmanskog Carstva."
         },
         {
           "year": 1930,
-          "text": "Prvo Svjetsko prvenstvo ODR&#x17D;ANO je prvo svjetsko prvenstvo u nogometu u Montevideu, a pobjedu je odnijela doma&#x107;a reprezentacija."
-        },
-        {
-          "year": 2010,
-          "text": "Premijerno prikazan Početak 13. SRPNJA 2010. godine u Hollywoodu je premijerno prikazan Po&#x10D;etak (Inception)."
-        },
-        {
-          "year": 1985,
-          "text": "Live Aid DANA 13. srpnja 1985. godine svijet je svjedo&#x10D;io jednom od najambicioznijih i najemotivnijih trenutaka u povijesti popularne kulture &#x2013; humanitarnom megaspektaklu Live Aid."
+          "text": "U Urugvaju počelo prvo svjetsko nogometno prvenstvo. Prvim prvakom postao je domaćin."
         },
         {
           "year": 1977,
-          "text": "New York ostao bez struje i potonuo u kaos U LJETNOJ ve&#x10D;eri 13. srpnja 1977. godine milijuni stanovnika New Yorka odjednom su ostali bez elektri&#x10D;ne energije."
+          "text": "Velegrad New York 25 je sati bio bez električne energije, pa su izbili neredi, pljačke i palež."
         },
         {
-          "year": 1940,
-          "text": "Od Shakespearea do Zvjezdanih staza: Uspon i karijera Sir Patricka Stewarta"
+          "year": 1985,
+          "text": "U Londonu i Philadelphiji održani su humanitarni Live Aid koncerti, na kojima su nastupile gotovo sve najveće glazbene zvijezde toga vremena."
         },
         {
-          "year": 1940,
-          "text": "Patrick Stewart"
-        },
-        {
-          "year": 1942,
-          "text": "Harrison Ford"
-        },
-        {
-          "year": 1954,
-          "text": "1954."
-        },
-        {
-          "year": 2026,
-          "text": "2026."
+          "year": 2024,
+          "text": "Na predizbornome skupu u Pennsylvaniji pokušan atentat na bivšega američkog predsjednika Donalda Trumpa. Trump je lakše ozlijeđen, a 20-godišnji napadač Thomas Matthew Crooks je ubijen. [https://www.index.hr/mobile/vijesti/clanak/iz-minute-u-minutu-pokusan-atentat-na-trumpa-dvoje-mrtvih-zna-se-tko-je-napadac/2582241.aspx?index_ref=naslovnica_vijesti_prva_m| Pokušan atentat na Trumpa, dvoje mrtvih. Zna se tko je napadač] [https://www.jutarnji.hr/vijesti/svijet/napadac-na-trumpa-je-thomas-matthew-crooks-20-kruzi-njegova-navodna-fotografija-15481901 Napadač na Trumpa je Thomas Matthew Crooks (20), kruži njegova navodna fotografija]"
         }
       ]
     },
@@ -7206,44 +7271,56 @@
     },
     "07-16": {
       "date": "07-16",
-      "source": "Hrvatska Wikipedija",
-      "source_url": "https://hr.wikipedia.org/",
+      "source": "Index Kalendar",
+      "source_url": "https://www.index.hr/kalendar?datum=1607",
       "events": [
         {
-          "year": 622,
-          "text": "Muhamed je krenuo na hidžru iz Meke u Medinu, koja označava početak islamskog kalendara"
-        },
-        {
-          "year": 1054,
-          "text": "Crkveni raskol („Velika šizma”), raspad kršćanske Crkve na Katoličku i Pravoslavne."
-        },
-        {
-          "year": 1661,
-          "text": "Stockholmska je banka izdala prve novčanice u Europi"
-        },
-        {
           "year": 1945,
-          "text": "U okviru Projekta Manhattan, SAD je uspješno detonirao prvu atomsku bombu u Novom Meksiku."
-        },
-        {
-          "year": 1951,
-          "text": "Jerome David Salinger objavio roman Lovac u žitu"
-        },
-        {
-          "year": 1965,
-          "text": "Otvoren je tunel Mont Blanc između Francuske i Italije."
-        },
-        {
-          "year": 1983,
-          "text": "Elvira Petrozzi u ruševnoj kući u Saluzzu utemeljila Zajednicu Cenacolo."
-        },
-        {
-          "year": 1991,
-          "text": "Verhovna Rada proglasila suverenitet nad teritorijem Ukrajinske SSR"
+          "text": "SAD provodi uspješan test nuklearne bombe"
         },
         {
           "year": 2018,
-          "text": "Doček Hrvatske nogometne reprezentacija koja je osvojila srebrno odličje u Rusiji na Svjetskom prvenstvu u nogometu 2018., a na ulicama Zagreba i Trgu bana Josipa Jelačića dočekalo ih je oko 550 000 ljudi."
+          "text": "Doček nogometaša HRVATSKI su se nogometa&#x161;i vratili iz Rusije sa svjetskim srebrom, a u Zagrebu im je prire&#x111;en nezaboravan do&#x10D;ek."
+        },
+        {
+          "year": 1993,
+          "text": "Premijera filma \"Moj prijatelj Willy\" DIRLJIVA pri&#x10D;a o dje&#x10D;aku i orki osvojila je milijune."
+        },
+        {
+          "year": 1999,
+          "text": "Na velika platna stigao film Oči širom zatvorene 16. SRPNJA 1999. u kinima diljem SAD-a po&#x10D;ela se prikazivati drama O&#x10D;i &#x161;irom zatvorene (Eyes Wide Shut), posljednje ostvarenje legendarnog Stanleyja Kubricka."
+        },
+        {
+          "year": 1993,
+          "text": "Premijerno prikazan film Hocus Pocus 16. SRPNJA 1993. premijerno je prikazan film Hocus Pocus, fantasti&#x10D;na obiteljska horor-komedija koja na prvu nije odu&#x161;evila kriti&#x10D;are ni publiku, ali je s godinama postala jedan od najomiljenijih filmova za No&#x107; vje&#x161;tica."
+        },
+        {
+          "year": 2004,
+          "text": "U kina je stigao Ja, robot 16. SRPNJA 2004. na velika platna stigao je Ja, robot (I, Robot), futuristi&#x10D;ki akcijski triler inspiriran pri&#x10D;ama Isaaca Asimova."
+        },
+        {
+          "year": 1948,
+          "text": "Prva otmica putničkog aviona DANA 16. srpnja 1948. svijet je svjedo&#x10D;io doga&#x111;aju koji &#x107;e zauvijek promijeniti povijest civilnog zrakoplovstva."
+        },
+        {
+          "year": 1967,
+          "text": "Jedan od najvećih komičara 21. stoljeća koji je obilježio brojne filmske hitove"
+        },
+        {
+          "year": 1967,
+          "text": "Will Ferrell"
+        },
+        {
+          "year": 1941,
+          "text": "Mi&#x161;o Kova&#x10D;"
+        },
+        {
+          "year": 1553,
+          "text": "1553."
+        },
+        {
+          "year": 1960,
+          "text": "1960."
         }
       ]
     },
@@ -12377,12 +12454,12 @@
           "text": "1935."
         },
         {
-          "year": 1977,
-          "text": "2009."
-        },
-        {
           "year": 1888,
           "text": "1972."
+        },
+        {
+          "year": 1919,
+          "text": "2013."
         },
         {
           "year": 1982,
@@ -13946,6 +14023,10 @@
           "text": "Island priznao Hrvatsku"
         },
         {
+          "year": 1946,
+          "text": "Počeo rat Francuske i Vijetnama (Prvi indokineski rat) OKO 20 SATI 19. prosinca 1946. godine u Hanoju je nestalo struje. Ubrzo su se gradom za&#x10D;ule eksplozije i pucnjava."
+        },
+        {
           "year": 1906,
           "text": "Vodio je SSSR. U zadnjim danima života i vlasti donio je katastrofalnu odluku"
         },
@@ -13977,12 +14058,12 @@
       "source_url": "https://www.index.hr/kalendar?datum=2012",
       "events": [
         {
-          "year": 1833,
-          "text": "UK preuzima Falklandske otoke"
+          "year": 1946,
+          "text": "U kina stigao Divan život, najbolji božićni film svih vremena"
         },
         {
-          "year": 1946,
-          "text": "U kina stigao Divan život, najbolji božićni film svih vremena PRIJE to&#x10D;no 78 godina, 20. prosinca 1946., svijet je prvi put pogledao film koji &#x107;e zauvijek ostati simbol Bo&#x17E;i&#x107;a - Divan &#x17E;ivot (It&#x2019;s a Wonderful Life) redatelja Franka Capre."
+          "year": 1833,
+          "text": "UK preuzima Falklandske otoke FALKANSKI otoci bili su sredi&#x161;te manje poznatog skandala 1833. godine."
         },
         {
           "year": 1987,
@@ -13997,16 +14078,12 @@
           "text": "U kina je stigao film Ratovi zvijezda: Uspon Skywalkera FILM Ratovi zvijezda: Uspon Skywalkera u kina je stigao 20. prosinca 2019. godine kao zavr&#x161;ni &#x10D;in tzv. trilogije sequela i slu&#x17E;beni kraj devetodijelne sage o Skywalkerima."
         },
         {
-          "year": 1968,
-          "text": "Pisao je o sirotinji i jadnicima s ruba društva. Jako je aktualan i danas"
+          "year": 1991,
+          "text": "Ante Marković dao ostavku na mjesto premijera Jugoslavije &#x10C;OVJEK koji je samo dvije godine ranije milijunima Jugoslavena obe&#x107;avao bolji &#x17E;ivot, stabilnu valutu i pribli&#x17E;avanje Europi odlazio je s &#x10D;ela dr&#x17E;ave koja se raspadala u krvavom ratu."
         },
         {
-          "year": 1968,
-          "text": "1968."
-        },
-        {
-          "year": 2009,
-          "text": "2009."
+          "year": 1522,
+          "text": "Sulejman osvaja Rodos NAKON gotovo &#x161;est mjeseci iscrpljuju&#x107;e opsade, 20. prosinca 1522. godine zapo&#x10D;ela je kona&#x10D;na predaja gr&#x10D;kog otoka Roda osmanskom sultanu Sulejmanu Veli&#x10D;anstvenom."
         }
       ]
     },
