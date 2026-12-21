@@ -1,7 +1,7 @@
 {
   "source": "Hrvatska povijesna referenca",
   "source_url": "https://www.index.hr/kalendar",
-  "updated_at": "2026-12-20T09:35:47.515Z",
+  "updated_at": "2026-12-21T10:55:30.863Z",
   "dates": {
     "01-01": {
       "date": "01-01",
@@ -2437,93 +2437,15 @@
     },
     "02-18": {
       "date": "02-18",
-      "source": "Hrvatska Wikipedija",
-      "source_url": "https://hr.wikipedia.org/",
-      "events": [
-        {
-          "year": 1358,
-          "text": "U Zadru sklopljen glasoviti Zadarski mir između Mletačke Republike i ugarsko-hrvatskog kralja Ludovika I. Anžuvinca kojim su se Mlečani odrekli Dalmacije."
-        },
-        {
-          "year": 2008,
-          "text": "Afganistan postao prva država koja je priznala nezavisnost Kosova."
-        }
-      ]
+      "source": "PatriaSoul",
+      "source_url": "https://patriasoul.github.io/Patriasoul-portal-v2/",
+      "events": []
     },
     "02-19": {
       "date": "02-19",
-      "source": "Hrvatska Wikipedija",
-      "source_url": "https://hr.wikipedia.org/",
-      "events": [
-        {
-          "year": 1291,
-          "text": "Potpisan sporazum iz Tarascona."
-        },
-        {
-          "year": 1594,
-          "text": "Sigismund III., kralj Poljsko-litavske Unije, okrunjen je za kralja Švedske."
-        },
-        {
-          "year": 1674,
-          "text": "Treći englesko-nizozemski rat završio je potpisivanjem Westminsterskog sporazuma."
-        },
-        {
-          "year": 1826,
-          "text": "Rodio se Matija Mesić, povjesničar i prvi rektor zagrebačkog sveučilišta."
-        },
-        {
-          "year": 1910,
-          "text": "Manchester United odigrao prvu utakmicu na Old Traffordu."
-        },
-        {
-          "year": 1935,
-          "text": "Sibinjske žrtve; u sibinjskom kraju režim Kraljevine Jugoslavije ubio hrvatske seljake."
-        },
-        {
-          "year": 1939,
-          "text": "Talijanske vojne jedinice u Adis Abebi počinile masakr u znak odmazde zbog neuspjelog atentata na potkralja maršala Grazianija."
-        },
-        {
-          "year": 1942,
-          "text": "Zračni napadi na Darwin, glavni grad Sjevernog Teritorija, Australija uništili su 242 bombardera i lovaca japanske carske mornarice."
-        },
-        {
-          "year": 1942,
-          "text": "Potpisana je U.S. Executive Order 9066, odobrivši premještaj i zatvaranje 112.000 japanskih Amerikanaca."
-        },
-        {
-          "year": 1945,
-          "text": "Započela bitka za Iwo Jimu."
-        },
-        {
-          "year": 1982,
-          "text": "Probni let Boeinga 757."
-        },
-        {
-          "year": 1986,
-          "text": "U okviru sovjetskog svemirskog programa lansirana je svemirska postaja Mir, prva dugoročna istraživačka postaja u svemiru."
-        },
-        {
-          "year": 1990,
-          "text": "osnovan Istarski demokratski sabor."
-        },
-        {
-          "year": 1996,
-          "text": "Institut za suvremenu povijest postao dio Hrvatskog instituta za povijest."
-        },
-        {
-          "year": 1999,
-          "text": "Posljednji koncert Animatora u klubu Kulušić."
-        },
-        {
-          "year": 2002,
-          "text": "Objavljen album Don't Worry About Me Joeyja Ramonea."
-        },
-        {
-          "year": 2020,
-          "text": "Zoran Milanović prisegnuo za Predsjednika Republike Hrvatske."
-        }
-      ]
+      "source": "PatriaSoul",
+      "source_url": "https://patriasoul.github.io/Patriasoul-portal-v2/",
+      "events": []
     },
     "02-20": {
       "date": "02-20",
@@ -4273,52 +4195,20 @@
     },
     "05-07": {
       "date": "05-07",
-      "source": "Index Kalendar",
-      "source_url": "https://www.index.hr/kalendar?datum=0705",
+      "source": "Hrvatska Wikipedija",
+      "source_url": "https://hr.wikipedia.org/",
       "events": [
         {
-          "year": 1948,
-          "text": "Komunisti uhitili istaknutog hrvatskog komunista Andriju Hebranga"
-        },
-        {
-          "year": 1915,
-          "text": "Potopljena Lusitania LUSITANIA, britanski putni&#x10D;ki brod u vlasni&#x161;tvu Cunard Linea, potopljen je 7. svibnja 1915. godine tijekom Prvog svjetskog rata."
-        },
-        {
-          "year": 2010,
-          "text": "U kina stigao \"Iron Man 2\" ZARADIO je vi&#x161;e od 620 milijuna dolara i bio nominiran za Oscara, ali gledatelji se ni godinama kasnije ne sla&#x17E;u je li rije&#x10D; o podcijenjenom hitu ili slabijem Marvelovom nastavku."
-        },
-        {
-          "year": 1999,
-          "text": "U kinima se počeo prikazivati film Mumija NA DANA&#x160;NJI dan, 7. svibnja 1999. godine, u kinima se po&#x10D;eo prikazivati remake slavnog horora iz 1930-ih."
-        },
-        {
-          "year": 1997,
-          "text": "U kina je stigao Peti element NA DANA&#x160;NJI dan, 7. svibnja 1997. godine, premijerno je prikazan Peti element."
-        },
-        {
-          "year": 1697,
-          "text": "Izgorio švedski dvorac Tre Kronor DANA 17. svibnja 1697. godine veliki po&#x17E;ar uni&#x161;tio je dvorac Tre Kronor, kraljevsku rezidenciju u Stockholmu u &#x160;vedskoj, koja je stolje&#x107;ima bila sredi&#x161;te &#x161;vedske monarhije."
-        },
-        {
           "year": 1954,
-          "text": "Kapitulacija Francuske u Vijetnamu OKO 20 SATI 19. prosinca 1946. godine u Hanoju je nestalo struje. Ubrzo su se gradom za&#x10D;ule eksplozije i pucnjava."
+          "text": "Bitka kod Dien Bien Phua u Indokineskom ratu završila je francuskim porazom."
         },
         {
-          "year": 1892,
-          "text": "Je li Tito bio heroj ili zločinac?"
+          "year": 1991,
+          "text": "U Pologu zaustavljeni JNA tenkovi"
         },
         {
-          "year": 1892,
-          "text": "1980."
-        },
-        {
-          "year": 1919,
-          "text": "1952."
-        },
-        {
-          "year": 1840,
-          "text": "1893."
+          "year": 2008,
+          "text": "Dmitrij Medvedev položio predsjedničku zakletvu Rusije."
         }
       ]
     },
@@ -6057,12 +5947,12 @@
           "text": "Htio od Mađarske napraviti novu Jugoslaviju pa su Rusi na njega poslali tenkove"
         },
         {
-          "year": 1313,
-          "text": "1375."
-        },
-        {
           "year": 1971,
           "text": "1996."
+        },
+        {
+          "year": 1313,
+          "text": "1375."
         },
         {
           "year": 1958,
@@ -7146,40 +7036,48 @@
     },
     "07-13": {
       "date": "07-13",
-      "source": "Hrvatska Wikipedija",
-      "source_url": "https://hr.wikipedia.org/",
+      "source": "Index Kalendar",
+      "source_url": "https://www.index.hr/kalendar?datum=1307",
       "events": [
         {
-          "year": 982,
-          "text": "Saraceni u savezu s Bizantom pobjeđuju cara Otona II. kod Crotonea"
-        },
-        {
-          "year": 1579,
-          "text": "osnovan je Karlovac"
-        },
-        {
-          "year": 1643,
-          "text": "Engleski građanski rat: rojalističke snage pobjeđuju parlamentarce Williama Wallera"
-        },
-        {
           "year": 1878,
-          "text": "Završio je Berlinski kongres, na kojem su europske velesile priznale samostalnost Crne Gore, Rumunjske i Srbije od Osmanskog Carstva."
+          "text": "Berlinski kongres"
         },
         {
           "year": 1930,
-          "text": "U Urugvaju počelo prvo svjetsko nogometno prvenstvo. Prvim prvakom postao je domaćin."
+          "text": "Prvo Svjetsko prvenstvo ODR&#x17D;ANO je prvo svjetsko prvenstvo u nogometu u Montevideu, a pobjedu je odnijela doma&#x107;a reprezentacija."
         },
         {
-          "year": 1977,
-          "text": "Velegrad New York 25 je sati bio bez električne energije, pa su izbili neredi, pljačke i palež."
+          "year": 2010,
+          "text": "Premijerno prikazan Početak 13. SRPNJA 2010. godine u Hollywoodu je premijerno prikazan Po&#x10D;etak (Inception)."
         },
         {
           "year": 1985,
-          "text": "U Londonu i Philadelphiji održani su humanitarni Live Aid koncerti, na kojima su nastupile gotovo sve najveće glazbene zvijezde toga vremena."
+          "text": "Live Aid DANA 13. srpnja 1985. godine svijet je svjedo&#x10D;io jednom od najambicioznijih i najemotivnijih trenutaka u povijesti popularne kulture &#x2013; humanitarnom megaspektaklu Live Aid."
         },
         {
-          "year": 2024,
-          "text": "Na predizbornome skupu u Pennsylvaniji pokušan atentat na bivšega američkog predsjednika Donalda Trumpa. Trump je lakše ozlijeđen, a 20-godišnji napadač Thomas Matthew Crooks je ubijen. [https://www.index.hr/mobile/vijesti/clanak/iz-minute-u-minutu-pokusan-atentat-na-trumpa-dvoje-mrtvih-zna-se-tko-je-napadac/2582241.aspx?index_ref=naslovnica_vijesti_prva_m| Pokušan atentat na Trumpa, dvoje mrtvih. Zna se tko je napadač] [https://www.jutarnji.hr/vijesti/svijet/napadac-na-trumpa-je-thomas-matthew-crooks-20-kruzi-njegova-navodna-fotografija-15481901 Napadač na Trumpa je Thomas Matthew Crooks (20), kruži njegova navodna fotografija]"
+          "year": 1977,
+          "text": "New York ostao bez struje i potonuo u kaos U LJETNOJ ve&#x10D;eri 13. srpnja 1977. godine milijuni stanovnika New Yorka odjednom su ostali bez elektri&#x10D;ne energije."
+        },
+        {
+          "year": 1940,
+          "text": "Od Shakespearea do Zvjezdanih staza: Uspon i karijera Sir Patricka Stewarta"
+        },
+        {
+          "year": 1940,
+          "text": "Patrick Stewart"
+        },
+        {
+          "year": 1942,
+          "text": "Harrison Ford"
+        },
+        {
+          "year": 1954,
+          "text": "1954."
+        },
+        {
+          "year": 2026,
+          "text": "2026."
         }
       ]
     },
@@ -14097,8 +13995,16 @@
           "text": "Osnovan MSU"
         },
         {
+          "year": 1140,
+          "text": "Opsada Weinsberga i legenda o vjernim ženama KAD JE NJEMA&#x10C;KI kralj Konrad III. u prosincu 1140. godine prisilio branitelje utvrde Weinsberg na predaju, odlu&#x10D;io je pokazati milost prema &#x17E;enama."
+        },
+        {
           "year": 1937,
           "text": "Premijerno prikazana Snjeguljica DANA 21. prosinca 1937. u losan&#x111;eleskom kinu Carthay Circle Theatre premijerno je prikazan film Snjeguljica i sedam patuljaka, prvi dugometra&#x17E;ni crtani film u povijesti kinematografije."
+        },
+        {
+          "year": 1937,
+          "text": "Svjetska premijera Disneyjeva animiranog filma \"Snjeguljica i sedam patuljaka\" PRVI dugometra&#x17E;ni animirani film Snjeguljica i sedam patuljaka 1937. je revolucionirao kinematografiju i donio Disneyju osam statueta Oscara."
         },
         {
           "year": 1375,
