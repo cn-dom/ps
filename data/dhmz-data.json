@@ -1,6 +1,6 @@
 {
   "source": "DHMZ",
-  "updated_at": "2026-12-21T00:25:17.896675+00:00",
+  "updated_at": "2026-12-21T10:42:47.026238+00:00",
   "warnings": [
     {
       "day": "today",
@@ -55,7 +55,7 @@
     {
       "day": "today",
       "event": "Žuto upozorenje za grmljavinsku oluju",
-      "description": "Lokalno obilniji pljuskovi, moguće s grmljavinom.",
+      "description": "Lokalno mogući obilniji pljuskovi s grmljavinom.",
       "severity": "Moderate",
       "urgency": "Future",
       "areas": [
@@ -85,7 +85,7 @@
     {
       "day": "today",
       "event": "Žuto upozorenje za grmljavinsku oluju",
-      "description": "Lokalno obilniji pljuskovi, moguće s grmljavinom.",
+      "description": "Lokalno mogući obilniji pljuskovi s grmljavinom.",
       "severity": "Moderate",
       "urgency": "Future",
       "areas": [
@@ -145,7 +145,7 @@
     {
       "day": "today",
       "event": "Žuto upozorenje za kišu",
-      "description": "Lokalno obilna kiša.",
+      "description": "Lokalno obilna kiša. Moguće bujične i urbane poplave.",
       "severity": "Moderate",
       "urgency": "Future",
       "areas": [
@@ -154,8 +154,18 @@
     },
     {
       "day": "today",
+      "event": "Narančasto upozorenje za kišu",
+      "description": "Obilna kiša. Moguće bujične i urbane poplave.",
+      "severity": "Severe",
+      "urgency": "Future",
+      "areas": [
+        "Dubrovačko-neretvanska"
+      ]
+    },
+    {
+      "day": "today",
       "event": "Žuto upozorenje za grmljavinsku oluju",
-      "description": "Lokalno mogući izraženiji pljuskovi praćeni grmljavinom.",
+      "description": "Mjestimice mogući izraženiji pljuskovi praćeni grmljavinom.",
       "severity": "Moderate",
       "urgency": "Future",
       "areas": [
@@ -305,8 +315,18 @@
     {
       "day": "today",
       "event": "Yellow rain warning",
-      "description": "Heavy rain locally.",
+      "description": "Heavy rain locally. Flash and urban floods possible.",
       "severity": "Moderate",
+      "urgency": "Future",
+      "areas": [
+        "Dubrovačko-neretvanska"
+      ]
+    },
+    {
+      "day": "today",
+      "event": "Orange rain warning",
+      "description": "Heavy rain. Flash and urban floods possible.",
+      "severity": "Severe",
       "urgency": "Future",
       "areas": [
         "Dubrovačko-neretvanska"
@@ -485,21 +505,21 @@
   ],
   "rainfall_text": [],
   "adriatic_text": [
-    "Izvješće Službe Pomorskog meteorološkog centra Split DHMZ-a dana 20.12.2026. u 19 sati",
-    "Mjestimice udari juga i južnog vjetra 35-55 čvorova. Ponegdje more 5, na južnom i dijelu srednjeg Jadrana moguće i 6. Moguće su nevere.",
-    "Preko Jadrana će se premještati dolina s frontalnim poremećajem.",
+    "Izvješće Službe Pomorskog meteorološkog centra Split DHMZ-a dana 21.12.2026. u 06 sati",
+    "Na južnom, te u početku i na srednjem Jadranu, mjestimice udari juga i južnog vjetra 35-55 čvorova. More na srednjem te južnom Jadranu 5, a na južnom ponegdje i 6. Moguće su nevere.",
+    "Preko Jadrana se premješta dolina s frontalnim poremećajem.",
     "Vremenska prognoza za Jadran za prvih 12 sati",
-    "Jugo i južni vjetar 16-36 čvorova, na srednjem Jadranu u postupnom slabljenju na 12-24, a na sjevernom na 10-20 čvorova te prema otvorenom moru u okretanju na jugozapadni vjetar. More 4-5, na južnom i dijelu srednjeg Jadrana moguće i 6, sutra na sjevernom Jadranu u smirivanju na 3-4. Vidljivost 5-15 km. Promjenjivo oblačno, mjestimice kiša, pljuskovi i grmljavina.",
-    "Slabo do umjereno, na srednjem Jadranu umjereno do jako, a na južnom vrlo jako do olujno jugo i južni, na sjevernom Jadranu i jugozapadni vjetar. Poslijepodne na sjevernom i dijelu srednjeg Jadrana slaba do umjerena bura. More umjereno valovito i valovito, na južnom i dijelu srednjeg Jadrana mjestimice jače valovito, moguće i uzburkano. Promjenjivo oblačno, mjestimice kiša, pljuskovi i grmljavina."
+    "Jugo i južni vjetar na sjevernom Jadranu 10-20 čvorova, južnije mjestimice do 28, a na južnom Jadranu i do 38 čvorova. Poslijepodne će jugo i južni vjetar na sjevernom te dijelu srednjeg Jadrana sasvim oslabjeti. More na sjevernom Jadranu 2-3, južnije 4-5, a na krajnjem jugu ponegdje i 6. Vidljivost 5-15 km, a na krajnjem sjeveru Jadrana ponegdje oko 4 km zbog sumaglice. Promjenljivo oblačno, mjestimice kiša, pljuskovi i grmljavina.",
+    "Na sjevernom te srednjeg Jadranu slaba do umjerena bura i sjeverozapadni vjetar, a južnije pojačano do jako jugo i jugozapadnjak. More na sjevernom te srednjem Jadranu malo do umjereno valovito, a južnije valovito i jače valovito. Promjenljivo oblačno, mjestimice moguća kiša, te pljuskovi i grmljavina."
   ],
   "sailors_text": [
-    "VREMENSKO IZVJEŠĆE, dan 20.12.2026 u 18:00 sati",
-    "Mjestimice udari S i SE vjetra 35-55 čvorova. Ponegdje more 5, na južnom i dijelu srednjeg Jadrana moguće i 6. Moguće su nevere.",
-    "Preko Jadrana će se premještati dolina s frontalnim poremećajem.",
-    "Vremenska prognoza za sljedeća 24 sata, vrijedi do: 21.12.2026 u 18 sati",
-    "Vjetar SE i S 16-36, u slabljenju na SE i SW 10-20, od jutra 4-14 čvorova. Poslijepodne vjetar NE 6-16 čvorova. More 4-5, sutra u smirivanju na 3-4. Vidljivost 5-15 km. Promjenjivo oblačno, mjestimice kiša, pljuskovi i grmljavina.",
-    "Vjetar S i SE 16-34, tijekom noći u slabljenju na 12-24, poslijepodne na 8-18 čvorova. Poslijepodne na sjeveru područja vjetar NE 6-16 čvorova. More 4-5, na jugu područja moguće 6, poslijepodne u smirivanju na 3-4. Vidljivost 5-15 km. Promjenjivo oblačno, mjestimice kiša, pljuskovi i grmljavina.",
-    "Vjetar S i SE 16-34, na jugu područja do 38 čvorova. More 4-5, ponegdje moguće 6. Vidljivost 5-15 km. Promjenljivo oblačno, mjestimice kiša, pljuskovi i grmljavina."
+    "VREMENSKO IZVJEŠĆE, dan 21.12.2026 u 06:00 sati",
+    "Na južnom, te u početku i na srednjem Jadranu, mjestimice udari S i SE vjetra 35-55 čvorova. More na srednjem te južnom Jadranu 5, a na južnom ponegdje i 6. Moguće su nevere.",
+    "Preko Jadrana se premješta dolina s frontalnim poremećajem.",
+    "Vremenska prognoza za sljedeća 24 sata, vrijedi do: 22.12.2026 u 06 sati",
+    "Vjetar S i SE 10-20 čvorova, u slabljenju na 6-16 čvorova, dok će poslijepodne sasvim oslabjeti a južno od Istre i okrenuti na NE 6-16 čvorova. More 2-3. Vidljivost 5-15 km, a na krajnjem sjeveru područja ponegdje oko 4 km zbog sumaglice. Promjenljivo oblačno, mjestimice kiša, pljuskovi i grmljavina.",
+    "Vjetar S i SE još u početku 12-24, na jugu područja mjestimice do 28 čvorova. Poslijepodne će S i SE vjetar oslabjeti na 6-16, na jugu područja do 20 čvorova, dok će u noći na sjeveru područja te na otvorenom moru okretati na NE i NW 6-16 čvorova. More 3-4, na jugu područja moguće 5. Vidljivost 5-15 km. Promjenljivo oblačno, mjestimice kiša, pljuskovi i grmljavina.",
+    "Vjetar S i SE 16-34, na jugu područja mjestimice do 38 čvorova. U noći, prvo na sjeveru područja a zatim i južnije, S i SE vjetar u slabljenju na 10-20, mjestimice do 24 čvora. More 4-5, ponegdje moguće 6. Vidljivost 5-15 km. Promjenljivo oblačno, mjestimice kiša, pljuskovi i grmljavina."
   ],
   "croatia_forecast_text": []
 }
