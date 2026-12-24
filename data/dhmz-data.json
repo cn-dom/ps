@@ -1,7 +1,267 @@
 {
   "source": "DHMZ",
-  "updated_at": "2026-12-24T01:30:12.687106+00:00",
+  "updated_at": "2026-12-24T10:29:45.991147+00:00",
   "warnings": [
+    {
+      "day": "today",
+      "event": "Žuto upozorenje za maglu",
+      "description": "Vidljivost mjestimice značajno smanjena zbog guste magle.",
+      "severity": "Moderate",
+      "urgency": "Future",
+      "areas": [
+        "Grad Zagreb"
+      ]
+    },
+    {
+      "day": "today",
+      "event": "Žuto upozorenje za maglu",
+      "description": "Vidljivost mjestimice značajno smanjena zbog guste magle.",
+      "severity": "Moderate",
+      "urgency": "Future",
+      "areas": [
+        "Zagrebačka"
+      ]
+    },
+    {
+      "day": "today",
+      "event": "Žuto upozorenje za maglu",
+      "description": "Vidljivost mjestimice značajno smanjena zbog guste magle.",
+      "severity": "Moderate",
+      "urgency": "Future",
+      "areas": [
+        "Krapinsko-zagorska"
+      ]
+    },
+    {
+      "day": "today",
+      "event": "Žuto upozorenje za maglu",
+      "description": "Vidljivost mjestimice značajno smanjena zbog guste magle.",
+      "severity": "Moderate",
+      "urgency": "Future",
+      "areas": [
+        "Varaždinska"
+      ]
+    },
+    {
+      "day": "today",
+      "event": "Žuto upozorenje za maglu",
+      "description": "Vidljivost mjestimice značajno smanjena zbog guste magle.",
+      "severity": "Moderate",
+      "urgency": "Future",
+      "areas": [
+        "Koprivničko-križevačka"
+      ]
+    },
+    {
+      "day": "today",
+      "event": "Žuto upozorenje za maglu",
+      "description": "Vidljivost mjestimice značajno smanjena zbog guste magle.",
+      "severity": "Moderate",
+      "urgency": "Future",
+      "areas": [
+        "Međimurska"
+      ]
+    },
+    {
+      "day": "today",
+      "event": "Žuto upozorenje za maglu",
+      "description": "Vidljivost mjestimice značajno smanjena zbog guste magle.",
+      "severity": "Moderate",
+      "urgency": "Future",
+      "areas": [
+        "Bjelovarsko-bilogorska"
+      ]
+    },
+    {
+      "day": "today",
+      "event": "Žuto upozorenje za maglu",
+      "description": "Vidljivost mjestimice značajno smanjena zbog guste magle.",
+      "severity": "Moderate",
+      "urgency": "Future",
+      "areas": [
+        "Brodsko-posavska"
+      ]
+    },
+    {
+      "day": "today",
+      "event": "Žuto upozorenje za maglu",
+      "description": "Vidljivost mjestimice značajno smanjena zbog guste magle.",
+      "severity": "Moderate",
+      "urgency": "Future",
+      "areas": [
+        "Vukovarsko-srijemska"
+      ]
+    },
+    {
+      "day": "today",
+      "event": "Žuto upozorenje za maglu",
+      "description": "Vidljivost mjestimice značajno smanjena zbog guste magle.",
+      "severity": "Moderate",
+      "urgency": "Future",
+      "areas": [
+        "Sisačko-moslavačka"
+      ]
+    },
+    {
+      "day": "today",
+      "event": "Žuto upozorenje za maglu",
+      "description": "Vidljivost mjestimice značajno smanjena zbog guste magle.",
+      "severity": "Moderate",
+      "urgency": "Future",
+      "areas": [
+        "Karlovačka"
+      ]
+    },
+    {
+      "day": "today",
+      "event": "Žuto upozorenje za maglu",
+      "description": "Vidljivost mjestimice značajno smanjena u unutrašnjosti zbog guste magle.",
+      "severity": "Moderate",
+      "urgency": "Future",
+      "areas": [
+        "Primorsko-goranska"
+      ]
+    },
+    {
+      "day": "today",
+      "event": "Žuto upozorenje za maglu",
+      "description": "Vidljivost mjestimice značajno smanjena u unutrašnjosti zbog guste magle.",
+      "severity": "Moderate",
+      "urgency": "Future",
+      "areas": [
+        "Ličko-senjska"
+      ]
+    },
+    {
+      "day": "today",
+      "event": "Yellow fog warning",
+      "description": "Significantly reduced visibility in places caused by dense fog.",
+      "severity": "Moderate",
+      "urgency": "Future",
+      "areas": [
+        "Grad Zagreb"
+      ]
+    },
+    {
+      "day": "today",
+      "event": "Yellow fog warning",
+      "description": "Significantly reduced visibility in places caused by dense fog.",
+      "severity": "Moderate",
+      "urgency": "Future",
+      "areas": [
+        "Zagrebačka"
+      ]
+    },
+    {
+      "day": "today",
+      "event": "Yellow fog warning",
+      "description": "Significantly reduced visibility in places caused by dense fog.",
+      "severity": "Moderate",
+      "urgency": "Future",
+      "areas": [
+        "Krapinsko-zagorska"
+      ]
+    },
+    {
+      "day": "today",
+      "event": "Yellow fog warning",
+      "description": "Significantly reduced visibility in places caused by dense fog.",
+      "severity": "Moderate",
+      "urgency": "Future",
+      "areas": [
+        "Varaždinska"
+      ]
+    },
+    {
+      "day": "today",
+      "event": "Yellow fog warning",
+      "description": "Significantly reduced visibility in places caused by dense fog.",
+      "severity": "Moderate",
+      "urgency": "Future",
+      "areas": [
+        "Koprivničko-križevačka"
+      ]
+    },
+    {
+      "day": "today",
+      "event": "Yellow fog warning",
+      "description": "Significantly reduced visibility in places caused by dense fog.",
+      "severity": "Moderate",
+      "urgency": "Future",
+      "areas": [
+        "Međimurska"
+      ]
+    },
+    {
+      "day": "today",
+      "event": "Yellow fog warning",
+      "description": "Significantly reduced visibility in places caused by dense fog.",
+      "severity": "Moderate",
+      "urgency": "Future",
+      "areas": [
+        "Bjelovarsko-bilogorska"
+      ]
+    },
+    {
+      "day": "today",
+      "event": "Yellow fog warning",
+      "description": "Significantly reduced visibility in places caused by dense fog.",
+      "severity": "Moderate",
+      "urgency": "Future",
+      "areas": [
+        "Brodsko-posavska"
+      ]
+    },
+    {
+      "day": "today",
+      "event": "Yellow fog warning",
+      "description": "Significantly reduced visibility in places caused by dense fog.",
+      "severity": "Moderate",
+      "urgency": "Future",
+      "areas": [
+        "Vukovarsko-srijemska"
+      ]
+    },
+    {
+      "day": "today",
+      "event": "Yellow fog warning",
+      "description": "Significantly reduced visibility in places caused by dense fog.",
+      "severity": "Moderate",
+      "urgency": "Future",
+      "areas": [
+        "Sisačko-moslavačka"
+      ]
+    },
+    {
+      "day": "today",
+      "event": "Yellow fog warning",
+      "description": "Significantly reduced visibility in places caused by dense fog.",
+      "severity": "Moderate",
+      "urgency": "Future",
+      "areas": [
+        "Karlovačka"
+      ]
+    },
+    {
+      "day": "today",
+      "event": "Yellow fog warning",
+      "description": "Significantly reduced visibility in places caused by dense fog in hinterlands.",
+      "severity": "Moderate",
+      "urgency": "Future",
+      "areas": [
+        "Primorsko-goranska"
+      ]
+    },
+    {
+      "day": "today",
+      "event": "Yellow fog warning",
+      "description": "Significantly reduced visibility in places caused by dense fog in hinterlands.",
+      "severity": "Moderate",
+      "urgency": "Future",
+      "areas": [
+        "Ličko-senjska"
+      ]
+    },
     {
       "day": "today",
       "event": "Žuto upozorenje za vjetar",
@@ -25,7 +285,7 @@
     {
       "day": "today",
       "event": "Žuto upozorenje za vjetar",
-      "description": "Mjestimice pojačana bura, navečer jak sjeverozapadni vjetar. Najjači udari vjetra 35-40 čvorova  (65-75 km/h)",
+      "description": "Pojačana do jaka bura, poslijepodne i sjeverozapadni vjetar. Najjači udari vjetra 35-45 čvorova  (65-85 km/h)",
       "severity": "Moderate",
       "urgency": "Future",
       "areas": [
@@ -35,7 +295,7 @@
     {
       "day": "today",
       "event": "Žuto upozorenje za vjetar",
-      "description": "Mjestimice pojačana bura, navečer jak sjeverozapadni vjetar. Najjači udari vjetra 35-40 čvorova  (65-75 km/h)",
+      "description": "Pojačana do jaka bura, poslijepodne i sjeverozapadni vjetar. Najjači udari vjetra 35-45 čvorova  (65-85 km/h)",
       "severity": "Moderate",
       "urgency": "Future",
       "areas": [
@@ -75,7 +335,7 @@
     {
       "day": "today",
       "event": "Yellow wind warning",
-      "description": "Locally fresh NE, at night strong NW wind. Maximum wind gusts 35-40 knots (65-75 km/h)",
+      "description": "Fresh, locally strong NE, in the afternoon NW wind. Maximum wind gusts 35-45 knots (65-85 km/h)",
       "severity": "Moderate",
       "urgency": "Future",
       "areas": [
@@ -85,7 +345,7 @@
     {
       "day": "today",
       "event": "Yellow wind warning",
-      "description": "Locally fresh NE, at night strong NW wind. Maximum wind gusts 35-40 knots (65-75 km/h)",
+      "description": "Fresh, locally strong NE, in the afternoon NW wind. Maximum wind gusts 35-45 knots (65-85 km/h)",
       "severity": "Moderate",
       "urgency": "Future",
       "areas": [
@@ -100,6 +360,126 @@
       "urgency": "Future",
       "areas": [
         "South Dalmatia region"
+      ]
+    },
+    {
+      "day": "day_after_tomorrow",
+      "event": "Žuto upozorenje za vjetar",
+      "description": "Jaka bura s olujnim udarima, osobito podno Velebita.",
+      "severity": "Moderate",
+      "urgency": "Future",
+      "areas": [
+        "Primorsko-goranska"
+      ]
+    },
+    {
+      "day": "day_after_tomorrow",
+      "event": "Žuto upozorenje za vjetar",
+      "description": "Na obali i otocima jaka bura s olujnim udarima, osobito podno Velebita.",
+      "severity": "Moderate",
+      "urgency": "Future",
+      "areas": [
+        "Ličko-senjska"
+      ]
+    },
+    {
+      "day": "day_after_tomorrow",
+      "event": "Žuto upozorenje za vjetar",
+      "description": "Jaka bura s olujnim udarima, osobito podno Velebita.",
+      "severity": "Moderate",
+      "urgency": "Future",
+      "areas": [
+        "Zadarska"
+      ]
+    },
+    {
+      "day": "day_after_tomorrow",
+      "event": "Žuto upozorenje za vjetar",
+      "description": "Jaka bura s olujnim udarima.",
+      "severity": "Moderate",
+      "urgency": "Future",
+      "areas": [
+        "Šibensko-kninska"
+      ]
+    },
+    {
+      "day": "day_after_tomorrow",
+      "event": "Žuto upozorenje za vjetar",
+      "description": "Jaka bura s olujnim udarima.",
+      "severity": "Moderate",
+      "urgency": "Future",
+      "areas": [
+        "Splitsko-dalmatinska"
+      ]
+    },
+    {
+      "day": "day_after_tomorrow",
+      "event": "Žuto upozorenje za vjetar",
+      "description": "Jaka bura s olujnim udarima.",
+      "severity": "Moderate",
+      "urgency": "Future",
+      "areas": [
+        "Dubrovačko-neretvanska"
+      ]
+    },
+    {
+      "day": "day_after_tomorrow",
+      "event": "Yellow wind warning",
+      "description": "Strong bura (NE wind) with gale force gusts, especially in the foothills of Velebit.",
+      "severity": "Moderate",
+      "urgency": "Future",
+      "areas": [
+        "Primorsko-goranska"
+      ]
+    },
+    {
+      "day": "day_after_tomorrow",
+      "event": "Yellow wind warning",
+      "description": "Strong bura (NE wind) with gale force gusts, especially in the foothills of Velebit.",
+      "severity": "Moderate",
+      "urgency": "Future",
+      "areas": [
+        "Ličko-senjska"
+      ]
+    },
+    {
+      "day": "day_after_tomorrow",
+      "event": "Yellow wind warning",
+      "description": "Strong bura (NE wind) with gale force gusts, especially in the foothills of Velebit.",
+      "severity": "Moderate",
+      "urgency": "Future",
+      "areas": [
+        "Zadarska"
+      ]
+    },
+    {
+      "day": "day_after_tomorrow",
+      "event": "Yellow wind warning",
+      "description": "Strong bura (NE wind) with gale force gusts.",
+      "severity": "Moderate",
+      "urgency": "Future",
+      "areas": [
+        "Šibensko-kninska"
+      ]
+    },
+    {
+      "day": "day_after_tomorrow",
+      "event": "Yellow wind warning",
+      "description": "Strong bura (NE wind) with gale force gusts.",
+      "severity": "Moderate",
+      "urgency": "Future",
+      "areas": [
+        "Splitsko-dalmatinska"
+      ]
+    },
+    {
+      "day": "day_after_tomorrow",
+      "event": "Yellow wind warning",
+      "description": "Strong bura (NE wind) with gale force gusts.",
+      "severity": "Moderate",
+      "urgency": "Future",
+      "areas": [
+        "Dubrovačko-neretvanska"
       ]
     },
     {
@@ -135,7 +515,7 @@
     {
       "day": "day_after_tomorrow",
       "event": "Žuto upozorenje za vjetar",
-      "description": "Jaka, mjestimice vrlo jaka bura malo će oslabjeti prema kraju dana. Najjači udari vjetra 35-55 čvorova  (65-100 km/h)",
+      "description": "Pojačana do jaka bura. Najjači udari vjetra 35-50 čvorova  (65-95 km/h)",
       "severity": "Moderate",
       "urgency": "Future",
       "areas": [
@@ -145,7 +525,7 @@
     {
       "day": "day_after_tomorrow",
       "event": "Žuto upozorenje za vjetar",
-      "description": "Jaka, mjestimice vrlo jaka bura malo će oslabjeti prema kraju dana. Najjači udari vjetra 35-55 čvorova  (65-100 km/h)",
+      "description": "Pojačana do jaka bura. Najjači udari vjetra 35-50 čvorova  (65-95 km/h)",
       "severity": "Moderate",
       "urgency": "Future",
       "areas": [
@@ -155,7 +535,7 @@
     {
       "day": "day_after_tomorrow",
       "event": "Žuto upozorenje za vjetar",
-      "description": "Jaka, mjestimice vrlo jaka bura malo će oslabjeti prema kraju dana. Najjači udari vjetra 35-55 čvorova  (65-100 km/h)",
+      "description": "Pojačana do jaka bura. Najjači udari vjetra 35-50 čvorova  (65-95 km/h)",
       "severity": "Moderate",
       "urgency": "Future",
       "areas": [
@@ -195,7 +575,7 @@
     {
       "day": "day_after_tomorrow",
       "event": "Yellow wind warning",
-      "description": "Strong, locally near gale NE wind will sligthly weaken by evening. Maximum wind gusts 35-55 knots (65-100 km/h)",
+      "description": "Fresh and strong NE wind. Maximum wind gusts 35-50 knots (65-95 km/h)",
       "severity": "Moderate",
       "urgency": "Future",
       "areas": [
@@ -205,7 +585,7 @@
     {
       "day": "day_after_tomorrow",
       "event": "Yellow wind warning",
-      "description": "Strong, locally near gale NE wind will sligthly weaken by evening. Maximum wind gusts 35-55 knots (65-100 km/h)",
+      "description": "Fresh and strong NE wind. Maximum wind gusts 35-50 knots (65-95 km/h)",
       "severity": "Moderate",
       "urgency": "Future",
       "areas": [
@@ -215,7 +595,7 @@
     {
       "day": "day_after_tomorrow",
       "event": "Yellow wind warning",
-      "description": "Strong, locally near gale NE wind will sligthly weaken by evening. Maximum wind gusts 35-55 knots (65-100 km/h)",
+      "description": "Fresh and strong NE wind. Maximum wind gusts 35-50 knots (65-95 km/h)",
       "severity": "Moderate",
       "urgency": "Future",
       "areas": [
@@ -225,21 +605,21 @@
   ],
   "rainfall_text": [],
   "adriatic_text": [
-    "Izvješće Službe Pomorskog meteorološkog centra Split DHMZ-a dana 23.12.2026. u 19 sati",
-    "Podno Velebita te na srednjem i južnom Jadranu mjestimice udari bure, na otvorenome moru i sjeverozapadnog vjetra 35-45 čvorova. Tijekom noći i jutra na sjevernom Jadranu ponegdje je moguća magla. Još danas na otvorenome južnog i dijela srednjeg Jadrana moguće su nevere.",
+    "Izvješće Službe Pomorskog meteorološkog centra Split DHMZ-a dana 24.12.2026. u 06 sati",
+    "Na srednjem i južnom Jadranu, prijepodne i pod Velebitom mjestimice udari bure, na otvorenom moru, poslijepodne i uz obalu srednjeg i južnog Jadrana i sjeverozapadnog vjetra 35-45 čvorova. Ujutro na sjevernom Jadranu moguća magla.",
     "Nad Jadranom sa zapada jača anticiklonalni greben.",
     "Vremenska prognoza za Jadran za prvih 12 sati",
-    "Bura, prema otvorenome moru sjeverozapadni vjetar 6-16, podno Velebita te na srednjem i južnom Jadranu 10-20, podno Velebita i na otvorenome srednjeg ponegdje i do 24 čvora. More 2-3, u Velebitskom kanalu i na otvorenome srednjeg i južnog Jadrana u jačanju na 3-4. Vidljivost 10-20 km, na sjevernom Jadranu moguća je manja od 1km zbog magle. Pretežno vedro, još danas na otvorenome južnog i dijela srednjeg Jadrana promjenjivo oblačno, ponegdje uz mogućnost za kišu ili pokoji pljuska s grmljavinom.",
-    "Umjerena do pojačana, još ujutro podno Velebita i na krajnjem jugu Jadrana ponegdje i jaka bura, poslijepodne će okrenuti na umjeren do pojačan sjeverozapadni vjetar. Na otvorenom moru umjeren do pojačan, na srednjem i južnom Jadranu ponegdje i jak sjeverozapadni vjetar. More malo do umjereno valovito, na otvorenom srednjeg i južnog Jadrana, još ujutro u Velebitskom kanalu mjestimice i valovito. Na sjevernom Jadranu ponegdje moguća magla i to uglavnom tijekom jutra. Pretežno vedro, poslijepodne na sjevernom Jadranu umjereno naoblačenje."
+    "Uz obalu srednjeg i južnog Jadrana, prijepodne i pod Velebitom bura 10-20, mjestimice do 24 čvora. Na otvorenom moru, poslijepodne i uz obalu sjeverozapadni vjetar 10-20, na srednjem i južnom Jadranu do 24 čvora. More 2-3, na otvorenom i pod Velebitom 3-4. Vidljivost 10-20 km, još u početku na sjevernom Jadranu moguća manja od 1 km zbog magle. Pretežno vedro, prema kraju dana naoblačenje, a na srednjem Jadranu i manja mogućnost za kišu.",
+    "Umjeren do pojačan, na srednjem i južnom Jadranu jak sjeverozapadni vjetar. Uz obalu srednjeg i južnog Jadrana umjerena do pojačana, samo ponegdje jaka bura. More malo do umjereno valovito, na otvorenom srednjeg i južnog Jadrana valovito. Naoblačenje, još u početku na srednjem Jadranu manja mogućnost za kišu."
   ],
   "sailors_text": [
-    "VREMENSKO IZVJEŠĆE, dan 23.12.2026 u 18:00 sati",
-    "Podno Velebita te na srednjem i južnom Jadranu mjestimice udari NE, na otvorenome moru i NW vjetra 35-45 čvorova. Tijekom noći i jutra na sjevernom Jadranu ponegdje je moguća magla. Još danas na otvorenome južnog i dijela srednjeg Jadrana moguće su nevere.",
+    "VREMENSKO IZVJEŠĆE, dan 24.12.2026 u 06:00 sati",
+    "Na srednjem i južnom Jadranu, prijepodne i pod Velebitom mjestimice udari NE, na otvorenom moru, poslijepodne i uz obalu srednjeg i južnog Jadrana i NW vjetra 35-45 čvorova. Ujutro na sjevernom Jadranu moguća magla.",
     "Nad Jadranom sa zapada jača anticiklonalni greben.",
-    "Vremenska prognoza za sljedeća 24 sata, vrijedi do: 24.12.2026 u 18 sati",
-    "Vjetar NW 6-16, južno od Istre 10-20 čvorova. Uz obalu NE vjetar 6-16, podno Velebita 10-20, mjestimice i do 24 čvora, sutra poslijepodne će oslabiti i okrenuti na NW vjetar 4-14 , na krajnjem jugu područja i do 18 čvorova. More 2-3, u Velebitskom kanalu tijekom noći i jutra 3-4. Vidljivost 10-20 km, tijekom noći i jutra ponegdje moguća manja od 1 km zbog magle. Pretežno vedro, ponegdje uz umjerenu naoblaku. Sutra poslijepodne umjereno naoblačenje.",
-    "Vjetar NE, prema otvorenome moru, sutra poslijepodne i uz obalu NW 10-20, na otvorenome ponegdje i do 24 čvora. More 2-3, na otvorenome 3-4. Vidljivost 10-20 km. Pretežno vedro. Još danas na otvorenome promjenjivo oblačno, ponegdje uz mogućnost za kišu ili pokoji pljuska s grmljavinom.",
-    "Vjetar NE, prema otvorenome moru, sutra poslijepodne i uz obalu NW 10-20, na krajnjem jugu područja NE, sutra i na otvorenome NW ponegdje i do 24 čvora. More 2-3, na otvorenome 3-4. Vidljivost 10-20 km. Pretežno vedro. Još danas na otvorenome promjenjivo oblačno, ponegdje uz mogućnost za kišu ili pokoji pljuska s grmljavinom."
+    "Vremenska prognoza za sljedeća 24 sata, vrijedi do: 25.12.2026 u 06 sati",
+    "Vjetar NW 6-16, još danas do 20 čvorova. Još u početku pod Velebitom vjetar NE 10-20, mjestimice do 24 čvora. More 2-3, pod Velebitom ujutro 3-4. Vidljivost 10-20 km, ujutro ponegdje moguća manja od 1 km zbog magle. Pretežno vedro, prema kraju dana naoblačenje.",
+    "Vjetar NE, na otvorenom moru, poslijepodne i uz obalu NW 10-20, mjestimice do 24 čvora. More 2-3, na otvorenom 3-4. Vidljivost 10-20 km. Pretežno vedro, prema kraju dana naoblačenje i manja mogućnost za kišu.",
+    "Vjetar NE, na otvorenom moru, poslijepodne i uz obalu NW 10-20, mjestimice do 24 čvora. More 2-3, na otvorenom 3-4. Vidljivost 10-20 km. Pretežno vedro, prema kraju dana naoblačenje."
   ],
   "croatia_forecast_text": []
 }
