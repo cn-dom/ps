@@ -1,7 +1,7 @@
 {
   "source": "Hrvatska povijesna referenca",
   "source_url": "https://www.index.hr/kalendar",
-  "updated_at": "2026-12-24T10:43:33.046Z",
+  "updated_at": "2026-12-25T10:51:13.326Z",
   "dates": {
     "01-01": {
       "date": "01-01",
@@ -2437,93 +2437,15 @@
     },
     "02-18": {
       "date": "02-18",
-      "source": "Hrvatska Wikipedija",
-      "source_url": "https://hr.wikipedia.org/",
-      "events": [
-        {
-          "year": 1358,
-          "text": "U Zadru sklopljen glasoviti Zadarski mir između Mletačke Republike i ugarsko-hrvatskog kralja Ludovika I. Anžuvinca kojim su se Mlečani odrekli Dalmacije."
-        },
-        {
-          "year": 2008,
-          "text": "Afganistan postao prva država koja je priznala nezavisnost Kosova."
-        }
-      ]
+      "source": "PatriaSoul",
+      "source_url": "https://patriasoul.github.io/Patriasoul-portal-v2/",
+      "events": []
     },
     "02-19": {
       "date": "02-19",
-      "source": "Hrvatska Wikipedija",
-      "source_url": "https://hr.wikipedia.org/",
-      "events": [
-        {
-          "year": 1291,
-          "text": "Potpisan sporazum iz Tarascona."
-        },
-        {
-          "year": 1594,
-          "text": "Sigismund III., kralj Poljsko-litavske Unije, okrunjen je za kralja Švedske."
-        },
-        {
-          "year": 1674,
-          "text": "Treći englesko-nizozemski rat završio je potpisivanjem Westminsterskog sporazuma."
-        },
-        {
-          "year": 1826,
-          "text": "Rodio se Matija Mesić, povjesničar i prvi rektor zagrebačkog sveučilišta."
-        },
-        {
-          "year": 1910,
-          "text": "Manchester United odigrao prvu utakmicu na Old Traffordu."
-        },
-        {
-          "year": 1935,
-          "text": "Sibinjske žrtve; u sibinjskom kraju režim Kraljevine Jugoslavije ubio hrvatske seljake."
-        },
-        {
-          "year": 1939,
-          "text": "Talijanske vojne jedinice u Adis Abebi počinile masakr u znak odmazde zbog neuspjelog atentata na potkralja maršala Grazianija."
-        },
-        {
-          "year": 1942,
-          "text": "Zračni napadi na Darwin, glavni grad Sjevernog Teritorija, Australija uništili su 242 bombardera i lovaca japanske carske mornarice."
-        },
-        {
-          "year": 1942,
-          "text": "Potpisana je U.S. Executive Order 9066, odobrivši premještaj i zatvaranje 112.000 japanskih Amerikanaca."
-        },
-        {
-          "year": 1945,
-          "text": "Započela bitka za Iwo Jimu."
-        },
-        {
-          "year": 1982,
-          "text": "Probni let Boeinga 757."
-        },
-        {
-          "year": 1986,
-          "text": "U okviru sovjetskog svemirskog programa lansirana je svemirska postaja Mir, prva dugoročna istraživačka postaja u svemiru."
-        },
-        {
-          "year": 1990,
-          "text": "osnovan Istarski demokratski sabor."
-        },
-        {
-          "year": 1996,
-          "text": "Institut za suvremenu povijest postao dio Hrvatskog instituta za povijest."
-        },
-        {
-          "year": 1999,
-          "text": "Posljednji koncert Animatora u klubu Kulušić."
-        },
-        {
-          "year": 2002,
-          "text": "Objavljen album Don't Worry About Me Joeyja Ramonea."
-        },
-        {
-          "year": 2020,
-          "text": "Zoran Milanović prisegnuo za Predsjednika Republike Hrvatske."
-        }
-      ]
+      "source": "PatriaSoul",
+      "source_url": "https://patriasoul.github.io/Patriasoul-portal-v2/",
+      "events": []
     },
     "02-20": {
       "date": "02-20",
@@ -5599,16 +5521,16 @@
           "text": "Tommie Smith"
         },
         {
-          "year": 1941,
-          "text": "1941."
-        },
-        {
           "year": 1942,
           "text": "1942."
         },
         {
           "year": 1976,
           "text": "1976."
+        },
+        {
+          "year": 1941,
+          "text": "1941."
         }
       ]
     },
@@ -7459,199 +7381,111 @@
     },
     "07-20": {
       "date": "07-20",
-      "source": "Hrvatska Wikipedija",
-      "source_url": "https://hr.wikipedia.org/",
+      "source": "Index Kalendar",
+      "source_url": "https://www.index.hr/kalendar?datum=2007",
       "events": [
         {
-          "year": 1866,
-          "text": "Viška bitka, u kojoj malobrojnija flota Habsburške Monarhije (u kojoj su većinu činili hrvatski mornari) pobijedila flotu Kraljevine Italije"
-        },
-        {
-          "year": 1903,
-          "text": "Ford predstavio prvi automobil"
-        },
-        {
-          "year": 1917,
-          "text": "nastala Krfska deklaracija."
-        },
-        {
-          "year": 1924,
-          "text": "osnovana Svjetska šahovska federacija (FIDE)"
-        },
-        {
           "year": 1944,
-          "text": "neuspjeli atentat na Adolfa Hitlera"
+          "text": "Atentat na Adolfa Hitlera"
         },
         {
-          "year": 1952,
-          "text": "Emil Zatopek otrčao olimpijski rekord na 10 km"
-        },
-        {
-          "year": 1960,
-          "text": "Sirimavo Bandarinaike postala prvom ženskom premijerkom Šri Lanke"
-        },
-        {
-          "year": 1969,
-          "text": "posada Apolla 11: Neil Armstrong, Edwin 'Buzz' Aldrin i Michael Collins izvela prvo spuštanje na Mjesec (Armstrong, kao prvi čovjek uopće na nekom drugom tlu osim zemaljskog; i Aldrin, dok je Collins upravljao lunarnim modulom u mjesečevoj orbiti)"
-        },
-        {
-          "year": 1974,
-          "text": "Turska izvršila invaziju na Cipar"
+          "year": 1866,
+          "text": "Bitka kod Visa POLA stolje&#x107;a vladao je mir pred na&#x161;im obalama. Razdoblje od Be&#x10D;kog kongresa 1815. nadalje, bilo je prvo doba kada su dvije generacije u Dalmaciji stasale bez da su se vodili ratovi."
         },
         {
           "year": 1976,
-          "text": "Viking 1 uspješno sletio na Mars"
+          "text": "Nastala prva fotografija Marsa snimljena s površine EKSPEDICIJA Viking 1, lansirana 20. kolovoza 1975. godine, bila je povijesni trenutak u istra&#x17E;ivanju svemira."
         },
         {
-          "year": 2022,
-          "text": "Na Grand Chess turniru koji se održavao u Zagrebu, svjetski šahovski prvak, Magnus Carlsen, javno obznanio da neće braniti titulu svjetskog prvaka"
+          "year": 1969,
+          "text": "Apollo 11 MISIJA Apolo 11 odvela je Neila Armstronga, Buzza Aldrina i Michaela Collinsa na Mjesec."
+        },
+        {
+          "year": 2012,
+          "text": "U kina stigao \"Vitez tame: Povratak\" CHRISTIAN Bale posljednji je put utjelovio Batmana u filmu koji je osvojio publiku diljem svijeta."
+        },
+        {
+          "year": 2016,
+          "text": "Počelo prikazivanje filma \"Vlak za Busan\" NAPETI ju&#x17E;nokorejski hit osvojio je publiku emotivnom pri&#x10D;om i postao jedan od najcjenjenijih filmova o zombijima."
+        },
+        {
+          "year": 1304,
+          "text": "Petrarca je pisao o Lauri, a ne samo o Bogu. Neka nova književnost počela je u Europi"
+        },
+        {
+          "year": 1304,
+          "text": "1374."
+        },
+        {
+          "year": 1919,
+          "text": "2008."
+        },
+        {
+          "year": 1879,
+          "text": "1964."
+        },
+        {
+          "year": 2023,
+          "text": "2023."
+        },
+        {
+          "year": 1973,
+          "text": "1973."
         }
       ]
     },
     "07-21": {
       "date": "07-21",
-      "source": "Hrvatska Wikipedija",
-      "source_url": "https://hr.wikipedia.org/",
+      "source": "Index Kalendar",
+      "source_url": "https://www.index.hr/kalendar?datum=2107",
       "events": [
         {
-          "year": 976,
-          "text": "Osnovana austrijska kneževska loza Babenberg, koja je vladala Austrijom do 1246. godine. Njihov obiteljski arhiv postao je osnovni fond današnjeg Državnog arhiva u Beču."
-        },
-        {
-          "year": 1542,
-          "text": "Papa Pavao III. osnovao inkviziciju – kongregaciju kardinala s ovlaštenjima za progon heretika, kako bi pojačao borbu protiv protestantizma."
-        },
-        {
-          "year": 1588,
-          "text": "Engleska flota porazila španjolsku Armadu Filipa II."
-        },
-        {
-          "year": 1718,
-          "text": "Zaključen Požarevački mir između Turske, Austrije i Mletačke Republike, nakon turskog poraza u ratu 1714. – 1718. Tim mirom Turska je prepustila Austriji sjevernu Srbiju, južno od Save, Banat i dio Srijema."
-        },
-        {
-          "year": 1773,
-          "text": "Papa Klement XIV. izdao papinsku bulu \"Dominus ac Redemptor\" kojom je raspustio isusovački red."
-        },
-        {
           "year": 1774,
-          "text": "Sklopljen Kučuk-Kajnardžijski mir kojim je okončan rat između Rusije i Turske 1768. – 1774., u kojem je turska vojska doživjela niz poraza."
+          "text": "Završava Rusko-turski rat 1774."
         },
         {
-          "year": 1798,
-          "text": "Nakon pobjede u bitci kod piramida, Napoleon Bonaparte zavladao Egiptom."
+          "year": 2023,
+          "text": "U kina stigao film \"Barbie\" MARGOT Robbie i Ryan Gosling predvodili su jedan od najve&#x107;ih filmskih hitova 2023. godine."
         },
         {
-          "year": 1820,
-          "text": "Danski fizičar Hans Christian Oersted predstavio svoje otkriće - elektromagnetizam."
+          "year": 2023,
+          "text": "Početak prikazivanja filma \"Oppenheimer\" BIOGRAFSKI spektakl Christophera Nolana o \"ocu atomske bombe\" osvojio je sedam Oscara i odu&#x161;evio publiku diljem svijeta."
         },
         {
-          "year": 1831,
-          "text": "Belgija dobila nezavisnost od Nizozemske, a Leopold I postao kralj."
-        },
-        {
-          "year": 1883,
-          "text": "Prihvaćen prijedlog na sjednici Dalmatinskog sabora, kojim je hrvatski postao službenim jezikom u Dalmatinskom saboru i Zemaljskom (pokrajinskom) odboru te kada je odlučeno i da se sa strankama mora obraćati hrv. jezikom i da u drž. službu nitko ne smije biti primljen ako ne poznaje hrvatski. [https://web.archive.org/web/20090222022731/http://gimnazija.hr/?200_godina_gimnazije:OD_1897._DO_1921. Gimnazija Vladimira Nazora, Zadar] Gimnazija s hrvatskim nastavnim jezikom 1897. – 1921 Ali, Zbog zatvaranja Sabora nije izglasovan prijedlog da hrvatski jezik bude službeni jezik u svim državnim uredima u Dalmaciji. Tek 26. travnja 1909. donesena je odluka da hrvatski jezik bude službeni jezik u sudstvu, upravi i školstvu Dalmacije, koja je stupila na snagu tek 1. siječnja 1912. godine. (): [https://www.zadarskilist.hr/clanci/20072008/dalmatinski-je-sabor-prihvatio-21-srpnja ], Zadarski list. 20. srpnja 2008. Pristupljeno 15. svibnja 2019."
-        },
-        {
-          "year": 1904,
-          "text": "Cammile Jenatzy, vozeći 100 km na sat, postavio novi svjetski rekord u brzini vožnje automobilom."
-        },
-        {
-          "year": 1904,
-          "text": "Završena gradnja Transsibirske željeznice od Moskve do Nahotke kod Vladivostoka (oko 9.300 km). Gradnja je trajala 13 godina."
-        },
-        {
-          "year": 1920,
-          "text": "U atentatu je ubijen meksički seljački vođa Pancho Villa."
-        },
-        {
-          "year": 1921,
-          "text": "U Delnicama ubijen ministar unutrašnjih poslova Kraljevine Srba, Hrvata i Slovenaca (SHS) Milorad Drašković. Atentat je, u znak prosvjeda zbog donošenja Obznane, zakona kojim je zabranjen rad Komunističkoj i drugim ljevičarskim partijama, izvršio Alija Alijagić, pripadnik ljevičarske organizacije \"Crvena pravda\"."
-        },
-        {
-          "year": 1940,
-          "text": "SSSR anektirao Estoniju, Latviju i Litvu."
+          "year": 2017,
+          "text": "Premijera prve epizode serije \"Ozark\" MRA&#x10C;NA kriminalisti&#x10D;ka drama o obitelji koja pere novac za meksi&#x10D;ki narkokartel postala je jedan od najve&#x107;ih Netflixovih hitova."
         },
         {
           "year": 1941,
-          "text": "U Beranama formiran prvi NOO u Novoj Jugoslaviji."
+          "text": "Prvi Hitlerov napad na Moskvu PRVI zra&#x10D;ni napad njema&#x10D;kog Luftwaffea na Moskvu dogodio se u no&#x107;i s 21. na 22. srpnja 1941. u sklopu Operacije Barbarossa, velike njema&#x10D;ke invazije na Sovjetski Savez zapo&#x10D;ete 22. lipnja 1941."
         },
         {
-          "year": 1949,
-          "text": "Američki Senat ratificirao stvaranje NATO-a."
+          "year": 1535,
+          "text": "Habsburški kralj Karlo V. osvojio Tunis DANA 1. lipnja 1535. godine zapo&#x10D;ela je velika vojna ekspedicija cara Karla V. Habsbur&#x161;kog protiv Tunisa, tada jednog od najva&#x17E;nijih osmanskih upori&#x161;ta u zapadnom Mediteranu."
         },
         {
-          "year": 1954,
-          "text": "Na pregovorima u Genevi, Francuska dala nezavisnost Sjevernom i Južnom Vijetnamu"
+          "year": 2016,
+          "text": "Premijerno prikazana serija Fleabag NA DANA&#x160;NJI dan, 21. srpnja 2016. godine, premijerno je prikazana tragikomi&#x10D;na serija Fleabag."
         },
         {
-          "year": 1960,
-          "text": "Sirimavo Bandaranaike, nakon ubojstva njenog muža Solomona, izabrana za premijera Cejlona (Šri Lanka) i tako postala prva žena predsjednica vlade u povijesti britanskog Commonwealtha."
+          "year": 1880,
+          "text": "Znanstvenik koji je bio ključan za neovisnost Čehoslovačke umro je odmah nakon rata"
         },
         {
-          "year": 1960,
-          "text": "U Africi uspostavljena država Katanga."
+          "year": 1880,
+          "text": "1919."
         },
         {
-          "year": 1960,
-          "text": "Sastav The Shadows s pjesmom \"Apache\" dolazi na prvo mjesto britanske top ljestvice Top 20. \"Apache\" je njihov prvi od 20 singlova koji su tijekom 1960-ih zauzeli prvo mjesto na britanskim ljestvicama Top 20. Ipak Shadowsi nemaju nikakvog uspjeha na top. ljestvicama u Sjedinjenim Državama, na kojima je danski gitarist Jorgen Ingmann imao hit svoje inačice \"Apachea\" iz 1961. godine."
+          "year": 1816,
+          "text": "1899."
         },
         {
-          "year": 1965,
-          "text": "Pakistan, Iran i Turska potpisali regionalni pakt."
+          "year": 1899,
+          "text": "1961."
         },
         {
-          "year": 1967,
-          "text": "Pod kotačima vlaka poginuo Albert John Luthuli, južnoafrički političar, borac protiv apartheida. Dobitnik je Nobelove nagrade za mir 1960. godine."
-        },
-        {
-          "year": 1973,
-          "text": "Usprkos prosvjedima svjetskog javnog mišljenja, Francuska počela seriju nuklearnih proba na atolu Muroroa u južnom Pacifiku."
-        },
-        {
-          "year": 1974,
-          "text": "Grčka prihvatila Rezoluciju UN-a o prekidu vatre na Cipru, jedan dan nakon turske invazije. Turska je prihvatila istu rezoluciju sutradan."
-        },
-        {
-          "year": 1983,
-          "text": "U Poljskoj ukinuto ratno stanje, uvedeno u prosincu 1981. godine."
-        },
-        {
-          "year": 1992,
-          "text": "Predsjednik Republike Hrvatske dr. Franjo Tuđman i predsjednik Predsjedništva Republike BiH Alija Izetbegović potpisali su u Zagrebu Sporazum o prijateljstvu i suradnji dviju država. Jedna od odrednica tog akta je ulazak oružanog dijela Hrvatskog vijeća obrane (HVO) u sastav Oružanih snaga BiH pod zajedničkim zapovjedništvom."
-        },
-        {
-          "year": 1993,
-          "text": "U poplavama i klizištima, prouzrokovanim jednomjesečnim kišama, u Indiji, Bangladešu i Nepalu poginulo mnogo ljudi, a više milijuna osoba je prinuđeno napustiti svoje domove."
-        },
-        {
-          "year": 1994,
-          "text": "Ruski pisac Aleksandar Isajevič Solženjicin stigao u Moskvu, nakon dvomjesečnog putovanja po Rusiji, iz koje je prije 20 godina otišao u egzil."
-        },
-        {
-          "year": 1995,
-          "text": "Predstavnici 16 zemalja na Međunarodnoj konferenciji o BiH u Londonu upozorili bosanske Srbe da će, ako napadnu \"zaštićenu zonu\" UN-a Goražde, biti suočeni s \"odlučnim uzvraćanjem, koje uključuje i upotrebu zračne sile\"."
-        },
-        {
-          "year": 1998,
-          "text": "Umro američki astronaut Alan Shepard, prvi Amerikanac koji je poletio u Svemir (1961.) i jedini čovjek koji je igrao golf na Mjesecu."
-        },
-        {
-          "year": 2001,
-          "text": "U dvodnevnim borbama između nasilnih demonstranata i snaga reda, tokom Summita grupe G-8 u Genovi, Italija, poginula jedna osoba, oko 400 ih je ranjeno, a 67 demonstranata uhićeno je pod optužbom za pokušaj ubojstva."
-        },
-        {
-          "year": 2002,
-          "text": "Tužiteljstvo Haškog tribunala (ICTY), u odgovoru na žalbu bivšeg zapovjednika HVO-a Tihomira Blaškića, ocijenilo neosnovanim sve osnove žalbe, zaključivši da je prvostupanjsko vijeće u presudi ispravno zaključilo da je Blaškić, i osobno i zapovjedno, odgovoran za progon muslimanskog stanovništva Lašvanske doline, te mu izreklo drakonsku kaznu - 3. ožujka 2000. proglašen je krivim i osuđen na 45 godina zatvora za ratne zločine počinjene u Lašvanskoj dolini od polovice 1992. do 1994. godine, od kojih je najteži pokolj 116 Muslimana sela Ahmići 16. travnja 1993. godine. 29. srpnja 2004. Žalbeno vijeće mu je smanjilo kaznu na 9 godina, čime je efektivno odmah pušten na slobodu, što je zapravo pokazalo stav suda da Blaškić nije bio odgovoran za ono što dogodilo u Lašvanskoj dolini."
-        },
-        {
-          "year": 2006,
-          "text": "podjelom odličja završene 1. Hrvatske svjetske igre."
-        },
-        {
-          "year": 2008,
-          "text": "U Beogradu je uhićen haški optuženik Radovan Karadžić nakon što se trinaest godina skrivao i proveo u bijegu."
+          "year": 1425,
+          "text": "1425."
         }
       ]
     },
@@ -11305,32 +11139,52 @@
     },
     "10-14": {
       "date": "10-14",
-      "source": "Hrvatska Wikipedija",
-      "source_url": "https://hr.wikipedia.org/",
+      "source": "Index Kalendar",
+      "source_url": "https://www.index.hr/kalendar?datum=1410",
       "events": [
         {
+          "year": 1235,
+          "text": "Okrunjen Bela IV."
+        },
+        {
+          "year": 1962,
+          "text": "Početak Kubanske raketne krize KUBANSKA raketna kriza iz 1962. godine bila je klju&#x10D;ni trenutak Hladnog rata, koji je svijet doveo na rub nuklearnog sukoba izme&#x111;u Sjedinjenih Ameri&#x10D;kih Dr&#x17E;ava i Sovjetskog Saveza."
+        },
+        {
           "year": 1066,
-          "text": "Bitka kod Hastingsa, Normani pod vodstvom Vilima Osvajača porazile Saksonce pod vodstvom kralja Harolda II. koji je tu i poginuo."
+          "text": "Bitka kod Hastingsa BITKA kod Hastingsa, odr&#x17E;ana 14. listopada 1066. godine, bila je klju&#x10D;na u povijesti Engleske."
         },
         {
-          "year": 1895,
-          "text": "car Franjo Josip I. svečano otvorio novu zgradu Hrvatskog narodnog kazališta u Zagrebu."
+          "year": 1994,
+          "text": "U kinima se počeo prikazivati Pakleni šund KADA se Pakleni &#x161;und (Pulp Fiction) redatelja Quentina Tarantina po&#x10D;eo prikazivati u kinima 14. listopada 1994. godine, publika je svjedo&#x10D;ila ne&#x10D;emu &#x161;to je u tom trenutku djelovalo kao prekretnica."
         },
         {
-          "year": 1918,
-          "text": "Frankovačka Stranka prava podnijela zahtjev za sazivom saborske sjednice na temu ukidanja Hrvatsko-ugarske nagodbe te proglašenja neovisnosti hrvatskog naroda. [http://www.hdpz.htnet.hr/broj241/Kaldana.htm Politički zatvorenik] Kronologija pravaštva (XIII.), prir. Mladen Kaldana"
+          "year": 1993,
+          "text": "Trump ga je obožavao, bio je uspješan mladi desničar. Ubijen je snajperom"
         },
         {
-          "year": 1964,
-          "text": "Mihail Suslov, siva eminencija SSSR-a, srušio je Hruščova i postavio Brežnjeva."
+          "year": 1993,
+          "text": "2025."
         },
         {
-          "year": 1968,
-          "text": "čovjek je prvi puta pretrčao 100 m za manje od 10 sekundi - 9,95 sec: Jim Hines, USA, pobjeda u finalu Olimpijskih igara u Mexico Cityiu."
+          "year": 1890,
+          "text": "1969."
         },
         {
-          "year": 1991,
-          "text": "Protjerano stanovništvo Iloka; pod kontrolom promatračke misije Europske zajednice učinjen i poseban sporazum kojim se prognanici \"odriču\" svoje imovine u korist Republike Srpske Krajine."
+          "year": 1927,
+          "text": "2017."
+        },
+        {
+          "year": 2018,
+          "text": "2018."
+        },
+        {
+          "year": 2022,
+          "text": "2022."
+        },
+        {
+          "year": 1944,
+          "text": "1944."
         }
       ]
     },
