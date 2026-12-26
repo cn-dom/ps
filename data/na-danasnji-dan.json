@@ -1,7 +1,7 @@
 {
   "source": "Hrvatska povijesna referenca",
   "source_url": "https://www.index.hr/kalendar",
-  "updated_at": "2026-12-25T10:51:13.326Z",
+  "updated_at": "2026-12-26T10:22:05.067Z",
   "dates": {
     "01-01": {
       "date": "01-01",
@@ -2437,15 +2437,93 @@
     },
     "02-18": {
       "date": "02-18",
-      "source": "PatriaSoul",
-      "source_url": "https://patriasoul.github.io/Patriasoul-portal-v2/",
-      "events": []
+      "source": "Hrvatska Wikipedija",
+      "source_url": "https://hr.wikipedia.org/",
+      "events": [
+        {
+          "year": 1358,
+          "text": "U Zadru sklopljen glasoviti Zadarski mir između Mletačke Republike i ugarsko-hrvatskog kralja Ludovika I. Anžuvinca kojim su se Mlečani odrekli Dalmacije."
+        },
+        {
+          "year": 2008,
+          "text": "Afganistan postao prva država koja je priznala nezavisnost Kosova."
+        }
+      ]
     },
     "02-19": {
       "date": "02-19",
-      "source": "PatriaSoul",
-      "source_url": "https://patriasoul.github.io/Patriasoul-portal-v2/",
-      "events": []
+      "source": "Hrvatska Wikipedija",
+      "source_url": "https://hr.wikipedia.org/",
+      "events": [
+        {
+          "year": 1291,
+          "text": "Potpisan sporazum iz Tarascona."
+        },
+        {
+          "year": 1594,
+          "text": "Sigismund III., kralj Poljsko-litavske Unije, okrunjen je za kralja Švedske."
+        },
+        {
+          "year": 1674,
+          "text": "Treći englesko-nizozemski rat završio je potpisivanjem Westminsterskog sporazuma."
+        },
+        {
+          "year": 1826,
+          "text": "Rodio se Matija Mesić, povjesničar i prvi rektor zagrebačkog sveučilišta."
+        },
+        {
+          "year": 1910,
+          "text": "Manchester United odigrao prvu utakmicu na Old Traffordu."
+        },
+        {
+          "year": 1935,
+          "text": "Sibinjske žrtve; u sibinjskom kraju režim Kraljevine Jugoslavije ubio hrvatske seljake."
+        },
+        {
+          "year": 1939,
+          "text": "Talijanske vojne jedinice u Adis Abebi počinile masakr u znak odmazde zbog neuspjelog atentata na potkralja maršala Grazianija."
+        },
+        {
+          "year": 1942,
+          "text": "Zračni napadi na Darwin, glavni grad Sjevernog Teritorija, Australija uništili su 242 bombardera i lovaca japanske carske mornarice."
+        },
+        {
+          "year": 1942,
+          "text": "Potpisana je U.S. Executive Order 9066, odobrivši premještaj i zatvaranje 112.000 japanskih Amerikanaca."
+        },
+        {
+          "year": 1945,
+          "text": "Započela bitka za Iwo Jimu."
+        },
+        {
+          "year": 1982,
+          "text": "Probni let Boeinga 757."
+        },
+        {
+          "year": 1986,
+          "text": "U okviru sovjetskog svemirskog programa lansirana je svemirska postaja Mir, prva dugoročna istraživačka postaja u svemiru."
+        },
+        {
+          "year": 1990,
+          "text": "osnovan Istarski demokratski sabor."
+        },
+        {
+          "year": 1996,
+          "text": "Institut za suvremenu povijest postao dio Hrvatskog instituta za povijest."
+        },
+        {
+          "year": 1999,
+          "text": "Posljednji koncert Animatora u klubu Kulušić."
+        },
+        {
+          "year": 2002,
+          "text": "Objavljen album Don't Worry About Me Joeyja Ramonea."
+        },
+        {
+          "year": 2020,
+          "text": "Zoran Milanović prisegnuo za Predsjednika Republike Hrvatske."
+        }
+      ]
     },
     "02-20": {
       "date": "02-20",
@@ -5078,48 +5156,20 @@
     },
     "05-28": {
       "date": "05-28",
-      "source": "Index Kalendar",
-      "source_url": "https://www.index.hr/kalendar?datum=2805",
+      "source": "Hrvatska Wikipedija",
+      "source_url": "https://hr.wikipedia.org/",
       "events": [
         {
           "year": 1588,
-          "text": "Velika armada krenula prema Engleskoj"
+          "text": "Španjolska armada od 130 brodova zaplovila je iz Lisabona prema Britaniji, gdje je desetkovana"
         },
         {
-          "year": 1905,
-          "text": "Kraj Rusko-japanskog rata 1905. godine zavr&#x161;ava Rusko-japanski rat kada prvi put europska sila gubi od nekog azijskog naroda otvoren vojni sukob. Na dana&#x161;nji dan odigrala se klju&#x10D;na bitka u tom ratu &#x2013; bitka kod Tsushime, a Rusi &#x107;e nakon nje tra&#x17E;iti primirje."
+          "year": 1940,
+          "text": "Belgijski kralj Leopold I. Belgijski potpisao predaju belgijske armije zbog snažnih njemačkih prodora kroz Ardensku šumu"
         },
         {
-          "year": 1982,
-          "text": "U kina je stigao Rocky III 28. SVIBNJA 1982. u kina je stigao tre&#x107;i film kultnog serijala Rocky."
-        },
-        {
-          "year": 2014,
-          "text": "Premijerno prikazan film Na rubu budućnosti 29. SVIBNJA 2014. godine premijerno je prikazan akcijski znanstveno-fantasti&#x10D;ni film Na rubu budu&#x107;nosti (Edge of Tomorrow)."
-        },
-        {
-          "year": 2023,
-          "text": "Izašla posljednja epizoda Nasljeđa 28. SVIBNJA 2023. godine emitirana je posljednja epizoda serije Naslje&#x111;e."
-        },
-        {
-          "year": 1830,
-          "text": "Potpisan Zakon o preseljenju Indijanaca DANA 28. svibnja 1830. ameri&#x10D;ki predsjednik Andrew Jackson potpisao je Zakon o preseljenju Indijanaca, jedan od najkontroverznijih zakona u povijesti Sjedinjenih Ameri&#x10D;kih Dr&#x17E;ava."
-        },
-        {
-          "year": 1892,
-          "text": "Političar koji je izbjegao vješala i postao ključna figura u Hrvatskoj"
-        },
-        {
-          "year": 1892,
-          "text": "1955."
-        },
-        {
-          "year": 1985,
-          "text": "Carey Mulligan"
-        },
-        {
-          "year": 1938,
-          "text": "2024."
+          "year": 1991,
+          "text": "održana prva smotra Zbora narodne garde na stadionu NK Zagreb u Kranjčevićevoj ulici u Zagrebu, koji je ujedno i Dan Oružanih snaga Republike Hrvatske i Dan Hrvatske kopnene vojske"
         }
       ]
     },
@@ -7151,12 +7201,12 @@
           "text": "1959."
         },
         {
-          "year": 1913,
-          "text": "2006."
-        },
-        {
           "year": 1918,
           "text": "2007."
+        },
+        {
+          "year": 1913,
+          "text": "2006."
         },
         {
           "year": 1881,
@@ -9611,32 +9661,32 @@
     },
     "09-08": {
       "date": "09-08",
-      "source": "Index Kalendar",
-      "source_url": "https://www.index.hr/kalendar?datum=0809",
+      "source": "Hrvatska Wikipedija",
+      "source_url": "https://hr.wikipedia.org/",
       "events": [
         {
-          "year": 1920,
-          "text": "Gabriele d’Annunzio zauzima RIjeku"
+          "year": 1380,
+          "text": "U bitci kod Kulikova na rijeci Don snage Moskve pod zapovjedništvom Dimitrija Donskog ostvaruju prvu rusku veliku pobjedu protiv Mongola iz Zlatne Horde."
         },
         {
-          "year": 1991,
-          "text": "Ubojstvo hrvatskih branitelja u Kusonjama NA DANA&#x160;NJI dan 1991. godine dogodio se jedan od najjezivijih zlo&#x10D;ina u Domovinskom ratu."
+          "year": 1912,
+          "text": "Održana prva automobilistička utrka za Prvenstvo Hrvatske i Slavonije, a vozači su ju odvozili na relaciji Zagreb - Varaždin - Zagreb."
         },
         {
-          "year": 1966,
-          "text": "Emitirana prva epizoda Star Treka DANA 8. rujna 1966. godine, ameri&#x10D;ka televizijska mre&#x17E;a NBC emitirala je prvu epizodu serijala Zvjezdane staze (Star Trek), pod naslovom \"The Man Trap\"."
+          "year": 1941,
+          "text": "Drugi svjetski rat: počela Lenjingradska opsada."
         },
         {
           "year": 1943,
-          "text": "Kapitulacija Italije KAPITULACIJA Italije 8. rujna 1943. godine ozna&#x10D;ila je klju&#x10D;ni trenutak u Drugom svjetskom ratu, ozna&#x10D;avaju&#x107;i kraj fa&#x161;isti&#x10D;ke vlasti Benita Mussolinija i po&#x10D;etak slo&#x17E;enog razdoblja za Italiju i Saveznike."
+          "text": "Drugi svjetski rat: kapitulirala fašistička Italija."
         },
         {
-          "year": 1981,
-          "text": "Premijerno prikazana serija Mućke 8. RUJNA 1981. godine na BBC-ju je premijerno prikazana serija Mu&#x107;ke (Only Fools and Horses), sitcom koji je kroz vi&#x161;e od dva desetlje&#x107;a postao jedan od najomiljenijih i najcitiranijih britanskih televizijskih klasika."
+          "year": 1991,
+          "text": "Na referendumu u Makedoniji je izglasana neovisnost te države od Jugoslavije."
         },
         {
-          "year": 1960,
-          "text": "U kinima se počeo prikazivati Psiho 8. RUJNA 1960. godine u ameri&#x10D;ka kina stigao je film Psiho (Psycho) u re&#x17E;iji Alfreda Hitchcocka i zauvijek promijenio &#x17E;anr horora i trilera."
+          "year": 2014,
+          "text": "Marin Čilić osvojio US Open."
         }
       ]
     },
@@ -9678,12 +9728,12 @@
           "text": "1679."
         },
         {
-          "year": 1976,
-          "text": "1976."
-        },
-        {
           "year": 1312,
           "text": "1312."
+        },
+        {
+          "year": 1976,
+          "text": "1976."
         }
       ]
     },
@@ -14218,8 +14268,8 @@
           "text": "Zabrana proslave Božića u Somaliji"
         },
         {
-          "year": 2006,
-          "text": "Bio je jedini američki predsjednik koji nije izabran na izborima"
+          "year": 1893,
+          "text": "Proglasio je rat vrapcima, ta suluda odluka u smrt je otjerala milijune ljudi"
         },
         {
           "year": 1893,
