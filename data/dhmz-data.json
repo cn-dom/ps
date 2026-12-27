@@ -1,6 +1,6 @@
 {
   "source": "DHMZ",
-  "updated_at": "2026-12-27T05:51:49.247152+00:00",
+  "updated_at": "2026-12-27T13:26:44.534202+00:00",
   "warnings": [
     {
       "day": "today",
@@ -450,21 +450,21 @@
   ],
   "rainfall_text": [],
   "adriatic_text": [
-    "Izvješće Službe Pomorskog meteorološkog centra Split DHMZ-a dana 27.12.2026. u 06 sati",
-    "Na sjevernom i dijelu srednjeg Jadrana navečer i u noći mjestimice udari bure 35-45, podno Velebita večeras 45-70 čvorova. Još u početku na krajnjem sjeveru Jadrana ponegdje magla.",
+    "Izvješće Službe Pomorskog meteorološkog centra Split DHMZ-a dana 27.12.2026. u 12 sati",
+    "Prema kraju dana i u noći na sjevernom i srednjem Jadranu mjestimice udari bure 35-45, podno Velebita i do 75 čvorova. Na sjevernom Jadranu još u početku pa ponovno u noći mjestimice moguća magla.",
     "Sa sjeverozapada prema Jadranu jača anticiklonalni greben.",
     "Vremenska prognoza za Jadran za prvih 12 sati",
-    "Tiho ili sjeverozapadnjak, u početku uz obalu i bura do 12 čvorova. More 2-3. Vidljivost 20 km ili veća. Na krajnjem sjeveru vidljivost 5-15, u početku ponegdje manja od 1 km zbog magle. Pretežno vedro. Prijepodne na sjevernom Jadranu, a od sredine dana i na dijelu srednjeg postupno naoblačenje.",
-    "Slaba do umjerena, na sjevernom i dijelu srednjeg Jadrana i jaka, a podno Velebita vrlo jaka i olujna bura. More malo do umjereno valovito, na otvorenom sjevernog i srednjeg Jadrana te u Velebitskom kanalu noćas i valovito. Promjenjivo do pretežno oblačno, na sjevernom Jadranu samo ponegdje uz malo kiše."
+    "Tiho ili uglavnom sjeverozapadni vjetar, uz obalu i bura 4-14 čvorova. Prema kraju dana na sjevernom Jadranu bura u jačanju na 12-24, podno Velebita i do 40 čvorova. More 2-3. Vidljivost 20 km, još u početku na sjevernom Jadranu moguća manja od 1 km zbog magle. Pretežno vedro, prema kraju dana postupno naoblačenje. Na sjevernom Jadranu promjenjivo oblačno.",
+    "Slaba do umjerena, na srednjem mjestimice i pojačana, u noći i ujutro na sjevernom Jadranu i jaka, a podno Velebita vrlo jaka i olujna bura. Na otvorenom moru južnog, prema sredini dana i sjevernog Jadrana slab do umjeren sjeverozapadni vjetar. More malo do umjereno valovito, u noći na sjevernom i otvorenom srednjeg Jadrana ponegdje valovito. U noći na sjevernom Jadranu moguća magla. Promjenjivo oblačno, u noći na sjevernom i otvorenom moru srednjeg Jadrana mjestimice moguća kiša."
   ],
   "sailors_text": [
-    "VREMENSKO IZVJEŠĆE, dan 27.12.2026 u 06:00 sati",
-    "Na sjevernom i dijelu srednjeg Jadrana navečer i u noći mjestimice udari NE vjetra 35-45, podno Velebita večeras 45-70 čvorova. Još u početku na krajnjem sjeveru Jadrana ponegdje magla.",
+    "VREMENSKO IZVJEŠĆE, dan 27.12.2026 u 12:00 sati",
+    "Prema kraju dana i u noći na sjevernom i srednjem Jadranu mjestimice udari NE vjetra 35-45, podno Velebita i do 75 čvorova. Na sjevernom Jadranu još u početku pa ponovno u noći mjestimice moguća magla.",
     "Sa sjeverozapada prema Jadranu jača anticiklonalni greben.",
-    "Vremenska prognoza za sljedeća 24 sata, vrijedi do: 28.12.2026 u 06 sati",
-    "Tiho ili NW, u početku uz obalu i NE do 12 čvorova. Večeras i u noći NE 12-24, podno Velebita 20-40 čvorova. More 2-3, na otvorenom i u Velebitskom kanalu noćas 3-4. Vidljivost 20 km ili veća. Na krajnjem sjeveru vidljivost 5-15, u početku ponegdje manja od 1 km zbog magle. Pretežno vedro. Na krajnjem sjeveru područja, a od sredine dana i drugdje promjenjivo do pretežno oblačno, navečer i u noći ponegdje uz malo kiše.",
-    "Tiho ili NW, u početku uz obalu i NE do 12 čvorova. Večeras i u noći NE 6-16, na sjeveru područja do 24 čvora. More 2-3, na otvorenom noćas 3-4. Vidljivost 20 km ili veća. Pretežno vedro, od sredine dana na sjeveru područja, a prema večeri i drugdje promjenjivo do pretežno oblačno",
-    "Tiho ili NW, u početku uz obalu i NE do 12 čvorova. Večeras i u noći NE 6-16 čvorova. More 2-3. Vidljivost 20 km ili veća. Pretežno vedro, navečer i u noći promjenjivo do pretežno oblačno."
+    "Vremenska prognoza za sljedeća 24 sata, vrijedi do: 28.12.2026 u 12 sati",
+    "Još u početku pa ponovno sutra prema sredini dana tiho ili uglavnom NW, uz obalu i NE vjetar 4-14 čvorova. Prema kraju dana NE vjetar u jačanju na 12-24, podno Velebita i do 40 čvorova. More u jačanju na 2-3, u noći ponegdje 4. Vidljivost 20 km, još u početku pa ponovo u noći ponegdje moguća manja od 1 km zbog magle. Promjenjivo oblačno, u noći mjestimice moguća kiša.",
+    "Još u početku tiho ili uglavnom NW, uz obalu i NE vjetar 4-14 čvorova. Prema kraju dana NE vjetar 6-16, mjestimice do 20 čvorova. More 2-3, u noći na otvorenom ponegdje 4. Vidljivost 20 km. Pretežno vedro, prema kraju dana postupno naoblačenje, na otvorenom moru u noći mjestimice moguća kiša.",
+    "Tiho ili NW, uz obalu i NE do 12, u noći NE do 16 čvorova. More 2-3. Vidljivost 20 km. Pretežno vedro, prema kraju dana postupno naoblačenje."
   ],
   "croatia_forecast_text": []
 }
