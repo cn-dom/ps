@@ -1,6 +1,6 @@
 {
   "source": "DHMZ",
-  "updated_at": "2026-12-28T11:39:36.984552+00:00",
+  "updated_at": "2026-12-28T22:33:26.149407+00:00",
   "warnings": [
     {
       "day": "today",
@@ -414,6 +414,16 @@
     },
     {
       "day": "day_after_tomorrow",
+      "event": "Žuto upozorenje za vjetar",
+      "description": "Mjestimice jako jugo. Najjači udari vjetra 35-40 čvorova  (65-75 km/h)",
+      "severity": "Moderate",
+      "urgency": "Future",
+      "areas": [
+        "Južna Dalmacija"
+      ]
+    },
+    {
+      "day": "day_after_tomorrow",
       "event": "Yellow wind warning",
       "description": "Locally strong SE wind. Maximum wind gusts 35-40 knots (65-75 km/h)",
       "severity": "Moderate",
@@ -451,25 +461,35 @@
       "areas": [
         "Middle Dalmatia region"
       ]
+    },
+    {
+      "day": "day_after_tomorrow",
+      "event": "Yellow wind warning",
+      "description": "Locally strong SE wind. Maximum wind gusts 35-40 knots (65-75 km/h)",
+      "severity": "Moderate",
+      "urgency": "Future",
+      "areas": [
+        "South Dalmatia region"
+      ]
     }
   ],
   "rainfall_text": [],
   "adriatic_text": [
-    "Izvješće Službe Pomorskog meteorološkog centra Split DHMZ-a dana 28.12.2026. u 12 sati",
-    "Tijekom noći i jutra na sjevernom Jadranu moguća je magla.",
+    "Izvješće Službe Pomorskog meteorološkog centra Split DHMZ-a dana 28.12.2026. u 19 sati",
+    "Na sjevernom i dijelu srednjeg Jadrana moguća je magla i to uglavnom tijekom noći i jutra.",
     "Sa sjeverozapada se prema Jadranu pruža anticiklonalni greben.",
     "Vremenska prognoza za Jadran za prvih 12 sati",
-    "Sjeverozapadni vjetar 4-12, na sjevernom i srednjem, u noći i na južnom Jadranu do 16 čvorova, prema kraju dana i u noći na sjevernom i dijelu srednjeg Jadrana će oslabiti. More 2-3, tijekom noći na sjevernom i djelu srednjeg u smirivanju na 1-2. Vidljivost 10-20 km, tijekom noći na sjevernom Jadranu moguća je manja od 1 km zbog magle. Pretežno vedro, ponegdje uz umjerenu naoblaku.",
-    "Na otvorenome moru tiho ili slab, na južnom, još u početku i na dijelu srednjeg samo ponegdje umjeren sjeverozapadni vjetar. Uz obalu uglavnom tiho samo ponegdje na južnom Jadrana slaba bura. More mirno ili malo valovito, na otvorenome moru južnog, još u noći i na dijelu srednjeg Jadrana malo do umjereno valovito. Pretežno vedro, na sjevernom Jadranu ponegdje uz umjerenu naoblaku moguća je sumaglica ili magla."
+    "Sjeverozapadni vjetar 4-14 čvorova, na sjevernom i dijelu srednjeg Jadrana će postupno sasvim oslabiti. More 2-3, na sjevernom i većem djelu srednjeg u smirivanju na 1-2. Vidljivost 10-20 km, na sjevernom i dijelu srednjeg Jadrana moguća je manja od 1 km zbog magle. Pretežno vedro, ponegdje uz umjerenu naoblaku.",
+    "Na otvorenome moru tiho ili slab, na južnom, još u početku i na dijelu srednjeg samo ponegdje umjeren sjeverozapadni vjetar. Uz obalu uglavnom tiho samo još ujutro ponegdje na južnom Jadrana slaba bura. More mirno ili malo valovito, još ujutro na otvorenome moru južnog i manjeg dijela srednjeg Jadrana malo do umjereno valovito. Pretežno vedro, na sjevernom i dijelu srednjeg Jadrana ponegdje uz umjerenu naoblaku moguća je sumaglica ili magla i to uglavnom ujutro i u noći."
   ],
   "sailors_text": [
-    "VREMENSKO IZVJEŠĆE, dan 28.12.2026 u 12:00 sati",
-    "Tijekom noći i jutra na sjevernom Jadranu moguća je magla.",
+    "VREMENSKO IZVJEŠĆE, dan 28.12.2026 u 18:00 sati",
+    "Na sjevernom i dijelu srednjeg Jadrana moguća je magla i to uglavnom tijekom noći i jutra.",
     "Sa sjeverozapada se prema Jadranu pruža anticiklonalni greben.",
-    "Vremenska prognoza za sljedeća 24 sata, vrijedi do: 29.12.2026 u 12 sati",
-    "Vjetar NW 6-16 čvorova, prema kraju dana i u noći će sasvim oslabiti. Tijekom noći i jutra uglavnom tiho ili vjetar promjenjiva smjera 4-8 čvorova. More 2-3, u noći u smirivanju na 1-2. Vidljivost 10-20 km, tijekom noći i jutra moguća manja od 1 km zbog magle. Promjenjivo oblačno, sredinom dana djelomično razvedravanje.",
-    "Vjetar NW 6-16 čvorova, tijekom noći će na sjevernom dijelu područja i duž obale, a sutra i drugdje sasvim oslabiti. Sutra uglavnom tiho ili vjetar promjenjiva smjera 4-8 čvorova. More 2-3, u noći u smirivanju na 1-2 i to prvo na sjevernom djelu i duž obale. Vidljivost 10-20 km, tijekom noći i jutra na sjevernom dijelu područja moguća oko 4 km zbog sumaglice. Pretežno vedro, ponegdje uz umjerenu naoblaku.",
-    "Vjetar NW 4-12, od sredine noći i do 16 čvorova, sutra prema sredini dana na sjevernom dijelu područja će oslabiti. Tijekom noći i jutra duž obale tiho ili NE vjetar 4-14 čvorova. More 2-3. Vidljivost 10-20 km.Pretežno vedro, ponegdje uz umjerenu naoblaku."
+    "Vremenska prognoza za sljedeća 24 sata, vrijedi do: 29.12.2026 u 18 sati",
+    "Još u prvom dijelu noći NW vjetar 4-14 čvorova, zatim uglavnom tiho ili vjetar promjenjiva smjera 4-8 čvorova. More 1-2, još u početku ponegdje na otvorenom 2-3. Vidljivost 10-20 km, tijekom noći i jutra moguća manja od 1 km zbog magle. Pretežno vedro, ponegdje uz umjerenu naoblaku.",
+    "Vjetar NW 4-14 čvorova, tijekom noći će na sjevernom dijelu područja i duž obale, a do jutra i drugdje sasvim oslabiti. Sutra danju uglavnom tiho ili vjetar promjenjiva smjera 4-8 čvorova. More 2-3, postupno u smirivanju na 1-2 i to prvo na sjevernom djelu i duž obale. Vidljivost 10-20 km, tijekom noći i jutra na sjevernom dijelu područja moguća manja od 1 km zbog magle. Pretežno vedro, ponegdje uz umjerenu naoblaku.",
+    "Vjetar NW, uz obalu i NE 4-12, ponegdje i do 16 čvorova, sutra prema sredini dana na sjevernom i srednjem dijelu područja će sasvim oslabiti. More 2-3, sutra u smirivanju na 1-2. Vidljivost 10-20 km. Pretežno vedro, ponegdje uz umjerenu naoblaku."
   ],
   "croatia_forecast_text": []
 }
