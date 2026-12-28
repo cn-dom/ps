@@ -1,7 +1,7 @@
 {
   "source": "Hrvatska povijesna referenca",
   "source_url": "https://www.index.hr/kalendar",
-  "updated_at": "2026-12-27T10:32:23.596Z",
+  "updated_at": "2026-12-28T11:56:41.580Z",
   "dates": {
     "01-01": {
       "date": "01-01",
@@ -201,7 +201,7 @@
         },
         {
           "year": 1944,
-          "text": "Zaključena Bujanska konferencija Rezolucijom kojom se Kosovu priznaje pravo na samoopredeljenje do otcjepljenja i Albancima ostvarivanje njihove vjekovne želje za ujedinjenje s Albanijom."
+          "text": "Zaključena Bujanska konferencija Rezolucijom kojom se Kosovu priznaje pravo na samoopredeljenje do odcjepljenja i Albancima ostvarivanje njihove vjekovne želje za ujedinjenje s Albanijom."
         },
         {
           "year": 1959,
@@ -2410,30 +2410,9 @@
     },
     "02-17": {
       "date": "02-17",
-      "source": "Hrvatska Wikipedija",
-      "source_url": "https://hr.wikipedia.org/",
-      "events": [
-        {
-          "year": 1854,
-          "text": "Britanija je priznala nezavisnost Slobodne Države Oranje u današnjoj Provinciji Slobodna Država, Južna Afrika"
-        },
-        {
-          "year": 1895,
-          "text": "Balet Labuđe jezero prvi je put izveden u cijelosti s glazbom Čajkovskog u Sankt Peterburgu, Rusija"
-        },
-        {
-          "year": 1960,
-          "text": "The Everly Brothers potpisuju milijun dolara vrijedan ugovor s izdavačkom kućom Warner Brothers Recordsom (izvorno samo filmskom kompanijom, dok nije postala veliki multimedijalni konglomerat)."
-        },
-        {
-          "year": 2008,
-          "text": "Kosovo proglasilo neovisnost od Srbije."
-        },
-        {
-          "year": 2024,
-          "text": "Hrvatska vaterpolska reprezentacija osvojila Svjetsko prvenstvo u Dohi 2024. pobjedom nad Italijom rezultatom 15:13."
-        }
-      ]
+      "source": "PatriaSoul",
+      "source_url": "https://patriasoul.github.io/Patriasoul-portal-v2/",
+      "events": []
     },
     "02-18": {
       "date": "02-18",
@@ -7143,12 +7122,8 @@
           "text": "Mariner 4 napravio prve slike Marsa izbliza DANA 14. srpnja 1965. ameri&#x10D;ka svemirska sonda Mariner 4 ispisala je jednu od najva&#x17E;nijih stranica povijesti istra&#x17E;ivanja svemira."
         },
         {
-          "year": 1889,
-          "text": "Čovjek koji je ispisao najgore stranice hrvatske povijesti"
-        },
-        {
-          "year": 1889,
-          "text": "1959."
+          "year": 1918,
+          "text": "Legendarni redatelj koji je ogolio ljudsku dušu na filmskom platnu"
         },
         {
           "year": 1918,
@@ -7157,6 +7132,10 @@
         {
           "year": 1913,
           "text": "2006."
+        },
+        {
+          "year": 1889,
+          "text": "1959."
         },
         {
           "year": 1881,
@@ -10460,12 +10439,12 @@
           "text": "2021."
         },
         {
-          "year": 2024,
-          "text": "2024."
-        },
-        {
           "year": 2023,
           "text": "2023."
+        },
+        {
+          "year": 2024,
+          "text": "2024."
         }
       ]
     },
@@ -14275,6 +14254,14 @@
       "source": "Index Kalendar",
       "source_url": "https://www.index.hr/kalendar?datum=2812",
       "events": [
+        {
+          "year": 1895,
+          "text": "Početak filmske industrije"
+        },
+        {
+          "year": 1956,
+          "text": "Misterij smrti sestara Grimes, obožavateljica Elvisa Presleyja TRI DANA nakon Bo&#x17E;i&#x107;a 1956. godine, 15-godi&#x161;nja Barbara Grimes i njezina 12-godi&#x161;nja sestra Patricia napustile su obiteljski dom u Chicagu kako bi u obli&#x17E;njem kinu pogledale film Love Me Tender."
+        },
         {
           "year": 713,
           "text": "Pipin Mali svrgnuo je kralja u Franačkoj nakon što mu je papa to odobrio"
