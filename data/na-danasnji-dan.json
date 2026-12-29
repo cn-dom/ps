@@ -1,7 +1,7 @@
 {
   "source": "Hrvatska povijesna referenca",
   "source_url": "https://www.index.hr/kalendar",
-  "updated_at": "2026-12-28T11:56:41.580Z",
+  "updated_at": "2026-12-29T11:22:07.590Z",
   "dates": {
     "01-01": {
       "date": "01-01",
@@ -2410,9 +2410,30 @@
     },
     "02-17": {
       "date": "02-17",
-      "source": "PatriaSoul",
-      "source_url": "https://patriasoul.github.io/Patriasoul-portal-v2/",
-      "events": []
+      "source": "Hrvatska Wikipedija",
+      "source_url": "https://hr.wikipedia.org/",
+      "events": [
+        {
+          "year": 1854,
+          "text": "Britanija je priznala nezavisnost Slobodne Države Oranje u današnjoj Provinciji Slobodna Država, Južna Afrika"
+        },
+        {
+          "year": 1895,
+          "text": "Balet Labuđe jezero prvi je put izveden u cijelosti s glazbom Čajkovskog u Sankt Peterburgu, Rusija"
+        },
+        {
+          "year": 1960,
+          "text": "The Everly Brothers potpisuju milijun dolara vrijedan ugovor s izdavačkom kućom Warner Brothers Recordsom (izvorno samo filmskom kompanijom, dok nije postala veliki multimedijalni konglomerat)."
+        },
+        {
+          "year": 2008,
+          "text": "Kosovo proglasilo neovisnost od Srbije."
+        },
+        {
+          "year": 2024,
+          "text": "Hrvatska vaterpolska reprezentacija osvojila Svjetsko prvenstvo u Dohi 2024. pobjedom nad Italijom rezultatom 15:13."
+        }
+      ]
     },
     "02-18": {
       "date": "02-18",
@@ -6805,12 +6826,8 @@
           "text": "Početak rata između Kine i Japana TENZIJE izme&#x111;u Kine i Japana traju ve&#x107; od kraja Prvog svjetskog rata, no nakon &#x161;to je Japan okupirao Mand&#x17E;uriju 1931. godine odnosi su jedva postojali."
         },
         {
-          "year": 1893,
-          "text": "Najutjecajniji hrvatski književnik ostavio iza sebe 200 djela"
-        },
-        {
-          "year": 1893,
-          "text": "1981."
+          "year": 1940,
+          "text": "Školu nije završio zbog bolesti, a onda je postao najpoznatiji bubnjar na svijetu"
         },
         {
           "year": 1940,
@@ -6819,6 +6836,10 @@
         {
           "year": 1880,
           "text": "Otto Frederick Rohwedder"
+        },
+        {
+          "year": 1949,
+          "text": "2024."
         },
         {
           "year": 2014,
@@ -14255,8 +14276,12 @@
       "source_url": "https://www.index.hr/kalendar?datum=2812",
       "events": [
         {
+          "year": 2020,
+          "text": "Potres razorio Baniju"
+        },
+        {
           "year": 1895,
-          "text": "Početak filmske industrije"
+          "text": "Početak filmske industrije PRVA javna filmska projekcija bra&#x107;e Lumi&#xE8;re 1895. godine u Parizu postavila je temelje kinematografije i zauvijek promijenila povijest zabave."
         },
         {
           "year": 1956,
@@ -14310,20 +14335,20 @@
           "text": "Teksas postao dio SAD-a TEKSAS nije oduvijek bio dio SAD-a. Njegov put do ameri&#x10D;ke savezne dr&#x17E;ave bio je dug, krvav i politi&#x10D;ki vrlo slo&#x17E;en."
         },
         {
-          "year": 1929,
-          "text": "Od sirotišta do luksuza: Život i utjecaj Wilhelma Maybacha"
+          "year": 1981,
+          "text": "Najutjecajniji hrvatski književnik ostavio iza sebe 200 djela"
         },
         {
           "year": 1710,
           "text": "1749."
         },
         {
-          "year": 1929,
-          "text": "1929."
-        },
-        {
           "year": 1981,
           "text": "1981."
+        },
+        {
+          "year": 1929,
+          "text": "1929."
         },
         {
           "year": 2022,
