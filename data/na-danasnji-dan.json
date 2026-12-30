@@ -1,7 +1,7 @@
 {
   "source": "Hrvatska povijesna referenca",
   "source_url": "https://www.index.hr/kalendar",
-  "updated_at": "2026-12-29T11:22:07.590Z",
+  "updated_at": "2026-12-30T10:57:46.575Z",
   "dates": {
     "01-01": {
       "date": "01-01",
@@ -2437,9 +2437,18 @@
     },
     "02-18": {
       "date": "02-18",
-      "source": "PatriaSoul",
-      "source_url": "https://patriasoul.github.io/Patriasoul-portal-v2/",
-      "events": []
+      "source": "Hrvatska Wikipedija",
+      "source_url": "https://hr.wikipedia.org/",
+      "events": [
+        {
+          "year": 1358,
+          "text": "U Zadru sklopljen glasoviti Zadarski mir između Mletačke Republike i ugarsko-hrvatskog kralja Ludovika I. Anžuvinca kojim su se Mlečani odrekli Dalmacije."
+        },
+        {
+          "year": 2008,
+          "text": "Afganistan postao prva država koja je priznala nezavisnost Kosova."
+        }
+      ]
     },
     "02-19": {
       "date": "02-19",
@@ -3808,12 +3817,8 @@
           "text": "Kralj Jeruzalema Konrad od Montferrata ubijen na ulici KONRAD od Montferrata bio je jedan od onih srednjovjekovnih likova &#x10D;iji &#x17E;ivot zvu&#x10D;i kao politi&#x10D;ki triler: talijanski plemi&#x107;, ratnik, diplomat, branitelj Tira, suparnik mo&#x107;nika i &#x10D;ovjek koji je u jednom trenutku izgledao kao najbolja nada kri&#x17E;arskog Jeruzalema."
         },
         {
-          "year": 1937,
-          "text": "Bio je brutalni diktator, na kraju je obješen. Zadnje riječi bile su mu o Alahu"
-        },
-        {
-          "year": 1937,
-          "text": "2006."
+          "year": 1916,
+          "text": "Posvađao se s Ferrarijem i iz inata stvorio legendu"
         },
         {
           "year": 1916,
@@ -3822,6 +3827,10 @@
         {
           "year": 1981,
           "text": "Jessica Alba"
+        },
+        {
+          "year": 1974,
+          "text": "Pen&#xE9;lope Cruz"
         },
         {
           "year": 1918,
@@ -4278,8 +4287,8 @@
           "text": "Franco Baresi"
         },
         {
-          "year": 1932,
-          "text": "1970."
+          "year": 1926,
+          "text": "David Attenborough"
         },
         {
           "year": 1880,
@@ -13320,40 +13329,28 @@
     },
     "12-04": {
       "date": "12-04",
-      "source": "Index Kalendar",
-      "source_url": "https://www.index.hr/kalendar?datum=0412",
+      "source": "Hrvatska Wikipedija",
+      "source_url": "https://hr.wikipedia.org/",
       "events": [
         {
+          "year": 1154,
+          "text": "Nikolas Breakspear postao je papa pod imenom Hadrijan IV., prvi i do danas jedini Englez na tom položaju. On je godinu dana kasnije okrunio Fridrika I. Barbarossu za rimsko-njemačkog cara, ali je ubrzo došao s njim u konflikt, kad je Friedrik pokušao ojačati svoju moć u odnosu na Rim."
+        },
+        {
+          "year": 1918,
+          "text": "Šef policije Grga Budislav Angjelinović, [http://arhiv.slobodnadalmacija.hr/20000621/novosti3.htm Slobodna Dalmacija] Dr. Grga Budislav Angjelinović: Ja se svojim krvavim rukama ponosim, 21. i 22. lipnja 2000. zabranio izlaženje pravaškom dnevnom listu Hrvatska."
+        },
+        {
+          "year": 1944,
+          "text": "Nakon jednomjesečnih borbi, postrojbe partizanskog 8. dalmatinskog korpusa oslobodile Knin, čime je završena Kninska operacija i oslobođena južna Hrvatska."
+        },
+        {
           "year": 2005,
-          "text": "Hrvatski tenisaši osvajaju Davis Cup"
-        },
-        {
-          "year": 1872,
-          "text": "Pronađen brod Mary Celeste MARY Celeste jedan je od najpoznatijih pomorskih misterija"
-        },
-        {
-          "year": 1534,
-          "text": "Sulejman Veličanstveni osvojio Bagdad KRAJEM 1534. godine osmanski sultan Sulejman Veli&#x10D;anstveni osvojio je Bagdad, nekada&#x161;nju prijestolnicu Abasidskog Kalifata i jedno od najva&#x17E;nijih sredi&#x161;ta islamskog svijeta."
-        },
-        {
-          "year": 1893,
-          "text": "Pisao je u raznim novinama, išao ratovati u Španjolsku, ali život je završio tragično"
-        },
-        {
-          "year": 1893,
-          "text": "1941."
-        },
-        {
-          "year": 1963,
-          "text": "Sergej Bubka"
-        },
-        {
-          "year": 1892,
-          "text": "1975."
+          "text": "Hrvatska teniska reprezenatacija osvojila Davis Cup. U dramatičnom finalu u Bratislavi, Hrvatska je pobijedila Slovačku s 3:2 i po prvi puta u povijesti osvojila Davis Cup."
         },
         {
           "year": 2011,
-          "text": "2011."
+          "text": "parlamentarni izbori u Hrvatskoj"
         }
       ]
     },
@@ -14335,6 +14332,10 @@
           "text": "Teksas postao dio SAD-a TEKSAS nije oduvijek bio dio SAD-a. Njegov put do ameri&#x10D;ke savezne dr&#x17E;ave bio je dug, krvav i politi&#x10D;ki vrlo slo&#x17E;en."
         },
         {
+          "year": 1973,
+          "text": "Na današnji dan otvorena je jedna od najpoznatijih hrvatskih koncertnih dvorana NA DANA&#x160;NJI dan 1973. otvorena je dvorana Lisinski, kulturno sredi&#x161;te koje je tijekom desetlje&#x107;a ugostilo brojne doma&#x107;e i svjetske glazbene zvijezde."
+        },
+        {
           "year": 1981,
           "text": "Najutjecajniji hrvatski književnik ostavio iza sebe 200 djela"
         },
@@ -14362,20 +14363,24 @@
       "source_url": "https://www.index.hr/kalendar?datum=3012",
       "events": [
         {
-          "year": 534,
-          "text": "Stupa na snagu Justinijanov kodeks"
+          "year": 1916,
+          "text": "Krunidba Karla I., zadnjeg kralja Austro-Ugarske Monarhije"
         },
         {
-          "year": 1916,
-          "text": "Krunidba Karla I., zadnjeg kralja Austro-Ugarske Monarhije KARLO I. od Austrije bio je posljednji vladar Austro-Ugarske Monarhije, koji je vladao od 1916. do 1918. godine."
+          "year": 534,
+          "text": "Stupa na snagu Justinijanov kodeks JUSTINIJANOV kodeks jedan je od najva&#x17E;nijih dokumenata za povijest prava."
         },
         {
           "year": 1460,
           "text": "Bitka kod Wakefielda BITKA kod Wakefielda, vo&#x111;ena 30. prosinca 1460. godine u sjevernoj Engleskoj, jedna je od klju&#x10D;nih i najkrvavijih epizoda Ratova dviju ru&#x17E;a - dugotrajnog dinasti&#x10D;kog sukoba izme&#x111;u ku&#x107;a York i Lancaster za englesko prijestolje."
         },
         {
-          "year": 1975,
-          "text": "Najvećem ikada karijeru su uništili s*ks-skandali"
+          "year": 1916,
+          "text": "Rusija se raspadala, a čudan čovjek imao je vlast. Jedva su ga ubili"
+        },
+        {
+          "year": 1851,
+          "text": "1929."
         },
         {
           "year": 1975,
@@ -14384,10 +14389,6 @@
         {
           "year": 1937,
           "text": "2019."
-        },
-        {
-          "year": 1851,
-          "text": "1929."
         },
         {
           "year": 1916,
