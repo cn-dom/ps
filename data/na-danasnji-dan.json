@@ -1,7 +1,7 @@
 {
   "source": "Hrvatska povijesna referenca",
   "source_url": "https://www.index.hr/kalendar",
-  "updated_at": "2026-12-30T10:57:46.575Z",
+  "updated_at": "2026-12-31T11:18:18.992Z",
   "dates": {
     "01-01": {
       "date": "01-01",
@@ -2266,38 +2266,9 @@
     },
     "02-13": {
       "date": "02-13",
-      "source": "Hrvatska Wikipedija",
-      "source_url": "https://hr.wikipedia.org/",
-      "events": [
-        {
-          "year": 1358,
-          "text": "Potpisan Zadarski mir kojim je hrvatsko-ugarski kralj Ludovik I. Anžuvinac porazio Mletke i vratio Zadar pod svoje okrilje."
-        },
-        {
-          "year": 1880,
-          "text": "Thomas Edison promatrao je Edisonov učinak, koji je kasnije oblikovao osnovu dioda vakuumskih cijevi Johna Ambrosea Fleminga."
-        },
-        {
-          "year": 1881,
-          "text": "Hubertine Auclert, vođa francuskih sufražetkinja u Parizu, pokrenula je feminističke novine La Citoyenne."
-        },
-        {
-          "year": 1911,
-          "text": "Osnovan HNK Hajduk Split."
-        },
-        {
-          "year": 1945,
-          "text": "Saveznici su započeli s bombardiranjem Dresdena (grad na istoku Njemačke) u kojem je poginulo ljudi."
-        },
-        {
-          "year": 1970,
-          "text": "Švicarski pisac popularne fantastike Erich von Däniken osuđen je zbog prijevara na tri i pol godine zatvora."
-        },
-        {
-          "year": 2001,
-          "text": "potres u Salvadoru, 315 žrtava."
-        }
-      ]
+      "source": "PatriaSoul",
+      "source_url": "https://patriasoul.github.io/Patriasoul-portal-v2/",
+      "events": []
     },
     "02-14": {
       "date": "02-14",
@@ -2452,9 +2423,78 @@
     },
     "02-19": {
       "date": "02-19",
-      "source": "PatriaSoul",
-      "source_url": "https://patriasoul.github.io/Patriasoul-portal-v2/",
-      "events": []
+      "source": "Hrvatska Wikipedija",
+      "source_url": "https://hr.wikipedia.org/",
+      "events": [
+        {
+          "year": 1291,
+          "text": "Potpisan sporazum iz Tarascona."
+        },
+        {
+          "year": 1594,
+          "text": "Sigismund III., kralj Poljsko-litavske Unije, okrunjen je za kralja Švedske."
+        },
+        {
+          "year": 1674,
+          "text": "Treći englesko-nizozemski rat završio je potpisivanjem Westminsterskog sporazuma."
+        },
+        {
+          "year": 1826,
+          "text": "Rodio se Matija Mesić, povjesničar i prvi rektor zagrebačkog sveučilišta."
+        },
+        {
+          "year": 1910,
+          "text": "Manchester United odigrao prvu utakmicu na Old Traffordu."
+        },
+        {
+          "year": 1935,
+          "text": "Sibinjske žrtve; u sibinjskom kraju režim Kraljevine Jugoslavije ubio hrvatske seljake."
+        },
+        {
+          "year": 1939,
+          "text": "Talijanske vojne jedinice u Adis Abebi počinile masakr u znak odmazde zbog neuspjelog atentata na potkralja maršala Grazianija."
+        },
+        {
+          "year": 1942,
+          "text": "Zračni napadi na Darwin, glavni grad Sjevernog Teritorija, Australija uništili su 242 bombardera i lovaca japanske carske mornarice."
+        },
+        {
+          "year": 1942,
+          "text": "Potpisana je U.S. Executive Order 9066, odobrivši premještaj i zatvaranje 112.000 japanskih Amerikanaca."
+        },
+        {
+          "year": 1945,
+          "text": "Započela bitka za Iwo Jimu."
+        },
+        {
+          "year": 1982,
+          "text": "Probni let Boeinga 757."
+        },
+        {
+          "year": 1986,
+          "text": "U okviru sovjetskog svemirskog programa lansirana je svemirska postaja Mir, prva dugoročna istraživačka postaja u svemiru."
+        },
+        {
+          "year": 1990,
+          "text": "osnovan Istarski demokratski sabor."
+        },
+        {
+          "year": 1996,
+          "text": "Institut za suvremenu povijest postao dio Hrvatskog instituta za povijest."
+        },
+        {
+          "year": 1999,
+          "text": "Posljednji koncert Animatora u klubu Kulušić."
+        },
+        {
+          "year": 2002,
+          "text": "Objavljen album Don't Worry About Me Joeyja Ramonea."
+        },
+        {
+          "year": 2020,
+          "text": "Zoran Milanović prisegnuo za Predsjednika Republike Hrvatske."
+        }
+      ]
     },
     "02-20": {
       "date": "02-20",
@@ -4782,36 +4822,92 @@
     },
     "05-21": {
       "date": "05-21",
-      "source": "Index Kalendar",
-      "source_url": "https://www.index.hr/kalendar?datum=2105",
+      "source": "Hrvatska Wikipedija",
+      "source_url": "https://hr.wikipedia.org/",
       "events": [
         {
-          "year": 878,
-          "text": "Opsada Sirakuze"
+          "year": 879,
+          "text": "Papa Ivan VIII. na misi je blagoslovio kneza Branimira, hrvatski narod i zemlju."
         },
         {
           "year": 1502,
-          "text": "Otkriven otok Sveta Helena OTOK Sveta Helena, smje&#x161;ten u Ju&#x17E;nom Atlantskom oceanu, jedan je od najizoliranijih otoka na svijetu, udaljen oko 2800 km od obale Angole i 4000 km od obale Brazila."
+          "text": "Portugalci otkrili nenaseljen otok Sveta Helena u južnom Atlantskom oceanu"
         },
         {
-          "year": 1999,
-          "text": "Počeo se prikazivati Notting Hill 21. SVIBNJA 1999. godine Julia Robert i Hugh Grant osvojili su srca gledatelja diljem svijeta."
+          "year": 1871,
+          "text": "Francuska je vojska upala u Parišku komunu i slomila je nakon tjedan dana uličnih borba"
         },
         {
-          "year": 1980,
-          "text": "U kina stigao Star Wars: Episode V – The Empire Strikes Back ZVJEZDANI ratovi: Epizoda V &#x2013; Carstvo uzvra&#x107;a udarac (engl. Star Wars: Episode V &#x2013; The Empire Strikes Back), drugi film u originalnoj trilogiji Zvjezdanih ratova, premijerno je prikazan 21. svibnja 1980. u Sjedinjenim Ameri&#x10D;kim Dr&#x17E;avama."
+          "year": 1894,
+          "text": "srpski kralj Aleksandar Obrenović ukinio liberalni ustav iz 1888. godine"
         },
         {
-          "year": 1471,
-          "text": "Majstor detalja iz Nürnberga koji je spajao gotiku i renesansu"
+          "year": 1904,
+          "text": "u Parizu osnovana FIFA, svjetska nogometna federacija"
         },
         {
-          "year": 1471,
-          "text": "1528."
+          "year": 1908,
+          "text": "u Chicagu prvi puta u povijesti prikazan horor film (Dr Jekyll i Mr Hyde), kao snimka kazališnog komada u jednom činu"
         },
         {
-          "year": 1775,
-          "text": "1840."
+          "year": 1925,
+          "text": "u Kanadi dopuštena prodaja piva"
+        },
+        {
+          "year": 1927,
+          "text": "Charles Lindbergh sletio je u Parizu i tako postao prvi čovjek koji je sam preletio Atlantski ocean"
+        },
+        {
+          "year": 1932,
+          "text": "Amelia Earhart sletjela je u Irsku i tako postala prva žena koja je sama preletjela Atlantski ocean"
+        },
+        {
+          "year": 1934,
+          "text": "u mjestu Oskalosa u SAD-u prvi put mještanima uzeti otisci prstiju"
+        },
+        {
+          "year": 1937,
+          "text": "na komadu leda koji pluta u Arktičkom oceanu izgrađena je sovjetska istraživačka stanica i prva je takve vrste"
+        },
+        {
+          "year": 1945,
+          "text": "uhvaćen Heinrich Himmler, njemački ratni zločinac"
+        },
+        {
+          "year": 1956,
+          "text": "prva detonacija hidrogenske bombe iznad Bikinija"
+        },
+        {
+          "year": 1958,
+          "text": "uvodi se automatsko biranje telefonskih brojeva, britanska kraljica svečano je obavila prvi automatski telefonski poziv u Britaniji"
+        },
+        {
+          "year": 1972,
+          "text": "Laszlo Toth, australski geolog vandalizirao Michelangelovu Pietu"
+        },
+        {
+          "year": 1977,
+          "text": "više od 300 ljudi nastradalo u požaru u robnoj kući u Bruxellesu"
+        },
+        {
+          "year": 1982,
+          "text": "iskrcaj britanskih postrojbi na Falklandske otoke"
+        },
+        {
+          "year": 1988,
+          "text": "Zagrebački punk rock sastav Hladno pivo u Kumrovcu održao prvi koncert"
+        },
+        {
+          "year": 1992,
+          "text": "američki Senat donio zakon kojim se SR Jugoslaviji uskraćuje svaka pomoć zbog agresije na Hrvatsku i BiH"
+        },
+        {
+          "year": 2003,
+          "text": "snažan potres (6,8 stupnjeva) pogodio je Alžir u kojem je poginulo oko 2000 ljudi"
+        },
+        {
+          "year": 2006,
+          "text": "crnogorski glasači na referendumu o neovisnosti Crne Gore izglasali neovisnost od Srbije."
         }
       ]
     },
@@ -13329,28 +13425,40 @@
     },
     "12-04": {
       "date": "12-04",
-      "source": "Hrvatska Wikipedija",
-      "source_url": "https://hr.wikipedia.org/",
+      "source": "Index Kalendar",
+      "source_url": "https://www.index.hr/kalendar?datum=0412",
       "events": [
         {
-          "year": 1154,
-          "text": "Nikolas Breakspear postao je papa pod imenom Hadrijan IV., prvi i do danas jedini Englez na tom položaju. On je godinu dana kasnije okrunio Fridrika I. Barbarossu za rimsko-njemačkog cara, ali je ubrzo došao s njim u konflikt, kad je Friedrik pokušao ojačati svoju moć u odnosu na Rim."
-        },
-        {
-          "year": 1918,
-          "text": "Šef policije Grga Budislav Angjelinović, [http://arhiv.slobodnadalmacija.hr/20000621/novosti3.htm Slobodna Dalmacija] Dr. Grga Budislav Angjelinović: Ja se svojim krvavim rukama ponosim, 21. i 22. lipnja 2000. zabranio izlaženje pravaškom dnevnom listu Hrvatska."
-        },
-        {
-          "year": 1944,
-          "text": "Nakon jednomjesečnih borbi, postrojbe partizanskog 8. dalmatinskog korpusa oslobodile Knin, čime je završena Kninska operacija i oslobođena južna Hrvatska."
-        },
-        {
           "year": 2005,
-          "text": "Hrvatska teniska reprezenatacija osvojila Davis Cup. U dramatičnom finalu u Bratislavi, Hrvatska je pobijedila Slovačku s 3:2 i po prvi puta u povijesti osvojila Davis Cup."
+          "text": "Hrvatski tenisaši osvajaju Davis Cup"
+        },
+        {
+          "year": 1872,
+          "text": "Pronađen brod Mary Celeste MARY Celeste jedan je od najpoznatijih pomorskih misterija"
+        },
+        {
+          "year": 1534,
+          "text": "Sulejman Veličanstveni osvojio Bagdad KRAJEM 1534. godine osmanski sultan Sulejman Veli&#x10D;anstveni osvojio je Bagdad, nekada&#x161;nju prijestolnicu Abasidskog Kalifata i jedno od najva&#x17E;nijih sredi&#x161;ta islamskog svijeta."
+        },
+        {
+          "year": 1893,
+          "text": "Pisao je u raznim novinama, išao ratovati u Španjolsku, ali život je završio tragično"
+        },
+        {
+          "year": 1893,
+          "text": "1941."
+        },
+        {
+          "year": 1963,
+          "text": "Sergej Bubka"
+        },
+        {
+          "year": 1892,
+          "text": "1975."
         },
         {
           "year": 2011,
-          "text": "parlamentarni izbori u Hrvatskoj"
+          "text": "2011."
         }
       ]
     },
@@ -14375,6 +14483,10 @@
           "text": "Bitka kod Wakefielda BITKA kod Wakefielda, vo&#x111;ena 30. prosinca 1460. godine u sjevernoj Engleskoj, jedna je od klju&#x10D;nih i najkrvavijih epizoda Ratova dviju ru&#x17E;a - dugotrajnog dinasti&#x10D;kog sukoba izme&#x111;u ku&#x107;a York i Lancaster za englesko prijestolje."
         },
         {
+          "year": 1865,
+          "text": "Od teškog djetinjstva do Nobelove nagrade: Život autora Knjige o džungli NA DANA&#x160;NJI dan ro&#x111;en je Rudyard Kipling, najmla&#x111;i knji&#x17E;evni nobelovac &#x10D;ija &#x201E;Knjiga o d&#x17E;ungli&#x201C; ve&#x107; vi&#x161;e od 130 godina osvaja generacije &#x10D;itatelja."
+        },
+        {
           "year": 1916,
           "text": "Rusija se raspadala, a čudan čovjek imao je vlast. Jedva su ga ubili"
         },
@@ -14410,16 +14522,20 @@
       "source_url": "https://www.index.hr/kalendar?datum=3112",
       "events": [
         {
-          "year": 1600,
-          "text": "Osnovana Engleska istočnoindijska kompanija"
+          "year": 1999,
+          "text": "Jeljcin dao ostavku. Na vlast došao Putin"
         },
         {
-          "year": 1999,
-          "text": "Jeljcin dao ostavku. Na vlast došao Putin BORIS Nikolajevi&#x10D; Jeljcin bio je prvi predsjednik Ruske Federacije."
+          "year": 1600,
+          "text": "Osnovana Engleska istočnoindijska kompanija ENGLESKA isto&#x10D;noindijska kompanija (East India Company) bila je jedna od najzna&#x10D;ajnijih trgova&#x10D;kih i politi&#x10D;kih institucija u povijesti."
         },
         {
           "year": 1695,
           "text": "Engleska uvela porez na prozore POREZ na prozore, jedan od najneobi&#x10D;nijih nameta u europskoj povijesti, slu&#x17E;beno je stupio na snagu 31. prosinca 1695. godine u Engleskoj."
+        },
+        {
+          "year": 1860,
+          "text": "Kraj Bachovog apsolutizma OTKAZ uru&#x10D;en Alexandru Bachu na Staru godinu 1859. ozna&#x10D;io je veliku prekretnicu u povijesti regije."
         },
         {
           "year": 1999,
@@ -14428,10 +14544,6 @@
         {
           "year": 1992,
           "text": "Ukinuta je Čehoslovačka NAKON stolje&#x107;a provedenog u istoj dr&#x17E;avi, &#x10C;esi i Slovaci odlu&#x10D;uju se na miran razlaz."
-        },
-        {
-          "year": 1860,
-          "text": "Kraj Bachovog apsolutizma OTKAZ uru&#x10D;en Alexandru Bachu na Staru godinu 1859. ozna&#x10D;io je veliku prekretnicu u povijesti regije."
         },
         {
           "year": 406,
