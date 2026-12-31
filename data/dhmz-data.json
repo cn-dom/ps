@@ -1,6 +1,6 @@
 {
   "source": "DHMZ",
-  "updated_at": "2026-12-30T23:40:04.081459+00:00",
+  "updated_at": "2026-12-31T06:32:21.485131+00:00",
   "warnings": [
     {
       "day": "today",
@@ -645,21 +645,21 @@
   ],
   "rainfall_text": [],
   "adriatic_text": [
-    "Izvješće Službe Pomorskog meteorološkog centra Split DHMZ-a dana 30.12.2026. u 19 sati",
-    "Mjestimice udari juga i južnog, poslijepodne na sjevernom Jadranu i jugozapadnog vjetra u jačanju na 35-45 čvorova. Na sjevernom Jadranu, a sutra i drugdje su moguće nevere. Sutra je moguće more 5.",
-    "Jadranu se sa sjeverozapada približava duboka dolina s frontalnim poremećajem.",
+    "Izvješće Službe Pomorskog meteorološkog centra Split DHMZ-a dana 31.12.2026. u 06 sati",
+    "Mjestimice udari juga, južnog i jugozapadnog vjetra 35-45 čvorova. More na otvorenom srednjeg i južnog Jadrana večeras ponegdje 5. Mjestimice nevere.",
+    "Jadranu se sa sjeverozapada približava dolina s hladnom frontom.",
     "Vremenska prognoza za Jadran za prvih 12 sati",
-    "Jugo i južni vjetar u jačanju na 12-24 čvora. More 2-3, tijekom noći u jačanju na 3-4. Vidljivost 10-20 km, na krajnjem sjeveru Jadrana mjestimice manja od 4 km zbog sumaglice. Promjenjivo oblačno, na sjevernom i srednjem Jadranu ponegdje uz kišu te su na sjevernom Jadranu, a sutra i drugdje mogući i pljuskovi s grmljavinom.",
-    "Pojačano do jako, na sjevernom i srednjem Jadranu mjestimice vrlo jako jugo i južni, na sjevernom Jadranu poslijepodne i jugozapadni vjetar. More umjereno valovito i valovito, prema sredini dana na sjevernom Jadranu, a poslijepodne i drugdje moguće i jače valovito. Promjenjivo oblačno, mjestimice uz kišu ili pljuskove s grmljavinom."
+    "Jugo i južni, na sjevernom Jadranu i jugozapadni vjetar 10-20, povremeno do 26 čvorova. More 3-4. Vidljivost 10-20 km. Pretežno oblačno, povremeno uz kišu i pljuskove s grmljavinom.",
+    "Umjereno do jako jugo i južni, na sjevernom, a noćas i na otvorenom moru srednjeg Jadrana i jugozapadni vjetar. More umjereno valovito i valovito, večeras na otvorenom srednjeg i južnog Jadrana ponegdje i jače valovito. Promjenjivo do pretežno oblačno, povremeno uz kišu i pljuskove s grmljavinom."
   ],
   "sailors_text": [
-    "VREMENSKO IZVJEŠĆE, dan 30.12.2026 u 18:00 sati",
-    "Mjestimice udari SE i S, poslijepodne na sjevernom Jadranu i SW vjetra u jačanju na 35-45 čvorova. Na sjevernom Jadranu, a sutra i drugdje su moguće nevere. Sutra je moguće more 5.",
-    "Jadranu se sa sjeverozapada približava duboka dolina s frontalnim poremećajem.",
-    "Vremenska prognoza za sljedeća 24 sata, vrijedi do: 31.12.2026 u 18 sati",
-    "Vjetar SE i S, poslijepodne i SW u jačanju na 12-24, sutra 14-28 čvorova. More 2-3, tijekom noći u jačanju na 3-4, prema sredini dana moguće 5. Vidljivost 10-20 km, na sjeveru područja tijekom noći mjestimice manja od 4 km zbog sumaglice. Promjenjivo oblačno, ponegdje uz kišu, a mogući su i pljuskovi s grmljavinom.",
-    "Vjetar SE i S u jačanju na 12-24, poslijepodne na otvorenom moru mjestimice do 28 čvorova. More 2-3, tijekom noći u jačanju na 3-4, poslijepodne moguće 5. Vidljivost 10-20 km. Promjenjivo oblačno, ponegdje uz kišu, a sutra su mogući i pljuskovi s grmljavinom.",
-    "Vjetar SE i S u jačanju na 12-26 čvorova. More 2-3, tijekom noći u jačanju na 3-4, poslijepodne moguće 5. Vidljivost 10-20 km. Promjenjivo oblačno, sutra ponegdje uz kišu ili pljusak s grmljavinom."
+    "VREMENSKO IZVJEŠĆE, dan 31.12.2026 u 06:00 sati",
+    "Mjestimice udari SE, S i SW vjetra 35-45 čvorova. More na otvorenom srednjeg i južnog Jadrana večeras ponegdje 5. Mjestimice nevere.",
+    "Jadranu se sa sjeverozapada približava dolina s hladnom frontom.",
+    "Vremenska prognoza za sljedeća 24 sata, vrijedi do: 01.01.2027 u 06 sati",
+    "SW i S, uz obalu prijepodne i SE 10-20, danas povremeno do 26 čvorova. More 3-4. Vidljivost 10-20 km. Promjenjivo do pretežno oblačno, povremeno uz kišu i pljuskove s grmljavinom.",
+    "SE, na otvorenom moru i S 10-20, povremeno do 26 čvorova. Navečer i u noći S, na otvorenom i SW 10-20, povremeno do 26 čvorova. More 3-4, na otvorenom večeras 4-5. Vidljivost 10-20 km. Promjenjivo do pretežno oblačno, povremeno uz kišu i pljuskove s grmljavinom.",
+    "SE i S 10-20, povremeno do 26 čvorova. More 3-4, na otvorenom večeras 4-5. Vidljivost 10-20 km. Promjenjivo do pretežno oblačno, povremeno uz kišu i pljuskove s grmljavinom."
   ],
   "croatia_forecast_text": []
 }
