@@ -1,7 +1,7 @@
 {
   "source": "Hrvatska povijesna referenca",
   "source_url": "https://www.index.hr/kalendar",
-  "updated_at": "2026-12-31T11:18:18.992Z",
+  "updated_at": "2027-01-01T11:29:29.016Z",
   "dates": {
     "01-01": {
       "date": "01-01",
@@ -2266,9 +2266,38 @@
     },
     "02-13": {
       "date": "02-13",
-      "source": "PatriaSoul",
-      "source_url": "https://patriasoul.github.io/Patriasoul-portal-v2/",
-      "events": []
+      "source": "Hrvatska Wikipedija",
+      "source_url": "https://hr.wikipedia.org/",
+      "events": [
+        {
+          "year": 1358,
+          "text": "Potpisan Zadarski mir kojim je hrvatsko-ugarski kralj Ludovik I. Anžuvinac porazio Mletke i vratio Zadar pod svoje okrilje."
+        },
+        {
+          "year": 1880,
+          "text": "Thomas Edison promatrao je Edisonov učinak, koji je kasnije oblikovao osnovu dioda vakuumskih cijevi Johna Ambrosea Fleminga."
+        },
+        {
+          "year": 1881,
+          "text": "Hubertine Auclert, vođa francuskih sufražetkinja u Parizu, pokrenula je feminističke novine La Citoyenne."
+        },
+        {
+          "year": 1911,
+          "text": "Osnovan HNK Hajduk Split."
+        },
+        {
+          "year": 1945,
+          "text": "Saveznici su započeli s bombardiranjem Dresdena (grad na istoku Njemačke) u kojem je poginulo ljudi."
+        },
+        {
+          "year": 1970,
+          "text": "Švicarski pisac popularne fantastike Erich von Däniken osuđen je zbog prijevara na tri i pol godine zatvora."
+        },
+        {
+          "year": 2001,
+          "text": "potres u Salvadoru, 315 žrtava."
+        }
+      ]
     },
     "02-14": {
       "date": "02-14",
@@ -2354,30 +2383,9 @@
     },
     "02-16": {
       "date": "02-16",
-      "source": "Hrvatska Wikipedija",
-      "source_url": "https://hr.wikipedia.org/",
-      "events": [
-        {
-          "year": 1852,
-          "text": "U Zagrebu je održana prva sjednica Trgovačko-obrtničke komore, koja će postati Hrvatska gospodarska komora"
-        },
-        {
-          "year": 1846,
-          "text": "U Zagrebu je otvorena nova bolnica koja zamjenjuje dotadašnje ubožnice i postaje osnova današnje bolnice [http://www.kbsm.hr \"Sestre milosrdnice\"] ."
-        },
-        {
-          "year": 1904,
-          "text": "U Maksimiru u Zagrebu izmjereno 95 cm snijega koji je neprekidno padao tri dana."
-        },
-        {
-          "year": 1978,
-          "text": "Ward Christensen stvorio je CBBS, prvi računalni elektronski oglasni sustav, tijekom mećave u Chicagu"
-        },
-        {
-          "year": 2003,
-          "text": "Započeta je Wikipedija na hrvatskom jeziku. [https://hr.m.wikipedia.org/w/index.php?diff=prev&oldid=1&title=Glavna_stranica Glavna stranica] Wikipedija. Pristupljeno 10. travnja 2025."
-        }
-      ]
+      "source": "PatriaSoul",
+      "source_url": "https://patriasoul.github.io/Patriasoul-portal-v2/",
+      "events": []
     },
     "02-17": {
       "date": "02-17",
@@ -4822,92 +4830,36 @@
     },
     "05-21": {
       "date": "05-21",
-      "source": "Hrvatska Wikipedija",
-      "source_url": "https://hr.wikipedia.org/",
+      "source": "Index Kalendar",
+      "source_url": "https://www.index.hr/kalendar?datum=2105",
       "events": [
         {
-          "year": 879,
-          "text": "Papa Ivan VIII. na misi je blagoslovio kneza Branimira, hrvatski narod i zemlju."
+          "year": 878,
+          "text": "Opsada Sirakuze"
         },
         {
           "year": 1502,
-          "text": "Portugalci otkrili nenaseljen otok Sveta Helena u južnom Atlantskom oceanu"
+          "text": "Otkriven otok Sveta Helena OTOK Sveta Helena, smje&#x161;ten u Ju&#x17E;nom Atlantskom oceanu, jedan je od najizoliranijih otoka na svijetu, udaljen oko 2800 km od obale Angole i 4000 km od obale Brazila."
         },
         {
-          "year": 1871,
-          "text": "Francuska je vojska upala u Parišku komunu i slomila je nakon tjedan dana uličnih borba"
+          "year": 1999,
+          "text": "Počeo se prikazivati Notting Hill 21. SVIBNJA 1999. godine Julia Robert i Hugh Grant osvojili su srca gledatelja diljem svijeta."
         },
         {
-          "year": 1894,
-          "text": "srpski kralj Aleksandar Obrenović ukinio liberalni ustav iz 1888. godine"
+          "year": 1980,
+          "text": "U kina stigao Star Wars: Episode V – The Empire Strikes Back ZVJEZDANI ratovi: Epizoda V &#x2013; Carstvo uzvra&#x107;a udarac (engl. Star Wars: Episode V &#x2013; The Empire Strikes Back), drugi film u originalnoj trilogiji Zvjezdanih ratova, premijerno je prikazan 21. svibnja 1980. u Sjedinjenim Ameri&#x10D;kim Dr&#x17E;avama."
         },
         {
-          "year": 1904,
-          "text": "u Parizu osnovana FIFA, svjetska nogometna federacija"
+          "year": 1471,
+          "text": "Majstor detalja iz Nürnberga koji je spajao gotiku i renesansu"
         },
         {
-          "year": 1908,
-          "text": "u Chicagu prvi puta u povijesti prikazan horor film (Dr Jekyll i Mr Hyde), kao snimka kazališnog komada u jednom činu"
+          "year": 1471,
+          "text": "1528."
         },
         {
-          "year": 1925,
-          "text": "u Kanadi dopuštena prodaja piva"
-        },
-        {
-          "year": 1927,
-          "text": "Charles Lindbergh sletio je u Parizu i tako postao prvi čovjek koji je sam preletio Atlantski ocean"
-        },
-        {
-          "year": 1932,
-          "text": "Amelia Earhart sletjela je u Irsku i tako postala prva žena koja je sama preletjela Atlantski ocean"
-        },
-        {
-          "year": 1934,
-          "text": "u mjestu Oskalosa u SAD-u prvi put mještanima uzeti otisci prstiju"
-        },
-        {
-          "year": 1937,
-          "text": "na komadu leda koji pluta u Arktičkom oceanu izgrađena je sovjetska istraživačka stanica i prva je takve vrste"
-        },
-        {
-          "year": 1945,
-          "text": "uhvaćen Heinrich Himmler, njemački ratni zločinac"
-        },
-        {
-          "year": 1956,
-          "text": "prva detonacija hidrogenske bombe iznad Bikinija"
-        },
-        {
-          "year": 1958,
-          "text": "uvodi se automatsko biranje telefonskih brojeva, britanska kraljica svečano je obavila prvi automatski telefonski poziv u Britaniji"
-        },
-        {
-          "year": 1972,
-          "text": "Laszlo Toth, australski geolog vandalizirao Michelangelovu Pietu"
-        },
-        {
-          "year": 1977,
-          "text": "više od 300 ljudi nastradalo u požaru u robnoj kući u Bruxellesu"
-        },
-        {
-          "year": 1982,
-          "text": "iskrcaj britanskih postrojbi na Falklandske otoke"
-        },
-        {
-          "year": 1988,
-          "text": "Zagrebački punk rock sastav Hladno pivo u Kumrovcu održao prvi koncert"
-        },
-        {
-          "year": 1992,
-          "text": "američki Senat donio zakon kojim se SR Jugoslaviji uskraćuje svaka pomoć zbog agresije na Hrvatsku i BiH"
-        },
-        {
-          "year": 2003,
-          "text": "snažan potres (6,8 stupnjeva) pogodio je Alžir u kojem je poginulo oko 2000 ljudi"
-        },
-        {
-          "year": 2006,
-          "text": "crnogorski glasači na referendumu o neovisnosti Crne Gore izglasali neovisnost od Srbije."
+          "year": 1775,
+          "text": "1840."
         }
       ]
     },
@@ -13804,12 +13756,12 @@
           "text": "1881."
         },
         {
-          "year": 1721,
-          "text": "1721."
-        },
-        {
           "year": 2020,
           "text": "2020."
+        },
+        {
+          "year": 1721,
+          "text": "1721."
         }
       ]
     },
@@ -14269,16 +14221,16 @@
           "text": "1990."
         },
         {
-          "year": 1524,
-          "text": "1524."
-        },
-        {
           "year": 1980,
           "text": "1980."
         },
         {
           "year": 1977,
           "text": "1977."
+        },
+        {
+          "year": 1524,
+          "text": "1524."
         }
       ]
     },
