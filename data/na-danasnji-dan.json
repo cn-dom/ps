@@ -1,7 +1,7 @@
 {
   "source": "Hrvatska povijesna referenca",
   "source_url": "https://www.index.hr/kalendar",
-  "updated_at": "2027-01-01T11:29:29.016Z",
+  "updated_at": "2027-01-02T10:38:24.916Z",
   "dates": {
     "01-01": {
       "date": "01-01",
@@ -2383,9 +2383,30 @@
     },
     "02-16": {
       "date": "02-16",
-      "source": "PatriaSoul",
-      "source_url": "https://patriasoul.github.io/Patriasoul-portal-v2/",
-      "events": []
+      "source": "Hrvatska Wikipedija",
+      "source_url": "https://hr.wikipedia.org/",
+      "events": [
+        {
+          "year": 1852,
+          "text": "U Zagrebu je održana prva sjednica Trgovačko-obrtničke komore, koja će postati Hrvatska gospodarska komora"
+        },
+        {
+          "year": 1846,
+          "text": "U Zagrebu je otvorena nova bolnica koja zamjenjuje dotadašnje ubožnice i postaje osnova današnje bolnice [http://www.kbsm.hr \"Sestre milosrdnice\"] ."
+        },
+        {
+          "year": 1904,
+          "text": "U Maksimiru u Zagrebu izmjereno 95 cm snijega koji je neprekidno padao tri dana."
+        },
+        {
+          "year": 1978,
+          "text": "Ward Christensen stvorio je CBBS, prvi računalni elektronski oglasni sustav, tijekom mećave u Chicagu"
+        },
+        {
+          "year": 2003,
+          "text": "Započeta je Wikipedija na hrvatskom jeziku. [https://hr.m.wikipedia.org/w/index.php?diff=prev&oldid=1&title=Glavna_stranica Glavna stranica] Wikipedija. Pristupljeno 10. travnja 2025."
+        }
+      ]
     },
     "02-17": {
       "date": "02-17",
@@ -2416,93 +2437,15 @@
     },
     "02-18": {
       "date": "02-18",
-      "source": "Hrvatska Wikipedija",
-      "source_url": "https://hr.wikipedia.org/",
-      "events": [
-        {
-          "year": 1358,
-          "text": "U Zadru sklopljen glasoviti Zadarski mir između Mletačke Republike i ugarsko-hrvatskog kralja Ludovika I. Anžuvinca kojim su se Mlečani odrekli Dalmacije."
-        },
-        {
-          "year": 2008,
-          "text": "Afganistan postao prva država koja je priznala nezavisnost Kosova."
-        }
-      ]
+      "source": "PatriaSoul",
+      "source_url": "https://patriasoul.github.io/Patriasoul-portal-v2/",
+      "events": []
     },
     "02-19": {
       "date": "02-19",
-      "source": "Hrvatska Wikipedija",
-      "source_url": "https://hr.wikipedia.org/",
-      "events": [
-        {
-          "year": 1291,
-          "text": "Potpisan sporazum iz Tarascona."
-        },
-        {
-          "year": 1594,
-          "text": "Sigismund III., kralj Poljsko-litavske Unije, okrunjen je za kralja Švedske."
-        },
-        {
-          "year": 1674,
-          "text": "Treći englesko-nizozemski rat završio je potpisivanjem Westminsterskog sporazuma."
-        },
-        {
-          "year": 1826,
-          "text": "Rodio se Matija Mesić, povjesničar i prvi rektor zagrebačkog sveučilišta."
-        },
-        {
-          "year": 1910,
-          "text": "Manchester United odigrao prvu utakmicu na Old Traffordu."
-        },
-        {
-          "year": 1935,
-          "text": "Sibinjske žrtve; u sibinjskom kraju režim Kraljevine Jugoslavije ubio hrvatske seljake."
-        },
-        {
-          "year": 1939,
-          "text": "Talijanske vojne jedinice u Adis Abebi počinile masakr u znak odmazde zbog neuspjelog atentata na potkralja maršala Grazianija."
-        },
-        {
-          "year": 1942,
-          "text": "Zračni napadi na Darwin, glavni grad Sjevernog Teritorija, Australija uništili su 242 bombardera i lovaca japanske carske mornarice."
-        },
-        {
-          "year": 1942,
-          "text": "Potpisana je U.S. Executive Order 9066, odobrivši premještaj i zatvaranje 112.000 japanskih Amerikanaca."
-        },
-        {
-          "year": 1945,
-          "text": "Započela bitka za Iwo Jimu."
-        },
-        {
-          "year": 1982,
-          "text": "Probni let Boeinga 757."
-        },
-        {
-          "year": 1986,
-          "text": "U okviru sovjetskog svemirskog programa lansirana je svemirska postaja Mir, prva dugoročna istraživačka postaja u svemiru."
-        },
-        {
-          "year": 1990,
-          "text": "osnovan Istarski demokratski sabor."
-        },
-        {
-          "year": 1996,
-          "text": "Institut za suvremenu povijest postao dio Hrvatskog instituta za povijest."
-        },
-        {
-          "year": 1999,
-          "text": "Posljednji koncert Animatora u klubu Kulušić."
-        },
-        {
-          "year": 2002,
-          "text": "Objavljen album Don't Worry About Me Joeyja Ramonea."
-        },
-        {
-          "year": 2020,
-          "text": "Zoran Milanović prisegnuo za Predsjednika Republike Hrvatske."
-        }
-      ]
+      "source": "PatriaSoul",
+      "source_url": "https://patriasoul.github.io/Patriasoul-portal-v2/",
+      "events": []
     },
     "02-20": {
       "date": "02-20",
@@ -10979,8 +10922,8 @@
           "text": "Vladimir Putin"
         },
         {
-          "year": 1952,
-          "text": "2019."
+          "year": 1409,
+          "text": "1442."
         },
         {
           "year": 1849,
@@ -12135,44 +12078,28 @@
     },
     "11-04": {
       "date": "11-04",
-      "source": "Index Kalendar",
-      "source_url": "https://www.index.hr/kalendar?datum=0411",
+      "source": "Hrvatska Wikipedija",
+      "source_url": "https://hr.wikipedia.org/",
       "events": [
         {
+          "year": 1776,
+          "text": "Započeo s radom Pravni fakultet u Zagrebu"
+        },
+        {
+          "year": 1876,
+          "text": "Prvi je put izvedena najslavnija hrvatska opera – Nikola Šubić Zrinski Ivana Zajca"
+        },
+        {
           "year": 1922,
-          "text": "Otkrivena Tutankamonova grobnica"
+          "text": "Howard Carter otkrio je u Dolini kraljeva netaknutu grobnicu faraona Tutankhamona"
         },
         {
-          "year": 1918,
-          "text": "Talijanska okupacija istočnog Jadrana NA DANA&#x160;NJI dan talijanska je vojska okupirala isto&#x10D;nu obalu Jadrana - po&#x17E;uren je proces ujedinjenja sa Srbijom."
+          "year": 1991,
+          "text": "Hrvatske postrojbe pokrenule napadno-oslobodilačku operaciju Drenjulu radi deblokiranja Otočca i najvažnije i skoro jedine kvalitetne cestovne prometnice kroz Liku i Gacku."
         },
         {
-          "year": 2000,
-          "text": "Vidukin show NA DANA&#x160;NJI DAN 2000. godine odigrana je jedna od najlu&#x111;ih utakmica Premier lige."
-        },
-        {
-          "year": 2016,
-          "text": "Na Netflix je stigla Kruna 4. STUDENOGA 2016. godine premijerno je prikazana Kruna (The Crown), Netflixova ambiciozna povijesna serija koja je od prvog dana osvojila publiku."
-        },
-        {
-          "year": 2016,
-          "text": "U kinima se počeo prikazivati Greben spašenih 4. STUDENOGA 2016. godine u ameri&#x10D;ka kina stigao je Greben spa&#x161;enih (Hacksaw Ridge), film u re&#x17E;iji Mela Gibsona temeljen na istinitoj pri&#x10D;i o Desmondu Dossu, vojnom bolni&#x10D;aru ameri&#x10D;ke vojske u Drugom svjetskom ratu i prvom vojniku koji je dobio Medalju &#x10D;asti iako je odbio nositi oru&#x17E;je."
-        },
-        {
-          "year": 1731,
-          "text": "Rodila je trojicu francuskih kraljeva. Srećom, umrla je prije kaosa Revolucije"
-        },
-        {
-          "year": 1731,
-          "text": "1767."
-        },
-        {
-          "year": 1972,
-          "text": "Luis Figo"
-        },
-        {
-          "year": 1969,
-          "text": "Matthew McConaughey"
+          "year": 1995,
+          "text": "U Tel Avivu židovski student ubio izraelskog premijera Yitzaka Rabina."
         }
       ]
     },
