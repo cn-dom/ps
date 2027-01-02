@@ -1,6 +1,6 @@
 {
   "source": "DHMZ",
-  "updated_at": "2027-01-01T23:45:29.367580+00:00",
+  "updated_at": "2027-01-02T06:31:45.594151+00:00",
   "warnings": [
     {
       "day": "today",
@@ -745,7 +745,7 @@
     {
       "day": "today",
       "event": "Žuto upozorenje za vjetar",
-      "description": "Jak, mjestimice vrlo jak južni i jugozapadni vjetar. Najjači udari vjetra 35-45 čvorova  (65-85 km/h)",
+      "description": "Jak, mjestimice vrlo jak južni i jugozapadni vjetar, navečer bura. Najjači udari vjetra 35-45 čvorova  (65-85 km/h)",
       "severity": "Moderate",
       "urgency": "Future",
       "areas": [
@@ -784,9 +784,9 @@
     },
     {
       "day": "today",
-      "event": "Žuto upozorenje za vjetar",
-      "description": "Jako, mjestimice vrlo jako jugo i južni vjetar. Najjači udari vjetra 35-45 čvorova  (65-85 km/h)",
-      "severity": "Moderate",
+      "event": "Narančasto upozorenje za vjetar",
+      "description": "Jako i vrlo jako, navečer mjestimice olujno jugo i južni vjetar. Najjači udari vjetra 35-50 čvorova  (65-95 km/h)",
+      "severity": "Severe",
       "urgency": "Future",
       "areas": [
         "Srednja Dalmacija"
@@ -795,7 +795,7 @@
     {
       "day": "today",
       "event": "Narančasto upozorenje za vjetar",
-      "description": "Jako i vrlo jako, u noći mjestimice i olujno jugo i južni vjetar. Najjači udari vjetra 35-50 čvorova  (65-95 km/h)",
+      "description": "Jako i vrlo jako, navečer mjestimice olujno jugo i južni vjetar. Najjači udari vjetra 35-50 čvorova  (65-95 km/h)",
       "severity": "Severe",
       "urgency": "Future",
       "areas": [
@@ -805,7 +805,7 @@
     {
       "day": "today",
       "event": "Yellow wind warning",
-      "description": "Strong, locally near gale S and SW wind. Maximum wind gusts 35-45 knot (65-85 km/h)",
+      "description": "Strong, locally near gale S and SW wind, in the evening turning to NE. Maximum wind gusts 35-45 knot (65-85 km/h)",
       "severity": "Moderate",
       "urgency": "Future",
       "areas": [
@@ -844,9 +844,9 @@
     },
     {
       "day": "today",
-      "event": "Yellow wind warning",
-      "description": "Strong, locally near gale SE and S wind. Maximum wind gusts 35-45 knot (65-85 km/h)",
-      "severity": "Moderate",
+      "event": "Orange wind warning",
+      "description": "Strong and near gale, in the evening locally gale SE and S wind. Maximum wind gusts 35-50 knot (65-95 km/h)",
+      "severity": "Severe",
       "urgency": "Future",
       "areas": [
         "Middle Dalmatia region"
@@ -855,7 +855,7 @@
     {
       "day": "today",
       "event": "Orange wind warning",
-      "description": "Strong and near gale, locally gale SE and S wind. Maximum wind gusts 35-50 knot (65-95 km/h)",
+      "description": "Strong and near gale, in the evening locally gale SE and S wind. Maximum wind gusts 35-50 knot (65-95 km/h)",
       "severity": "Severe",
       "urgency": "Future",
       "areas": [
@@ -1125,7 +1125,7 @@
     {
       "day": "day_after_tomorrow",
       "event": "Žuto upozorenje za vjetar",
-      "description": "Pojačana, mjestimice jaka bura. Najjači udari vjetra 35-45 čvorova  (65-85 km/h)",
+      "description": "Mjestimice pojačana bura. Najjači udari vjetra 35-40 čvorova  (65-75 km/h)",
       "severity": "Moderate",
       "urgency": "Future",
       "areas": [
@@ -1185,7 +1185,7 @@
     {
       "day": "day_after_tomorrow",
       "event": "Yellow wind warning",
-      "description": "Fresh, locally strong NE wind. Maximum wind gusts 35-45 knot (65-85 km/h)",
+      "description": "Locally fresh NE wind. Maximum wind gusts 35-40 knot (65-75 km/h)",
       "severity": "Moderate",
       "urgency": "Future",
       "areas": [
@@ -1245,21 +1245,21 @@
   ],
   "rainfall_text": [],
   "adriatic_text": [
-    "Izvješće Službe Pomorskog meteorološkog centra Split DHMZ-a dana 01.01.2027. u 19 sati",
-    "Mjestimice udari juga i jugozapadnog vjetra 35-45 čvorova. More ponegdje 5. Moguće su nevere.",
-    "Dolina s hladnom frontom premješta se preko Jadrana dalje na istok, dok se sutra očekuje stvaranje duboke ciklone u Ligurskom moru.",
+    "Izvješće Službe Pomorskog meteorološkog centra Split DHMZ-a dana 02.01.2027. u 06 sati",
+    "Mjestimice udari južnog i jugozapadnog vjetra, uz obalu i juga 35-50 čvorova. Poslijepodne i u noći na sjevernom, prema jutru i na dijelu srednjeg Jadrana mjestimice udari bure, na otvorenom moru sjeverozapadnog vjetra 35-50, na sjevernom Jadranu do 75 čvorova. Moguće su nevere i more 5.",
+    "Očekuje se formiranje ciklone u Ligurskom moru koja će se premještati put Jadrana.",
     "Vremenska prognoza za Jadran za prvih 12 sati",
-    "Jugo i jugozapadni vjetar u jačanju na 15-30, mjestimice do 34 čvora. More 3-4, ponegdje 5. Vidljivost 10-20 km. Postupno naoblačenje, mjestimice uz kišu, te pljuskove s grmljavinom.",
-    "Pojačano do vrlo jako, mjestimice olujno jugo i jugozapadnjak. Poslijepodne na krajnjem sjeveru Jadrana vjetar u okretanju na slabu do umjerenu buru. More umjereno valovito i valovito, ponegdje i jače valovito. Pretežno oblačno, mjestimice kiša, a mogući su i pljuskovi s grmljavinom."
+    "Južni i jugozapadni vjetar, uz obalu ponegdje i jugo 15-30, na srednjem i južnom Jadranu od sredine dana do 36 čvorova. Poslijepodne na krajnjem sjeveru Jadrana bura postupno u jačanju na 10-20 čvorova. More 3-4, ponegdje 5. Vidljivost 10-20 km. Pretežno oblačno, mjestimice kiša, a mogući su i pljuskovi s grmljavinom.",
+    "Jak i vrlo jak, ponegdje olujni južni i jugozapadni vjetar, uz obalu jugo. Na sjevernom, prema jutru i na dijelu srednjeg Jadrana jaka, na sjevernom Jadranu vrlo jaka i olujna bura, na otvorenom moru sjeverozapadni vjetar. More malo do umjereno valovito, ponegdje i jače valovito. Pretežno oblačno, mjestimice kiša, a mogući su i pljuskovi s grmljavinom."
   ],
   "sailors_text": [
-    "VREMENSKO IZVJEŠĆE, dan 01.01.2027 u 18:00 sati",
-    "Mjestimice udari SE i SW vjetra 35-45 čvorova. More ponegdje 5. Moguće su nevere.",
-    "Dolina s hladnom frontom premješta se preko Jadrana dalje na istok, dok se sutra očekuje stvaranje duboke ciklone u Ligurskom moru.",
-    "Vremenska prognoza za sljedeća 24 sata, vrijedi do: 02.01.2027 u 18 sati",
-    "Vjetar SE i SW u jačanju na 15-30, mjestimice do 34 čvora. Sutra poslijepodne na sjeveru područja vjetar u okretanju na NE 6-16 čvorova. More 3-4, ponegdje 5. Vidljivost 10-20 km. Postupno naoblačenje, mjestimice uz kišu, te pljuskove s grmljavinom.",
-    "Vjetar SE i SW u jačanju na 15-30, mjestimice do 34 čvora. More 3-4, ponegdje 5. Vidljivost 10-20 km. Postupno naoblačenje, mjestimice uz kišu, te pljuskove s grmljavinom.",
-    "Vjetar SE i SW 8-18, SW mjestimice do 22 čvora, sutra u jačanju na 14-28, poslijepodne mjestimice do 34 čvora. More 3-4, sutra ponegdje 5. Vidljivost 10-20 km. Promjenljivo oblačno, mjestimice kiša, te pljuskovi s grmljavinom."
+    "VREMENSKO IZVJEŠĆE, dan 02.01.2027 u 06:00 sati",
+    "Mjestimice udari S i SW, uz obalu i SE vjetra 35-50 čvorova. Poslijepodne i u noći na sjevernom, prema jutru i na dijelu srednjeg Jadrana mjestimice udari NE, na otvorenom moru NW vjetra 35-50, na sjevernom Jadranu do 75 čvorova. Moguće su nevere i more 5.",
+    "Očekuje se formiranje ciklone u Ligurskom moru koja će se premještati put Jadrana.",
+    "Vremenska prognoza za sljedeća 24 sata, vrijedi do: 03.01.2027 u 06 sati",
+    "Vjetar S i SW, uz obalu ponegdje i SE 15-30, prema kraju dana 12-24 čvora. Poslijepodne na krajnjem sjeveru, a sutra i uz obalu vjetar postupno u jačanju i okretanju na NE , na otvorenom moru i NW 16-32, mjestimice do 38 čvorova. More 3-4, ponegdje 5. Vidljivost 10-20 km. Pretežno oblačno, mjestimice kiša, a mogući su i pljuskovi s grmljavinom.",
+    "Vjetar S i SW, uz obalu ponegdje i SE 15-30, od sredine dana mjestimice do 36 čvorova. Prema jutru na sjeveru područja vjetar u okretanju na NW, uz obalu i NE 16-26 čvorova. More 3-4, ponegdje 5. Vidljivost 10-20 km. Pretežno oblačno, mjestimice kiša, a mogući su i pljuskovi s grmljavinom.",
+    "Vjetar S i SW, uz obalu ponegdje i SE 15-30, od sredine dana mjestimice do 36 čvorova. More 3-4, ponegdje 5. Vidljivost 10-20 km. Pretežno oblačno, mjestimice kiša, a mogući su i pljuskovi s grmljavinom."
   ],
   "croatia_forecast_text": []
 }
